@@ -1,13 +1,54 @@
 {
-  "updated": "2026-11-28T20:05:36.288Z",
+  "updated": "2026-11-29T07:24:06.244Z",
   "counts": {
-    "total": 2144,
+    "total": 2146,
     "verified": 28,
-    "automated": 2116,
+    "automated": 2118,
     "earliest": "2024-07-01",
-    "latest": "2026-11-28"
+    "latest": "2026-11-29"
   },
   "incidents": [
+    {
+      "id": "auto-2026-11-29-galamsey-threatens-oil-palm-industry-in-central-region-topp",
+      "date": "2026-11-29",
+      "category": "forest",
+      "title": "Galamsey threatens oil palm industry in Central Region – TOPP",
+      "place": "Central Region",
+      "region": "Central",
+      "lat": 5.11,
+      "lon": -1.25,
+      "summary": "Galamsey threatens oil palm industry in Central Region – TOPP CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHlwWTB1T0pjSU9IUng1RjdMb1QzalMxZ0V4S0N2Z0FHaE92NEh3TEQ5aFRvX1FYOGFsMTJpSVVDVEFpOHN0YW5sVFhyV0lycWxIRmFNVEU3M1lYQkNVTDNldGZYS0VEVlk1dGUxemVKTGtLeGtpR3paNmc5SkdDOThGUG1CQTl6cUhsRG9zaElhSTR5T1RQMDVxZXJZUQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMingFBVV95cUxQVHlwWTB1T0pjSU9IUng1RjdMb1QzalMxZ0V4S0N2Z0FHaE92NEh3TEQ5aFRvX1FYOGFsMTJpSVVDVEFpOHN0YW5sVFhyV0lycWxIRmFNVEU3M1lYQkNVTDNldGZYS0VEVlk1dGUxemVKTGtLeGtpR3paNmc5SkdDOThGUG1CQTl6cUhsRG9zaElhSTR5T1RQMDVxZXJZUQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-11-29T07:20:12.649Z"
+    },
+    {
+      "id": "auto-2026-11-29-armah-kofi-buah-has-supervised-catastrophic-deterioration-of",
+      "date": "2026-11-29",
+      "category": "forest",
+      "title": "Armah-Kofi Buah has supervised catastrophic deterioration of galamsey menace – Kofi Bentil",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Armah-Kofi Buah has supervised catastrophic deterioration of galamsey menace – Kofi Bentil Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGpsSUY1Qm1qT2R3WVRmUmVfbUlaYzVUZlRzZ2NnOFlJYWR5bkNfUm91Z0Ztc0JPNlFYTWtTX2ZvTkYzTFQ2dUgzRlpNa1ptTmI2X0pHMndHd0ZtSFhLa0dyYmZ0UTk3bUlOUkJxN053LVpmT01ieTRnQ19DR1A4b1pCaHJFdkwzcmxKZWlYY3NZR1RQNVptMTVrRTbSAZsBQVVfeXFMT2R4ajJNRVByT0xpX3A3bnlSckMtWGtrMlljT0EwdWtfcHJVc0ZiWS13YWRtNlFKTnJxZnBzZ1hyZ3ZkdjNZNkxTOUFUdW1PX05UTDlaMElwX0hSRkhkOG1UZ1AtUk9CS3hWdHRWalRWTzF5cjQ1NThxVmlFV05YY0EzY054dEVRVWFZa0wwTjMxU1VubjJZWHZhNlU?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGpsSUY1Qm1qT2R3WVRmUmVfbUlaYzVUZlRzZ2NnOFlJYWR5bkNfUm91Z0Ztc0JPNlFYTWtTX2ZvTkYzTFQ2dUgzRlpNa1ptTmI2X0pHMndHd0ZtSFhLa0dyYmZ0UTk3bUlOUkJxN053LVpmT01ieTRnQ19DR1A4b1pCaHJFdkwzcmxKZWlYY3NZR1RQNVptMTVrRTbSAZsBQVVfeXFMT2R4ajJNRVByT0xpX3A3bnlSckMtWGtrMlljT0EwdWtfcHJVc0ZiWS13YWRtNlFKTnJxZnBzZ1hyZ3ZkdjNZNkxTOUFUdW1PX05UTDlaMElwX0hSRkhkOG1UZ1AtUk9CS3hWdHRWalRWTzF5cjQ1NThxVmlFV05YY0EzY054dEVRVWFZa0wwTjMxU1VubjJZWHZhNlU?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-11-29T07:20:37.651Z",
+      "thread": "t-auto-2026-08-22-galamsey-akufo-addo-s-gov-t-tried-and-failed-ndc-gov-t-is-no"
+    },
     {
       "id": "auto-2026-11-28-live-the-keypoints-new-cedi-notes-galamsey-meeting-and-sanct",
       "date": "2026-11-28",
@@ -67,7 +108,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1ZrRGtMUUg1UC1iaEVYSEMtU1ZadVctM0xmLTJXNkkwMlY2aERKelAxNm9Ra05XbWxIVFdmTkVVaWNRTUtzMWdQbnhQa1ZGXzdEMmhIdkg1eVZ0bVBMN2R0NFZuYUdUU09CZFI1X0N1ZkotYi1YS2l2YVNNVTdQcnZ6SVcycFJ4ckV6TGZGdVYwd09WR1E?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "archivedAt": "2026-11-29T07:20:50.641Z"
     },
     {
       "id": "auto-2026-11-28-ken-ashigbey-urges-mining-industry-to-prioritise-integrity-s",
@@ -108,6 +150,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/ken-ashigbey-calls-for-mining-industry-excellence-to-become-national-standard/",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-11-29T07:21:03.736Z",
       "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
     },
     {
@@ -147,7 +190,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/ghel-epa-hydraulic-dredging-galamsey-restoration",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "archivedAt": "2026-11-29T07:21:22.905Z"
     },
     {
       "id": "auto-2026-11-28-kuapa-kokoo-boss-says-galamsey-and-erratic-weather-are-slash",
@@ -206,7 +250,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMieEFVX3lxTE9pN0tyNng0RHUyMDdHSTJqUmR2a296MUczc1ZPR0R0S2IwSXFzVk9hYzNlY3c3dUpiTkw2aU82UlB3dHBMSFpDU2ZKeEN4VU15U2NtdEJCdVo4UTRBUXdacllIazlHNXdhZFB3RU1YZFZTMTdvNG9WTw?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "archivedAt": "2026-11-29T07:22:20.291Z"
     },
     {
       "id": "auto-2026-11-28-galamsey-fight-the-navy-must-be-involved-ashigbey",
@@ -251,21 +296,21 @@
       "id": "auto-2026-11-28-galamsey-what-happened-to-the-constant-update-on-deformed-ba",
       "date": "2026-11-28",
       "category": "water",
-      "title": "Galamsey: What happened to the constant update on deformed babies, water turbidity levels?",
+      "title": "Galamsey: What happened to the constant update on deformed babies, water turbidity levels? - Kwasi Kwarteng quizzes",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "He said the public also needed updated information on the health effects of illegal mining, including reports of stillbirths and children born with disabilities.",
+      "summary": "Galamsey: What happened to the constant update on deformed babies, water turbidity levels? - Kwasi Kwarteng quizzes 3News",
       "metrics": {},
       "source": {
-        "name": "Kwasi Kwarteng quizzes",
-        "url": "https://3news.com/news/galamsey-what-happened-constant-update-deformed-babies-water"
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTEhuX3dZQlFMYXpyUzVpS04wYUE2cUNXZHJnU2hkeDlPZVYwYlFmazN6YWRvdmo1Mllxd0MzMU43ajk4YzdlUjlIZ2NkalFuSE5DY2pyQ2V5S3NhVi1DYi14c0lYa0FQc2FiOGJOSk5PM3VMNXRXZU12Wk5jVWk5ZEV0WDkzb0xnVDhz?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/galamsey-what-happened-constant-update-deformed-babies-water",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTEhuX3dZQlFMYXpyUzVpS04wYUE2cUNXZHJnU2hkeDlPZVYwYlFmazN6YWRvdmo1Mllxd0MzMU43ajk4YzdlUjlIZ2NkalFuSE5DY2pyQ2V5S3NhVi1DYi14c0lYa0FQc2FiOGJOSk5PM3VMNXRXZU12Wk5jVWk5ZEV0WDkzb0xnVDhz?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-28T20:02:57.942Z"
+      "thread": "t-auto-2026-09-03-compare-galamsey-and-road-accidents-under-both-govts-kwasi-k"
     },
     {
       "id": "auto-2026-11-28-live-the-key-points-bog-s-new-banknotes-gov-t-s-high-level-g",
@@ -3820,8 +3865,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://ghanaiantimes.com.gh/forestry-commission-grants-gomoa-eco-park-permit-to-begin-preliminary-works-at-yenku-forest-reserve/",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-23-wildlife-guard-shot-dead-during-kakum-patrol"
+      "verified": false
     },
     {
       "id": "auto-2026-11-18-ghana-gold-board-military-reclaim-50-hectares-of-tano-nimiri",
@@ -38285,8 +38329,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMXY0Ti02WjhRbWV0WjFJZUtZemZPMmJ0eW5UcFpjZmlRdGV5LXh4bFBFVmVmbkRyMkJNeG52emhGTjh5QWkzY3BqWWJpS0M1RVhDNEdvcGNOcUh4YTlxbEU2S2VLNExVQ05nM3Z6NjZtS1p1QmlFLThselNDLUJfcUVnZ1dGNzlwekRDQ2tMVGVLMnpISE0ySWZVSUtQdXNnY2tXNDBETm9zbkI3Qk1sMnRKVnlzTnBOeWR3UVlOaDFhR2Q0QllYdDJOUGJwZmo0b2lXd3MxMEVDZUpfaVJV?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-01-akim-oda-mp-challenges-birim-central-mce-to-seek-court-actio"
+      "verified": false
     },
     {
       "id": "auto-2026-08-12-26-illegal-miners-arrested-in-mpohor-fiase-anti-galamsey-ope",
