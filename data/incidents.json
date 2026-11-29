@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-29T07:24:06.244Z",
+  "updated": "2026-11-29T20:33:23.073Z",
   "counts": {
-    "total": 2146,
+    "total": 2162,
     "verified": 28,
-    "automated": 2118,
+    "automated": 2134,
     "earliest": "2024-07-01",
     "latest": "2026-11-29"
   },
@@ -48,6 +48,267 @@
       "verified": false,
       "archivedAt": "2026-11-29T07:20:37.651Z",
       "thread": "t-auto-2026-08-22-galamsey-akufo-addo-s-gov-t-tried-and-failed-ndc-gov-t-is-no"
+    },
+    {
+      "id": "auto-2026-11-29-deploy-navy-permanently-on-major-rivers-to-fight-galamsey-ke",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Deploy Navy permanently on major rivers to fight galamsey – Ken Ashigbey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Deploy Navy permanently on major rivers to fight galamsey – Ken Ashigbey CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQzhOMW0tNVNsTkNQdm5mZDVKVUxRTVdjUlBXN1RiWnRseFBqTGhtRDRvandPMnlNMkgxZUx4ZGU0UUNMUmRack9mUUM4NkdPMFowWHRCUGRJMXphS0I5OWRMTEVpUzloQzV5T0tYa3pNZVBpaEg0czZBd1M3Z2FIdHZ1N0ZFSkJaR1IzemFmUGhmOFpwNzNxNF9GS05JQlJ4ZnQycnlLWGRWMnBu?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMirAFBVV95cUxOQzhOMW0tNVNsTkNQdm5mZDVKVUxRTVdjUlBXN1RiWnRseFBqTGhtRDRvandPMnlNMkgxZUx4ZGU0UUNMUmRack9mUUM4NkdPMFowWHRCUGRJMXphS0I5OWRMTEVpUzloQzV5T0tYa3pNZVBpaEg0czZBd1M3Z2FIdHZ1N0ZFSkJaR1IzemFmUGhmOFpwNzNxNF9GS05JQlJ4ZnQycnlLWGRWMnBu?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-11-29T20:27:58.478Z",
+      "thread": "t-auto-2026-09-04-christian-council-urges-ayariga-to-step-up-fight-against-gal"
+    },
+    {
+      "id": "auto-2026-11-29-galamsey-is-costing-twifo-oil-palm-plantation-its-workers-an",
+      "date": "2026-11-29",
+      "category": "forest",
+      "title": "Galamsey is costing Twifo Oil Palm Plantation its workers and its water, MD says",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey is costing Twifo Oil Palm Plantation its workers and its water, MD says 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HeWcxUGE4ZzdDdng1OC01aks0N1VRbHF3MElUNWRHVFZPUVRETEluNEZtSUw3SGR0TWhrVHJDRzBVWm1RcTFkMTdKQUxZczZGd3hsM243Yy05LTRORjY0RGV4TEU0aFFPd2ZPZWFrS1pxWUl3c0JzODJTZUM?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMifEFVX3lxTE1HeWcxUGE4ZzdDdng1OC01aks0N1VRbHF3MElUNWRHVFZPUVRETEluNEZtSUw3SGR0TWhrVHJDRzBVWm1RcTFkMTdKQUxZczZGd3hsM243Yy05LTRORjY0RGV4TEU0aFFPd2ZPZWFrS1pxWUl3c0JzODJTZUM?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-11-29T20:28:23.460Z",
+      "thread": "t-auto-2026-11-29-galamsey-is-costing-twifo-oil-palm-plantation-its-workers-an"
+    },
+    {
+      "id": "auto-2026-11-29-ken-ashigbey-wants-the-ghana-navy-stationed-permanently-on-r",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Ken Ashigbey wants the Ghana Navy stationed permanently on rivers to fight galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ken Ashigbey wants the Ghana Navy stationed permanently on rivers to fight galamsey 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQQ1pGNUZzSHJFeG1VcDdIbFAwTFMwWEtic0VlR3U1VUNjajNuenhyMi1SUjJOTVpfbEM3OFR1d2R4ZmtYdE5EZ1RGc2tUU3NBSTdQeFZpcVpDVG14MUotMw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQQ1pGNUZzSHJFeG1VcDdIbFAwTFMwWEtic0VlR3U1VUNjajNuenhyMi1SUjJOTVpfbEM3OFR1d2R4ZmtYdE5EZ1RGc2tUU3NBSTdQeFZpcVpDVG14MUotMw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-11-29T20:28:54.418Z",
+      "thread": "t-auto-2026-08-25-ghie-inducts-183-engineers-calls-for-stronger-action-on-gala"
+    },
+    {
+      "id": "auto-2026-11-29-body-of-mining-site-guard-found-in-pra-river-after-alleged-n",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Body of mining site guard found in Pra River after alleged NAIMOS chase",
+      "place": "Pra River",
+      "region": "Central",
+      "lat": 5.6,
+      "lon": -1.45,
+      "summary": "Body of mining site guard found in Pra River after alleged NAIMOS chase 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pYXhRU0tkYTRfZHlRTWQ4T1FPNGRTRHJaS1BrTUN2eWU5QUhuTWM5TGNZU09GdmxtUzJocDNuRndlamlnbUVGbnYyYmJyRWF1c2NhOFp2R1ZpWDIyS0pmcDBKVDJpWHJFZEZWWncyUQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMib0FVX3lxTE1pYXhRU0tkYTRfZHlRTWQ4T1FPNGRTRHJaS1BrTUN2eWU5QUhuTWM5TGNZU09GdmxtUzJocDNuRndlamlnbUVGbnYyYmJyRWF1c2NhOFp2R1ZpWDIyS0pmcDBKVDJpWHJFZEZWWncyUQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-11-29T20:29:19.470Z"
+    },
+    {
+      "id": "auto-2026-11-29-twifo-praso-body-of-suspected-illegal-mining-site-guard-retr",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Twifo Praso: Body of suspected illegal mining site guard retrieved from Pra River",
+      "place": "Twifo Praso",
+      "region": "Central",
+      "lat": 5.61,
+      "lon": -1.55,
+      "summary": "Twifo Praso: Body of suspected illegal mining site guard retrieved from Pra River CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUVCUXdEV2t0YkJTU2pTejU2ZUZ0aXIxSlZrS1IwdUEwSExwZXNqYUJHdjN6Rkh3VDFzMHh0QmV5WndPLW1CZW9ubEVYOWZIMFlLaVdhWTVpTVhJSTRybVhvYUdsWUEyblRQZFdGUmluUTkyOHF5dTlKaXozS0FwU0RXcjF1b1pKWDZVejFuTWZoRl9jM002dkNURnBvT3hJend3ZV9IZ2R2VzlrbTZGR25CSmdaMVk4eWc?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUVCUXdEV2t0YkJTU2pTejU2ZUZ0aXIxSlZrS1IwdUEwSExwZXNqYUJHdjN6Rkh3VDFzMHh0QmV5WndPLW1CZW9ubEVYOWZIMFlLaVdhWTVpTVhJSTRybVhvYUdsWUEyblRQZFdGUmluUTkyOHF5dTlKaXozS0FwU0RXcjF1b1pKWDZVejFuTWZoRl9jM002dkNURnBvT3hJend3ZV9IZ2R2VzlrbTZGR25CSmdaMVk4eWc?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-11-29T20:29:50.933Z",
+      "thread": "t-auto-2026-11-29-twifo-praso-body-of-suspected-illegal-mining-site-guard-retr"
+    },
+    {
+      "id": "auto-2026-11-29-galamsey-takes-topp-s-harvesters-and-its-river-water-md-says",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Galamsey takes TOPP’s harvesters and its river water, MD says",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey takes TOPP’s harvesters and its river water, MD says NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT21yVkNIZHZzanFVTjBkbnN4ak9xYUpHbnpRdXlnMXgwNjRGekpmS3lacmZLdHBYQXRDRUJoUjcwS3FKckpzVEVyZFRmYmFRWlpCb1BYY0VBYWQ0bDBVNkhZYWtEZWFvLUo2bDdkRFlDQVlZcWZJaWVyNzhKeV9abTJjLVVFY0FHTm01YXBB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijgFBVV95cUxQT21yVkNIZHZzanFVTjBkbnN4ak9xYUpHbnpRdXlnMXgwNjRGekpmS3lacmZLdHBYQXRDRUJoUjcwS3FKckpzVEVyZFRmYmFRWlpCb1BYY0VBYWQ0bDBVNkhZYWtEZWFvLUo2bDdkRFlDQVlZcWZJaWVyNzhKeV9abTJjLVVFY0FHTm01YXBB?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-29-ashigbey-wants-navy-on-rivers-permanently-to-fight-galamsey",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Ashigbey wants Navy on rivers permanently to fight galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ashigbey wants Navy on rivers permanently to fight galamsey NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTRrX21PZTBzNXQ1T1JKZ1ZfeXFZeVhiT1VvSHNycUVPS29rM1IxUTlMaDJuakhvSXBRSER1bnFpc0FObW5fVW9PUC1ZUGs3RzhRdV91ZHFUcmlNcVRRaGtVdE5XbkhqdFJrSVgzY2hIdWtrR2N4clZ0YWFOSFRoYVdVSkFwNjVwY1Jwekhn?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTRrX21PZTBzNXQ1T1JKZ1ZfeXFZeVhiT1VvSHNycUVPS29rM1IxUTlMaDJuakhvSXBRSER1bnFpc0FObW5fVW9PUC1ZUGs3RzhRdV91ZHFUcmlNcVRRaGtVdE5XbkhqdFJrSVgzY2hIdWtrR2N4clZ0YWFOSFRoYVdVSkFwNjVwY1Jwekhn?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-25-ghie-inducts-183-engineers-calls-for-stronger-action-on-gala"
+    },
+    {
+      "id": "auto-2026-11-29-naimos-destroys-galamsey-equipment-on-pra-and-offin-rivers-i",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "NAIMOS destroys galamsey equipment on Pra and Offin rivers in two operations",
+      "place": "Offin",
+      "region": "Central",
+      "lat": 6.05,
+      "lon": -1.6,
+      "summary": "NAIMOS destroys galamsey equipment on Pra and Offin rivers in two operations Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkJZeWw1MmFJcXZsUWM4QXNXbEowanh2SmtXSmhMSzlCemtSeXZrVUVIRVgtT2ZsbVlaTnRjRnZEOXI0Q2g0VndmNVVFRVcwT2FsN1oxNDNBbEpaaFVOU1dfaHIydlZLOGp5TzRfMHpNX1dFR2hiUHBaMVoyMTlTbXZjSXdlNk1jcDl1Z3VxLXpMdVl5NXpYVzFXekhxa1JVX2ZPSDROTQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkJZeWw1MmFJcXZsUWM4QXNXbEowanh2SmtXSmhMSzlCemtSeXZrVUVIRVgtT2ZsbVlaTnRjRnZEOXI0Q2g0VndmNVVFRVcwT2FsN1oxNDNBbEpaaFVOU1dfaHIydlZLOGp5TzRfMHpNX1dFR2hiUHBaMVoyMTlTbXZjSXdlNk1jcDl1Z3VxLXpMdVl5NXpYVzFXekhxa1JVX2ZPSDROTQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-25-galamsey-naimos-arrests-13-in-osino-destroys-equipment-photo"
+    },
+    {
+      "id": "auto-2026-11-29-ken-ashigbey-questions-government-s-commitment-to-galamsey-f",
+      "date": "2026-11-29",
+      "category": "policy",
+      "title": "Ken Ashigbey questions government's commitment to galamsey fight",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ken Ashigbey questions government's commitment to galamsey fight GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkR0UlNfUE5KSlJNejJYTTVLck5zX2NiWlQySDRPRnBDQkFWTHZnemZ6al9QMnNiMm5kOHJ3YUtiQ0E2SDI3aGxfZWM5T0l2ZVB6cGZtXzMwZktvc0QzWXNqckltUVNyeW1PUmhwOHJpVFZ1UkVsUjd2QThmTWdzdFBhM054LTVhQXRPTHBRWEFLaVM0RkJHZVp0OG5MMjQzdEk2UlhRNGdLREZQSkJxb2J3YXdvM3psSEdhN29DSEQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkR0UlNfUE5KSlJNejJYTTVLck5zX2NiWlQySDRPRnBDQkFWTHZnemZ6al9QMnNiMm5kOHJ3YUtiQ0E2SDI3aGxfZWM5T0l2ZVB6cGZtXzMwZktvc0QzWXNqckltUVNyeW1PUmhwOHJpVFZ1UkVsUjd2QThmTWdzdFBhM054LTVhQXRPTHBRWEFLaVM0RkJHZVp0OG5MMjQzdEk2UlhRNGdLREZQSkJxb2J3YXdvM3psSEdhN29DSEQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-29-security-guard-s-body-retrieved-from-pra-river-at-twifo-pras",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Security guard’s body retrieved from Pra River at Twifo Praso after alleged NAIMOS operation",
+      "place": "Pra River",
+      "region": "Central",
+      "lat": 5.6,
+      "lon": -1.45,
+      "summary": "The body of a security guard has been retrieved from the Pra River at Twifo Praso in the Twifo Atti-Morkwa District of the Central Region, following an alleged confrontation between personnel of the National Anti-Illegal Mining Operations Secretariat (NAIMOS) and illegal miners.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/security-guards-body-retrieved-from-pra-river-at-twifo-praso-after-alleged-naimos-operation/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/security-guards-body-retrieved-from-pra-river-at-twifo-praso-after-alleged-naimos-operation/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-29-twifo-praso-body-of-suspected-illegal-mining-site-guard-retr"
+    },
+    {
+      "id": "auto-2026-11-29-galamsey-drains-skilled-labour-threatens-palm-oil-production",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Galamsey drains skilled labour, threatens palm oil production at Twifo Praso",
+      "place": "Twifo Praso",
+      "region": "Central",
+      "lat": 5.61,
+      "lon": -1.55,
+      "summary": "Illegal mining is increasingly threatening palm oil production in parts of the Central Region, with plantation operators warning that the activity is draining the industry of skilled workers and contaminating water sources critical to their operations.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/galamsey-drains-skilled-labour-threatens-palm-oil-production-at-twifo-praso/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-drains-skilled-labour-threatens-palm-oil-production-at-twifo-praso/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-29-twifo-praso-body-of-suspected-illegal-mining-site-guard-retr"
+    },
+    {
+      "id": "auto-2026-11-29-illegal-mining-activities-body-of-security-guard-retrieved-f",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Illegal mining activities: Body of security guard retrieved from Pra River",
+      "place": "Pra River",
+      "region": "Central",
+      "lat": 5.6,
+      "lon": -1.45,
+      "summary": "Read More &hellip;",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/illegal-mining-activities-body-of-security-guard-retrieved-from-pra-river.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/illegal-mining-activities-body-of-security-guard-retrieved-from-pra-river.html",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-29-galamsey-threatens-palm-oil-production-in-twifo-praso",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "Galamsey threatens palm oil production in Twifo Praso",
+      "place": "Twifo Praso",
+      "region": "Central",
+      "lat": 5.61,
+      "lon": -1.55,
+      "summary": "Illegal mining is increasingly threatening palm oil production in parts of the Central Region, with plantation operators warning that the activity is draining the industry of skilled workers and contaminating water sources critical to their operations. Managing Director of Twifo Oil Palm Plantation (TOPP), Daniel Kojo Nyame, said the company is currently operating with a […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/galamsey-threatens-palm-oil-production-in-twifo-praso/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/galamsey-threatens-palm-oil-production-in-twifo-praso/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-29-galamsey-is-costing-twifo-oil-palm-plantation-its-workers-an"
     },
     {
       "id": "auto-2026-11-28-live-the-keypoints-new-cedi-notes-galamsey-meeting-and-sanct",
@@ -211,6 +472,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://3news.com/business/agribusiness/kuapa-kokoo-galamsey-weather-cocoa-output-fall",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-11-29T20:33:15.358Z",
       "thread": "t-auto-2026-11-27-galamsey-erratic-weather-cause-unprecedented-decline-in-ghan"
     },
     {
@@ -271,7 +533,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SQUF0WGVtZ2MxYUV0bVpFVjZxdG1qOTJ3Vmx2dllkSGx3ZW5sTkRVQThta3Y4ZHo1dWEwT2pGYk5GQngwZGRFX2lJZXhEWGFQal96dnA0Q0RNcU5QanVB0gFcQVVfeXFMUGZFWFVKaFcxVWs0Z2xSLThqQzR2WndEYzA0R09ZTDROWGVEQVp5dTFuQ3ROcGxHOGx5YXVVaXlRVDhNc0Rhd0NoTUtZbWtSdy1pVklyZW9QRzNnUXY?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-20-when-the-rivers-heal-child-welfare-and-ghana-s-anti-galamsey"
+      "thread": "t-auto-2026-08-25-ghie-inducts-183-engineers-calls-for-stronger-action-on-gala"
     },
     {
       "id": "auto-2026-11-28-galamsey-we-know-the-kingpins-why-do-we-pretend-samson-s-tak",
@@ -3909,6 +4171,44 @@
       "verified": false
     },
     {
+      "id": "auto-2026-11-18-manso-keniago-mourns-six-killed-in-naimos-operation",
+      "date": "2026-11-18",
+      "category": "forest",
+      "title": "Manso Keniago mourns six killed in NAIMOS operation",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Manso Keniago mourns six killed in NAIMOS operation CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdGdDaHA1cDJYaDF5UlBuZ1JLeVczdmxTOFZlbjE1UnFsWTNCNENOdHJ3ZUJmQTlpbS1QRWFtS3BwX1B3Z01NWXdFYzlnRW5feDFCTUwtejItV3VNWHBzOHYwR1dpeUdERFBUMTkxc09YUEp2ZVNncUxaeW5yX005aW0xeW1GRlhTTWZacTlPVy14M3M?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMikwFBVV95cUxOdGdDaHA1cDJYaDF5UlBuZ1JLeVczdmxTOFZlbjE1UnFsWTNCNENOdHJ3ZUJmQTlpbS1QRWFtS3BwX1B3Z01NWXdFYzlnRW5feDFCTUwtejItV3VNWHBzOHYwR1dpeUdERFBUMTkxc09YUEp2ZVNncUxaeW5yX005aW0xeW1GRlhTTWZacTlPVy14M3M?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-18-manso-keniago-residents-mourn-six-killed-in-alleged-clash-wi",
+      "date": "2026-11-18",
+      "category": "forest",
+      "title": "Manso Keniago residents mourn six killed in alleged clash with NAIMOS personnel",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Manso Keniago residents mourn six killed in alleged clash with NAIMOS personnel Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3g1OWEwaTVDcWl5ZGNhc0hlRFpFNklRQUJocEs5dXhxRHg5SnN2MllkUXRleG05cjdHQ2x5eUpJQ3pqeV94Q2RLU3M5aU4xVW54QzdmdEZnVEVYWmgwaDl5dERqemJTS25pQkFsTU90SnJCTEJwMklkeFVobjZwM2dieWlHeWhzRkJMM0dPdTZZNjZJNnpNbTEtMErSAZsBQVVfeXFMTlFNeVNRbGh6WmR0YTI3SzFqRlRqem9BX004TFo5LUVhUUxZUnAyRER2MWNqcnFjdmRPWE1JZjV2cFY4QUZOQWFGTzVmVnVnMERTRWJRb3NYTk9RTlpGZ0lVV3QzVTdMaGlYZ0RKQjh4N2o2Nm16Qld3V0dkYjBqa1ZmbHI1ckNtRWhFYWc2VUdKenNUUlVnX1pqck0?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3g1OWEwaTVDcWl5ZGNhc0hlRFpFNklRQUJocEs5dXhxRHg5SnN2MllkUXRleG05cjdHQ2x5eUpJQ3pqeV94Q2RLU3M5aU4xVW54QzdmdEZnVEVYWmgwaDl5dERqemJTS25pQkFsTU90SnJCTEJwMklkeFVobjZwM2dieWlHeWhzRkJMM0dPdTZZNjZJNnpNbTEtMErSAZsBQVVfeXFMTlFNeVNRbGh6WmR0YTI3SzFqRlRqem9BX004TFo5LUVhUUxZUnAyRER2MWNqcnFjdmRPWE1JZjV2cFY4QUZOQWFGTzVmVnVnMERTRWJRb3NYTk9RTlpGZ0lVV3QzVTdMaGlYZ0RKQjh4N2o2Nm16Qld3V0dkYjBqa1ZmbHI1ckNtRWhFYWc2VUdKenNUUlVnX1pqck0?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
       "id": "auto-2026-11-17-police-national-security-have-no-mandate-to-conduct-anti-gal",
       "date": "2026-11-17",
       "category": "forest",
@@ -4490,6 +4790,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-19-methodist-church-ghana-calls-for-stronger-action-on-environm"
+    },
+    {
+      "id": "auto-2026-11-17-5-dead-gh-200-000-extortion-claims-gnassm-demands-naimos-pro",
+      "date": "2026-11-17",
+      "category": "forest",
+      "title": "5 Dead, GH¢200,000 extortion claims: GNASSM demands NAIMOS probe",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "5 Dead, GH¢200,000 extortion claims: GNASSM demands NAIMOS probe GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWpEeWY4aktmVVU1VzBSTDZIdnFyOHk1WmktbnFmMXhLNkFqVm5JVjRiUHZOcTFKRER3OHJId2ptN1lLQkkwQ0dwNm4wRUNOSWtYZzhub2gzSVZCZ1lYcEpFQnNYa3ZZbm1yc2dzWlpqbkpOazBoVG1jd05yRVRnVGJvdk5NS2ZpczhEdFZKcW5hZ2NLbkltRXRWRExXU1NYZE9VWnRBMkVCb2llVGQ5RkhmbTBzdlBjaTRzR2pn?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWpEeWY4aktmVVU1VzBSTDZIdnFyOHk1WmktbnFmMXhLNkFqVm5JVjRiUHZOcTFKRER3OHJId2ptN1lLQkkwQ0dwNm4wRUNOSWtYZzhub2gzSVZCZ1lYcEpFQnNYa3ZZbm1yc2dzWlpqbkpOazBoVG1jd05yRVRnVGJvdk5NS2ZpczhEdFZKcW5hZ2NLbkltRXRWRExXU1NYZE9VWnRBMkVCb2llVGQ5RkhmbTBzdlBjaTRzR2pn?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-11-16-miracles-aboagye-makes-explosive-galamsey-allegations-agains",
