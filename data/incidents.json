@@ -1,13 +1,53 @@
 {
-  "updated": "2026-11-29T20:33:23.073Z",
+  "updated": "2026-11-30T08:14:40.897Z",
   "counts": {
-    "total": 2162,
+    "total": 2168,
     "verified": 28,
-    "automated": 2134,
+    "automated": 2140,
     "earliest": "2024-07-01",
-    "latest": "2026-11-29"
+    "latest": "2026-11-30"
   },
   "incidents": [
+    {
+      "id": "auto-2026-11-30-kofi-bentil-to-mahama-sack-armah-buah-now-galamsey-fight-nee",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "Kofi Bentil to Mahama: sack Armah Buah now; galamsey fight needs new energy",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Kofi Bentil to Mahama: sack Armah Buah now; galamsey fight needs new energy Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWVGQmtOaFE3c0RPOF9YbUE5TndIWVFKYUhZOWh2VFZGWFhoUmJTQzdZQmlyd1M1Nl9nVmdmOWQ5R0MtZTg0elNjaVZ0U2FnUzZZemZPWWNkekhIUEg3dXhQTGZ3c0lNVUR0V3E3Umo3aG9WR19nWWdKUmhENmtVZEE2bU52d1dtN1FNbGktRzl2TDlvcFFzWTJQRUNtZW8?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWVGQmtOaFE3c0RPOF9YbUE5TndIWVFKYUhZOWh2VFZGWFhoUmJTQzdZQmlyd1M1Nl9nVmdmOWQ5R0MtZTg0elNjaVZ0U2FnUzZZemZPWWNkekhIUEg3dXhQTGZ3c0lNVUR0V3E3Umo3aG9WR19nWWdKUmhENmtVZEE2bU52d1dtN1FNbGktRzl2TDlvcFFzWTJQRUNtZW8?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-pol-2026-07-16-half-year"
+    },
+    {
+      "id": "auto-2026-11-30-stakeholders-call-for-ban-of-agrochemicals-push-for-adoption",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "Stakeholders call for ban of agrochemicals …Push for adoption of safe farming methods",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "THE growing threat of contaminated food, polluted water bodies and unsafe agricultural practices has prompted stakeholders in Ghana’s food and agricultural sector to call for an end to the use of banned agrochemicals and the adoption of safer farming methods. They warned that the misuse of agricultural chemicals, coupled with pollution from illegal mining, was … The post Stakeholders call for ban of agrochemicals …Pu",
+      "metrics": {},
+      "source": {
+        "name": "Ghanaian Times",
+        "url": "https://ghanaiantimes.com.gh/stakeholders-call-for-ban-of-agrochemicals-push-for-adoption-of-safe-farming-methods/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://ghanaiantimes.com.gh/stakeholders-call-for-ban-of-agrochemicals-push-for-adoption-of-safe-farming-methods/",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-11-30T08:10:59.012Z"
+    },
     {
       "id": "auto-2026-11-29-galamsey-threatens-oil-palm-industry-in-central-region-topp",
       "date": "2026-11-29",
@@ -309,6 +349,45 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-11-29-galamsey-is-costing-twifo-oil-palm-plantation-its-workers-an"
+    },
+    {
+      "id": "auto-2026-11-29-ndc-is-poisoning-our-rivers-through-galamsey-npp-s-paul-yand",
+      "date": "2026-11-29",
+      "category": "water",
+      "title": "NDC Is Poisoning Our Rivers through galamsey – NPP’s Paul Yandoh",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NDC Is Poisoning Our Rivers through galamsey – NPP’s Paul Yandoh MyNewsGh",
+      "metrics": {},
+      "source": {
+        "name": "MyNewsGh",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlU4TS1DZVFiLUdPLU8yeWhwclFWdEw3ODR0anJ3aGlpWGdMNDE5Q01mZUl5eDJ2dEszQ1d6dzlqTUkzNHFHQTNnWjZUYnZjSUJWVS1yVDFRdkttLVh3dU11S3BCSzhhQ2JYVUd3Z1Y1aURMdU5EV0M4YjllakR0RHFlYmtqMXdJWG1fR0xTcFU?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlU4TS1DZVFiLUdPLU8yeWhwclFWdEw3ODR0anJ3aGlpWGdMNDE5Q01mZUl5eDJ2dEszQ1d6dzlqTUkzNHFHQTNnWjZUYnZjSUJWVS1yVDFRdkttLVh3dU11S3BCSzhhQ2JYVUd3Z1Y1aURMdU5EV0M4YjllakR0RHFlYmtqMXdJWG1fR0xTcFU?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-29-kofi-bentil-proposes-six-point-review-of-mahama-s-galamsey-s",
+      "date": "2026-11-29",
+      "category": "forest",
+      "title": "Kofi Bentil proposes six-point review of Mahama’s galamsey strategy",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Kofi Bentil proposes six-point review of Mahama’s galamsey strategy MyNewsGh",
+      "metrics": {},
+      "source": {
+        "name": "MyNewsGh",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3lWTDc1T3VsTUdNM2ZQYnNsWXVMLXdRSVpJV3FMcDlRSFZOdDdHTGxleGxLUUZTS0FxNTFpTWR0Z3A4Z2x0T0hFX1dGT2tEZGVQeG1kOGR0TmxKVzdKVVRwT3Y1N19PX1daaTB5ZmVaZ0pBVEZpZ3kxdXgyNHhrV3dpQWZ3U0szc0FPVVAydXVXaXRzR25F?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3lWTDc1T3VsTUdNM2ZQYnNsWXVMLXdRSVpJV3FMcDlRSFZOdDdHTGxleGxLUUZTS0FxNTFpTWR0Z3A4Z2x0T0hFX1dGT2tEZGVQeG1kOGR0TmxKVzdKVVRwT3Y1N19PX1daaTB5ZmVaZ0pBVEZpZ3kxdXgyNHhrV3dpQWZ3U0szc0FPVVAydXVXaXRzR25F?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-22-galamsey-akufo-addo-s-gov-t-tried-and-failed-ndc-gov-t-is-no"
     },
     {
       "id": "auto-2026-11-28-live-the-keypoints-new-cedi-notes-galamsey-meeting-and-sanct",
@@ -829,6 +908,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-09-28-ghana-child-labour-monitoring-system-introduced-to-strengthe"
+    },
+    {
+      "id": "auto-2026-11-28-i-m-getting-tired-of-galamsey-kwasi-kwarteng",
+      "date": "2026-11-28",
+      "category": "forest",
+      "title": "I’m getting tired of galamsey – Kwasi Kwarteng",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "I’m getting tired of galamsey – Kwasi Kwarteng MyNewsGh",
+      "metrics": {},
+      "source": {
+        "name": "MyNewsGh",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmZ0tzRGRrcC1xY0pueldJYndFbkVaWjZKazFtd1IwQUljVWdEd2tsWlhldkFGcWRUVW5JX09LcnRxRU5sM3F3amwtc3ZkbXhOQ2dJZ1VRakZMbGRuM3JZMGtlcHhOMDA0ZGxzQTlqU2w4a3VXdnNTbg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMieEFVX3lxTFBmZ0tzRGRrcC1xY0pueldJYndFbkVaWjZKazFtd1IwQUljVWdEd2tsWlhldkFGcWRUVW5JX09LcnRxRU5sM3F3amwtc3ZkbXhOQ2dJZ1VRakZMbGRuM3JZMGtlcHhOMDA0ZGxzQTlqU2w4a3VXdnNTbg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-03-compare-galamsey-and-road-accidents-under-both-govts-kwasi-k"
     },
     {
       "id": "auto-2026-11-27-ghana-the-murky-world-of-galamsey",
@@ -4205,6 +4304,25 @@
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3g1OWEwaTVDcWl5ZGNhc0hlRFpFNklRQUJocEs5dXhxRHg5SnN2MllkUXRleG05cjdHQ2x5eUpJQ3pqeV94Q2RLU3M5aU4xVW54QzdmdEZnVEVYWmgwaDl5dERqemJTS25pQkFsTU90SnJCTEJwMklkeFVobjZwM2dieWlHeWhzRkJMM0dPdTZZNjZJNnpNbTEtMErSAZsBQVVfeXFMTlFNeVNRbGh6WmR0YTI3SzFqRlRqem9BX004TFo5LUVhUUxZUnAyRER2MWNqcnFjdmRPWE1JZjV2cFY4QUZOQWFGTzVmVnVnMERTRWJRb3NYTk9RTlpGZ0lVV3QzVTdMaGlYZ0RKQjh4N2o2Nm16Qld3V0dkYjBqa1ZmbHI1ckNtRWhFYWc2VUdKenNUUlVnX1pqck0?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3g1OWEwaTVDcWl5ZGNhc0hlRFpFNklRQUJocEs5dXhxRHg5SnN2MllkUXRleG05cjdHQ2x5eUpJQ3pqeV94Q2RLU3M5aU4xVW54QzdmdEZnVEVYWmgwaDl5dERqemJTS25pQkFsTU90SnJCTEJwMklkeFVobjZwM2dieWlHeWhzRkJMM0dPdTZZNjZJNnpNbTEtMErSAZsBQVVfeXFMTlFNeVNRbGh6WmR0YTI3SzFqRlRqem9BX004TFo5LUVhUUxZUnAyRER2MWNqcnFjdmRPWE1JZjV2cFY4QUZOQWFGTzVmVnVnMERTRWJRb3NYTk9RTlpGZ0lVV3QzVTdMaGlYZ0RKQjh4N2o2Nm16Qld3V0dkYjBqa1ZmbHI1ckNtRWhFYWc2VUdKenNUUlVnX1pqck0?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-18-manso-keniago-residents-mourn-six-killed-in-alleged-naimos-s",
+      "date": "2026-11-18",
+      "category": "forest",
+      "title": "Manso Keniago residents mourn six killed in alleged NAIMOS shooting",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Manso Keniago residents mourn six killed in alleged NAIMOS shooting Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT21HclFuMkNIWEF3dlZCQ2NNbUFtMmJZVGl2VHVfZzJZRWpiTVBJSl9Vd0ItNmNLV1VXX3EyNGlITUFKSzlVU1ZPbmZFcks4aWk3WHJmZUpOR2NGX011OXpTMkVxTnNUa1NvNWhDZERTQVFkMHdNYVFIQXE5c2ZIUnJPelFmMzRINnQ0SXNoaU12MXJhR0Fn?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilwFBVV95cUxOT21HclFuMkNIWEF3dlZCQ2NNbUFtMmJZVGl2VHVfZzJZRWpiTVBJSl9Vd0ItNmNLV1VXX3EyNGlITUFKSzlVU1ZPbmZFcks4aWk3WHJmZUpOR2NGX011OXpTMkVxTnNUa1NvNWhDZERTQVFkMHdNYVFIQXE5c2ZIUnJPelFmMzRINnQ0SXNoaU12MXJhR0Fn?oc=5",
       "via": "rss",
       "verified": false
     },
