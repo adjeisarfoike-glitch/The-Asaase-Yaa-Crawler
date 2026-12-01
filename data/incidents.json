@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30T08:14:40.897Z",
+  "updated": "2026-12-01T02:01:26.038Z",
   "counts": {
-    "total": 2168,
+    "total": 2196,
     "verified": 28,
-    "automated": 2140,
+    "automated": 2168,
     "earliest": "2024-07-01",
     "latest": "2026-11-30"
   },
@@ -47,6 +47,533 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-30T08:10:59.012Z"
+    },
+    {
+      "id": "auto-2026-11-30-sky-news-went-into-ghana-s-forests-to-film-galamsey-guns-and",
+      "date": "2026-11-30",
+      "category": "water",
+      "title": "Sky News went into Ghana's forests to film galamsey, guns and poisoned rivers",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Sky News went into Ghana's forests to film galamsey, guns and poisoned rivers 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10TlJvNUYxSnpwQXZRMUMzRkQxUWwtRWpRaldKekRYVlB4RXBrNS1rQnU3ZUo3eFowSVRaR2V0TEQ0NUFFVk11dWp2RzUyS1NtTHhKMWkzenJjbmRBcEVxcnZB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiYkFVX3lxTE10TlJvNUYxSnpwQXZRMUMzRkQxUWwtRWpRaldKekRYVlB4RXBrNS1rQnU3ZUo3eFowSVRaR2V0TEQ0NUFFVk11dWp2RzUyS1NtTHhKMWkzenJjbmRBcEVxcnZB?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-failure-is-not-an-option-lands-minister-charges-naimos-to-in",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "'Failure is not an option’ – Lands Minister charges NAIMOS to intensify galamsey fight",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "'Failure is not an option’ – Lands Minister charges NAIMOS to intensify galamsey fight Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0hTX0l0eDNZejYwaHY3WmxqdjVyajE5VDQ4N2tFdFNaZHZCaFR6QUJrRENWWG1FLWY0M1YtRkhOSnJ1ZkNuVjRGT0x0cmpzc2FDRWZ0T1dUMlVDaEdfcjk1VEdTX2pjM0p5bDdXNkY0UlBPQzFGdlpUSjBjNGlCM01KdEVPdmp2THRyWmhLSTN4aXA0SE1V0gGWAUFVX3lxTFBmSlFSRl8tZ0ZITUw4M0Z3dF9VNnNXU3lGZFFvQVJiemgyTUxsWmJTR3ZYSkxpcDRENXppM2tOX05LaWRrcUJidXV4QzUxV1VnbTR6TTliay1tdXo3cExVU2RGZ3FKa2h1RTZOdnJENnNOWm9qNVV5SnRKa0VubXJxUnFWWjg1RllwMHJscWZZUXlpRTFsQQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0hTX0l0eDNZejYwaHY3WmxqdjVyajE5VDQ4N2tFdFNaZHZCaFR6QUJrRENWWG1FLWY0M1YtRkhOSnJ1ZkNuVjRGT0x0cmpzc2FDRWZ0T1dUMlVDaEdfcjk1VEdTX2pjM0p5bDdXNkY0UlBPQzFGdlpUSjBjNGlCM01KdEVPdmp2THRyWmhLSTN4aXA0SE1V0gGWAUFVX3lxTFBmSlFSRl8tZ0ZITUw4M0Z3dF9VNnNXU3lGZFFvQVJiemgyTUxsWmJTR3ZYSkxpcDRENXppM2tOX05LaWRrcUJidXV4QzUxV1VnbTR6TTliay1tdXo3cExVU2RGZ3FKa2h1RTZOdnJENnNOWm9qNVV5SnRKa0VubXJxUnFWWjg1RllwMHJscWZZUXlpRTFsQQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-28-galamsey-mpohor-fiase-dce-police-commander-must-be-sentenced"
+    },
+    {
+      "id": "auto-2026-11-30-reflections-by-s-m-a-galamsey-we-cannot-afford-this-politica",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "REFLECTIONS BY S.M.A GALAMSEY: We cannot afford this political game",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "REFLECTIONS BY S.M.A GALAMSEY: We cannot afford this political game Business & Financial Times",
+      "metrics": {},
+      "source": {
+        "name": "Business & Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFIwM25IbkVrelRCbjlIM0NDQjZQc2Y0R0tKclpMU0xGX0NtVXAzLV83anJaWXpoSGZUSnY0MG5Pa3RzVEh3X0xoM3E5S1FlR3R3em5uWjkzVVA0V0Znd1h0WGdJcUN0clJNdlEzcnozMFdnalFJR2hsVVYwc1N0OHIxNUExVVp3OEdSS2FWNEtGNHhfLUh5OGxHcTBVbVUy?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFIwM25IbkVrelRCbjlIM0NDQjZQc2Y0R0tKclpMU0xGX0NtVXAzLV83anJaWXpoSGZUSnY0MG5Pa3RzVEh3X0xoM3E5S1FlR3R3em5uWjkzVVA0V0Znd1h0WGdJcUN0clJNdlEzcnozMFdnalFJR2hsVVYwc1N0OHIxNUExVVp3OEdSS2FWNEtGNHhfLUh5OGxHcTBVbVUy?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2026-04-30-mpatasie"
+    },
+    {
+      "id": "auto-2026-11-30-low-yields-of-cocoa-production-attributed-to-galamsey-and-ba",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "Low yields of cocoa production attributed to galamsey and bad weather",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Low yields of cocoa production attributed to galamsey and bad weather Ghana News Agency",
+      "metrics": {},
+      "source": {
+        "name": "Ghana News Agency",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDNDT09mRm1tZzBSc3oyU05vLXo3bzZtd1lSbEc0TnZaeVI3TlpzYlhZdGlvMEVQS1RCVXhOM2lGUDRqd1pnQlA2c1Fic3BNdnRxYnYyZFJ1VFhibm4tMGJjMmxrRVBoT2hSeU5CbFZfZzJYWmFTbnN5QkZiSzRHUTQzUFR2SmZ6aFpTYm5kT2h6YjBpNkNtU0Q1N0ZEZw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMingFBVV95cUxNMDNDT09mRm1tZzBSc3oyU05vLXo3bzZtd1lSbEc0TnZaeVI3TlpzYlhZdGlvMEVQS1RCVXhOM2lGUDRqd1pnQlA2c1Fic3BNdnRxYnYyZFJ1VFhibm4tMGJjMmxrRVBoT2hSeU5CbFZfZzJYWmFTbnN5QkZiSzRHUTQzUFR2SmZ6aFpTYm5kT2h6YjBpNkNtU0Q1N0ZEZw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-armah-kofi-buah-urges-naimos-to-expose-interference-in-galam",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "Armah-Kofi Buah Urges NAIMOS to Expose Interference in Galamsey Fight",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Armah-Kofi Buah Urges NAIMOS to Expose Interference in Galamsey Fight Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ybFFxT3puU3RxbF9ZQ2NTdnhnaXFFMlJza1hIOGZyU0FDWlpJclBVb3lZam1WWk9BNzBtQ2szMHZrMXpRTldmSTFHTFh6VkFuVW9HSXdZUnpQVDA1bTFj0gFcQVVfeXFMTWRnVWxZMnFlenpJc3cyQzM0THBCSWtHZzhGQWc5Nmlma0t2X2xKU2NsQ1JwOHYtNDBUcWlKeWZScGFDUHdYMVBMdFlTRW9lc3hFdFdTMXBWX2lvSWU?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ybFFxT3puU3RxbF9ZQ2NTdnhnaXFFMlJza1hIOGZyU0FDWlpJclBVb3lZam1WWk9BNzBtQ2szMHZrMXpRTldmSTFHTFh6VkFuVW9HSXdZUnpQVDA1bTFj0gFcQVVfeXFMTWRnVWxZMnFlenpJc3cyQzM0THBCSWtHZzhGQWc5Nmlma0t2X2xKU2NsQ1JwOHYtNDBUcWlKeWZScGFDUHdYMVBMdFlTRW9lc3hFdFdTMXBWX2lvSWU?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-04-christian-council-urges-ayariga-to-step-up-fight-against-gal"
+    },
+    {
+      "id": "auto-2026-11-30-we-want-to-farm-but-where-is-the-land-galamsey-land-inequali",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "‘We want to farm, but where is the land?’: Galamsey, land inequality frustrates young women rice farmers at Afere",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "‘We want to farm, but where is the land?’: Galamsey, land inequality frustrates young women rice farmers at Afere 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSTE3cmY1OW1YUFQtMWRORHNMaFA1MzdnSjQ2NGVVRjFEeTdfUS1RZWdFbER4dG1aM044cXBlOEJQQW9reFNxajU3MHY0dmNnZlB0eHJWVUZvM3ZuNGhhbG10Q0FQOUZ0QldDX1lRbGRDZFhYVWdTYWtKLTJNWVRmZGQybTY4OEZCNzJmVDl3Z2FQS1NTbkxla3JXWUQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinAFBVV95cUxPSTE3cmY1OW1YUFQtMWRORHNMaFA1MzdnSjQ2NGVVRjFEeTdfUS1RZWdFbER4dG1aM044cXBlOEJQQW9reFNxajU3MHY0dmNnZlB0eHJWVUZvM3ZuNGhhbG10Q0FQOUZ0QldDX1lRbGRDZFhYVWdTYWtKLTJNWVRmZGQybTY4OEZCNzJmVDl3Z2FQS1NTbkxla3JXWUQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-kofi-bentil-calls-for-sack-of-lands-minister-minerals-commis",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "Kofi Bentil calls for sack of Lands Minister, Minerals Commission CEO over galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Kofi Bentil calls for sack of Lands Minister, Minerals Commission CEO over galamsey 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUhsdkhMX0JXRkk2cTdoc0gycktLZHNkRmc5a3E1WUl5ZzFPRUw1OEhtYW1wMzdzTEFzUUdOUU50cWp5dHlURDBXY2E2NG5IbHdrbHpIYl91SFRvdThTREFVdU5ZSXJuSkNhZmdOVEdsa2EyMk5BMHdXMzBtNDRDOG9IbVdRQ2c?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUhsdkhMX0JXRkk2cTdoc0gycktLZHNkRmc5a3E1WUl5ZzFPRUw1OEhtYW1wMzdzTEFzUUdOUU50cWp5dHlURDBXY2E2NG5IbHdrbHpIYl91SFRvdThTREFVdU5ZSXJuSkNhZmdOVEdsa2EyMk5BMHdXMzBtNDRDOG9IbVdRQ2c?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-22-galamsey-akufo-addo-s-gov-t-tried-and-failed-ndc-gov-t-is-no"
+    },
+    {
+      "id": "auto-2026-11-30-ghana-on-alert-bank-cyber-attacks-rising-diesel-prices-galam",
+      "date": "2026-11-30",
+      "category": "arrest",
+      "title": "Ghana on Alert: Bank Cyber Attacks, Rising Diesel Prices & Galamsey Crackdown | JoyNews Today",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana on Alert: Bank Cyber Attacks, Rising Diesel Prices & Galamsey Crackdown | JoyNews Today Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kRGt5elE0eVVXMG9VdGRkT3NkS2ZPakZuWmFBbVBpX0FxMTV0QkMyTVNseHVySVdsN3U5U1BwX3lwX0NyMTIteHItUkk1OHltM3hBRHM0MHdMWDgzZXBNM1FqbULSAVxBVV95cUxPUmJVdUdqTWpsRUJrV1BBRVVXRjRvWkgyTmtvQnBEeUFUTFZSU2xZQUdRdWN3UXZDeElmTW5mUmZSVzdvRFdQZEo4UFhQT1dDalhNaXZ4aHU4LU4tXw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kRGt5elE0eVVXMG9VdGRkT3NkS2ZPakZuWmFBbVBpX0FxMTV0QkMyTVNseHVySVdsN3U5U1BwX3lwX0NyMTIteHItUkk1OHltM3hBRHM0MHdMWDgzZXBNM1FqbULSAVxBVV95cUxPUmJVdUdqTWpsRUJrV1BBRVVXRjRvWkgyTmtvQnBEeUFUTFZSU2xZQUdRdWN3UXZDeElmTW5mUmZSVzdvRFdQZEo4UFhQT1dDalhNaXZ4aHU4LU4tXw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-28-naimos-arrests-10-illegal-miners-seizes-equipment-in-savanna"
+    },
+    {
+      "id": "auto-2026-11-30-body-of-galamsey-security-guard-retrieved-from-pra-river",
+      "date": "2026-11-30",
+      "category": "water",
+      "title": "Body of galamsey security guard retrieved from Pra River",
+      "place": "Pra River",
+      "region": "Central",
+      "lat": 5.6,
+      "lon": -1.45,
+      "summary": "Body of galamsey security guard retrieved from Pra River Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2RXcGJtR09aa25wLXRwbkR3Rkowc2JJdHF4R05sbi13Yk5hUjZ1TDhzVTllNmsycmZrZk9mLUpoazdxTEl2T2FnZXRLRUNyeXpzT1RNSVB4UkdXa3NoVG0xdXJvODNPLUIzV005VDl6dHVKeFg2bHJJeDB4cTVQX0FXQVUwMlRVOExPRm5fUS01TG1vWjRn0gGWAUFVX3lxTE5SSnVBUkZrSElFdkZsMEl0OVRkWXQzdXUyUEdDLTM0OFFQRjU2R1FrLUxubzdkdGNLMHdSZXRKN1g4X2xCNURSV3N6NUREMC0wYzZ1dW8xQmpRU2hHSnFDeEkyb3FybnBsWV90aFpfd0FoTXV2YWdjODI5bW1XUTJiRDhlb2hxSmNNVGVpelh1ZUVOdUdLQQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2RXcGJtR09aa25wLXRwbkR3Rkowc2JJdHF4R05sbi13Yk5hUjZ1TDhzVTllNmsycmZrZk9mLUpoazdxTEl2T2FnZXRLRUNyeXpzT1RNSVB4UkdXa3NoVG0xdXJvODNPLUIzV005VDl6dHVKeFg2bHJJeDB4cTVQX0FXQVUwMlRVOExPRm5fUS01TG1vWjRn0gGWAUFVX3lxTE5SSnVBUkZrSElFdkZsMEl0OVRkWXQzdXUyUEdDLTM0OFFQRjU2R1FrLUxubzdkdGNLMHdSZXRKN1g4X2xCNURSV3N6NUREMC0wYzZ1dW8xQmpRU2hHSnFDeEkyb3FybnBsWV90aFpfd0FoTXV2YWdjODI5bW1XUTJiRDhlb2hxSmNNVGVpelh1ZUVOdUdLQQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-24-burkinab-used-okada-to-dodge-the-paga-border-on-their-way",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "24 Burkinabè used okada to dodge the Paga border on their way to galamsey, GIS says",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "24 Burkinabè used okada to dodge the Paga border on their way to galamsey, GIS says 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIQjJEWUtZRzhkZlpsdDR0NU5xNE9ZTnloa3llTm5jNC0xUTQ4NExTV1hlQUppalhva1hRdU1ra091S1hLQi1lcDNmcGpVMFNNZzgzYlI3eGp3dTZyZjA3aQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIQjJEWUtZRzhkZlpsdDR0NU5xNE9ZTnloa3llTm5jNC0xUTQ4NExTV1hlQUppalhva1hRdU1ra091S1hLQi1lcDNmcGpVMFNNZzgzYlI3eGp3dTZyZjA3aQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-gis-intercepts-24-burkinabe-nationals-allegedly-entering-gha",
+      "date": "2026-11-30",
+      "category": "arrest",
+      "title": "GIS intercepts 24 Burkinabe nationals allegedly entering Ghana to engage in galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "GIS intercepts 24 Burkinabe nationals allegedly entering Ghana to engage in galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVGNDbHJTajV5UlZrbEpoS0pVVmVOeG8tajd5cVlNVXN2Rk5vcDFjUkxFLWtsZ2RXclk5YTlIelhTVEM0WkRqOXhXRUdaSTYyQjhuT0dveVBZR1gtaUg4S2N4bHAxLUMxamJ4Y0NtS08waXhoTlVfemRpZHdfZXBTeHF5WHpzUEo4Yl9PbjlFVlJpdVgtd3V2Y9IBlwFBVV95cUxNMmNCRTNvWU52MHdCOGhnSzRFVGc2bUJzSGxNOUxPcmdVU0xEel9sbG5MYV9iRzU0U0Q4cUZ1VkUyUGlCemhDTkVfMFlKLTRHS19rSmI4OFhkME5OWWQ1S1UtdnV6aldjX2NMWXA5VzlrN08yRU5hcUVUbDZ3TDRMM2kwU2tfc1hzQTAwT1RhekFPSENPYmlN?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxOVGNDbHJTajV5UlZrbEpoS0pVVmVOeG8tajd5cVlNVXN2Rk5vcDFjUkxFLWtsZ2RXclk5YTlIelhTVEM0WkRqOXhXRUdaSTYyQjhuT0dveVBZR1gtaUg4S2N4bHAxLUMxamJ4Y0NtS08waXhoTlVfemRpZHdfZXBTeHF5WHpzUEo4Yl9PbjlFVlJpdVgtd3V2Y9IBlwFBVV95cUxNMmNCRTNvWU52MHdCOGhnSzRFVGc2bUJzSGxNOUxPcmdVU0xEel9sbG5MYV9iRzU0U0Q4cUZ1VkUyUGlCemhDTkVfMFlKLTRHS19rSmI4OFhkME5OWWQ1S1UtdnV6aldjX2NMWXA5VzlrN08yRU5hcUVUbDZ3TDRMM2kwU2tfc1hzQTAwT1RhekFPSENPYmlN?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-failure-is-not-an-option-lands-minister-tells-naimos-during-",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "'Failure is not an option’ – Lands Minister tells NAIMOS during working visit as galamsey fight intensifies",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "'Failure is not an option’ – Lands Minister tells NAIMOS during working visit as galamsey fight intensifies 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmtFYWdvR3JXUkxUZml2T0o4NDdGdHZYMXVqaUxpMUw4amRSXzU4VTBVMFhnNTdvaGkybzAxTmxEc0RLaEk5Ylkwb09yRmkzQU1xNTNmUzBtYlQ4X05icHFlV2FRYXNBeDd0Vk05eGYtTWNCd3J2YWJoT0Nmd0NOWHdCckU?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmtFYWdvR3JXUkxUZml2T0o4NDdGdHZYMXVqaUxpMUw4amRSXzU4VTBVMFhnNTdvaGkybzAxTmxEc0RLaEk5Ylkwb09yRmkzQU1xNTNmUzBtYlQ4X05icHFlV2FRYXNBeDd0Vk05eGYtTWNCd3J2YWJoT0Nmd0NOWHdCckU?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-28-galamsey-mpohor-fiase-dce-police-commander-must-be-sentenced"
+    },
+    {
+      "id": "auto-2026-11-30-kofi-bentil-calls-for-dismissal-of-lands-minister-minerals-c",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "Kofi Bentil calls for dismissal of Lands Minister, Minerals Commission CEO over galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Kofi Bentil calls for dismissal of Lands Minister, Minerals Commission CEO over galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNVEwWjRHVnFKcHF2djJGWkZVX1FWVW56dWk5TExjbk1rcGcyZW1wVUlvREpVQlZUamFkbThSLUZlOWpyZUVwdm9JT1lRemZNa0JKcGJZdW8wRzRONkp4bi10SWdQSHhqX2sybjBrOFhOVE1Yc0U2OVp3eElNN3RjOVFJNFBYQ0NSN0E5Zzd5aHNGM3ZzcWlYZkM2SdIBmgFBVV95cUxNRTN6R0dQXzhjWFR2NVRrUHFoSnhMTlpRQzRDN0pkazZGZm9wTUtRWkpTZ254YUZfMzlraXFiaVNVakRMX3gyUlVTQWVIZzZQZ040MnhOR3VibWhJOVJ0ZERTTGFrMmZfM1ZiMXZwMi1PZ0kyYTBBcHotSDBFVDhHeDkyOVZUT0NXallSMnN1WjJyVGM4U0VJLTZB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimwFBVV95cUxQNVEwWjRHVnFKcHF2djJGWkZVX1FWVW56dWk5TExjbk1rcGcyZW1wVUlvREpVQlZUamFkbThSLUZlOWpyZUVwdm9JT1lRemZNa0JKcGJZdW8wRzRONkp4bi10SWdQSHhqX2sybjBrOFhOVE1Yc0U2OVp3eElNN3RjOVFJNFBYQ0NSN0E5Zzd5aHNGM3ZzcWlYZkM2SdIBmgFBVV95cUxNRTN6R0dQXzhjWFR2NVRrUHFoSnhMTlpRQzRDN0pkazZGZm9wTUtRWkpTZ254YUZfMzlraXFiaVNVakRMX3gyUlVTQWVIZzZQZ040MnhOR3VibWhJOVJ0ZERTTGFrMmZfM1ZiMXZwMi1PZ0kyYTBBcHotSDBFVDhHeDkyOVZUT0NXallSMnN1WjJyVGM4U0VJLTZB?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-22-galamsey-akufo-addo-s-gov-t-tried-and-failed-ndc-gov-t-is-no"
+    },
+    {
+      "id": "auto-2026-11-30-sky-news-documentary-exposes-galamsey-destroying-ghana-s-for",
+      "date": "2026-11-30",
+      "category": "water",
+      "title": "Sky News Documentary Exposes Galamsey Destroying Ghana's Forests and Rivers",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Sky News Documentary Exposes Galamsey Destroying Ghana's Forests and Rivers Yen News",
+      "metrics": {},
+      "source": {
+        "name": "Yen News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT09rMC1VcmlSUzVQb3NzNVpCdGhqdEk3VzIxVktKUFp4Vjd1eUlqRXFqcGczazJ3dTdNSmRGNmR4VndFeXFtMkpUaE05NHZzWlpSZWdCZjd4SUprVUJFUENnWnZ3cHBhQU9QbVBMQVVoWXliczlOeW9CRWpQemNISHFNeWJBbmR5UjNNODR1RmJ3ZTN5ZDIydFd3QWN5X1JOWDROeVVR?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipgFBVV95cUxQT09rMC1VcmlSUzVQb3NzNVpCdGhqdEk3VzIxVktKUFp4Vjd1eUlqRXFqcGczazJ3dTdNSmRGNmR4VndFeXFtMkpUaE05NHZzWlpSZWdCZjd4SUprVUJFUENnWnZ3cHBhQU9QbVBMQVVoWXliczlOeW9CRWpQemNISHFNeWJBbmR5UjNNODR1RmJ3ZTN5ZDIydFd3QWN5X1JOWDROeVVR?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-mining-expert-says-military-raids-have-failed-to-end-galamse",
+      "date": "2026-11-30",
+      "category": "arrest",
+      "title": "Mining expert says military raids have failed to end galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Mining expert says military raids have failed to end galamsey NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemNxNU55UFJSOF9zSTNfZWV1aURPOTV0dXJCSktEVl9CclkzdS1OLVJsX2ttWERKUU1VcFRoR1ZoM0RsTUVfT3M1MWxlak9tQWZBc3pFaEM4MnhQWEJrTGFJMnJ5OFpqeEY2NElzOXlGMjRRQTY1ejM1NTZ1dnlQT2ItWGctZVM1OG5rSGl6WXg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMikAFBVV95cUxPemNxNU55UFJSOF9zSTNfZWV1aURPOTV0dXJCSktEVl9CclkzdS1OLVJsX2ttWERKUU1VcFRoR1ZoM0RsTUVfT3M1MWxlak9tQWZBc3pFaEM4MnhQWEJrTGFJMnJ5OFpqeEY2NElzOXlGMjRRQTY1ejM1NTZ1dnlQT2ItWGctZVM1OG5rSGl6WXg?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-lands-minister-urges-naimos-to-expose-galamsey-collaborators",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "Lands Minister urges NAIMOS to expose galamsey collaborators, strengthen community engagement",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Lands Minister urges NAIMOS to expose galamsey collaborators, strengthen community engagement Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWhETlhpcWJuNmJMS3NiU3hoZGJWbS05cUpVSzhmNTBlbVduOEl4Wlk2M1NXcWFYZjROWGg2b3BsQm9rWE8wZkdQNFZkR3dYMEVYRUNwaHFmelZURXQ2eFowUzNOdUdkU1lDcFRVczVRSEFsQkVPRDdsM1I0WnlmZHVDYkM3WWxvQk94NnBvVGhHSF9LWXVoVWlrc0tvUThYbUpaX3h5eHp1VnFHbUhzbDQ1R3ViUC1zbXdYdA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWhETlhpcWJuNmJMS3NiU3hoZGJWbS05cUpVSzhmNTBlbVduOEl4Wlk2M1NXcWFYZjROWGg2b3BsQm9rWE8wZkdQNFZkR3dYMEVYRUNwaHFmelZURXQ2eFowUzNOdUdkU1lDcFRVczVRSEFsQkVPRDdsM1I0WnlmZHVDYkM3WWxvQk94NnBvVGhHSF9LWXVoVWlrc0tvUThYbUpaX3h5eHp1VnFHbUhzbDQ1R3ViUC1zbXdYdA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-failure-is-not-an-option-lands-minister-urges-naimos-to-inte",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "‘Failure is not an option’ – Lands Minister urges NAIMOS to intensify galamsey fight",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "‘Failure is not an option’ – Lands Minister urges NAIMOS to intensify galamsey fight Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHlyV0RxdU1SVWNZMzJjS2Q4cDFxUHJsUEJtbW5PelVqTDNUdXFaM3p0bGJlajB4RDJNd3dPcU5TQ1RxQ0NxcUdzTGJxcTdYclpQV0Zqa3Y0X05wTkE4VTNmcGtkT252b1VxMEMyaUlkcmgwYTlpcUZpenhSNXRzZXZxSWgyd3I0Wm45clBPQkVjNXFXWTZjcGxSV3pqRFZTbW5jT05MTlZNUUUx?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHlyV0RxdU1SVWNZMzJjS2Q4cDFxUHJsUEJtbW5PelVqTDNUdXFaM3p0bGJlajB4RDJNd3dPcU5TQ1RxQ0NxcUdzTGJxcTdYclpQV0Zqa3Y0X05wTkE4VTNmcGtkT252b1VxMEMyaUlkcmgwYTlpcUZpenhSNXRzZXZxSWgyd3I0Wm45clBPQkVjNXFXWTZjcGxSV3pqRFZTbW5jT05MTlZNUUUx?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-28-galamsey-mpohor-fiase-dce-police-commander-must-be-sentenced"
+    },
+    {
+      "id": "auto-2026-11-30-sack-lands-minister-minerals-commission-ceo-over-galamsey-fi",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "Sack Lands Minister, Minerals Commission CEO over galamsey fight – Kofi Bentil",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Sack Lands Minister, Minerals Commission CEO over galamsey fight – Kofi Bentil Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHdXZ0dEZDFPSUV3ak5aSndkTmVfLURzT0MwM2FRQ3loQjBtcUJFa09zMnJjZF9GTUlrejk3ai15S3F6WEpBcHMycjM4aHRoQ2labGFOdVJ4NTQyNFdhR0tJQV9tTHZUY2dZT1paS0RkQm9SQ1NrVnVHTDlFMV9HMjJ3b1BLeWNZdVRPRGtXMDVNTnJTNVJvSEtneUZyRHdScmc0SmR3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHdXZ0dEZDFPSUV3ak5aSndkTmVfLURzT0MwM2FRQ3loQjBtcUJFa09zMnJjZF9GTUlrejk3ai15S3F6WEpBcHMycjM4aHRoQ2labGFOdVJ4NTQyNFdhR0tJQV9tTHZUY2dZT1paS0RkQm9SQ1NrVnVHTDlFMV9HMjJ3b1BLeWNZdVRPRGtXMDVNTnJTNVJvSEtneUZyRHdScmc0SmR3?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-22-galamsey-akufo-addo-s-gov-t-tried-and-failed-ndc-gov-t-is-no"
+    },
+    {
+      "id": "auto-2026-11-30-i-earn-800-monthly-from-galamsey-former-it-professional",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "'I earn $800 monthly from galamsey' – Former IT professional",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "'I earn $800 monthly from galamsey' – Former IT professional GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcHNnN2kzTG9IdF9LWjJmUFFER3d3VHVyYVNwQV80RTF6WFlYTFVDM0ttNC1LSlgwclBOaDhHekh4WElkakd5OS1QV2pnWmZjRG96YUw2TmFjRjBmX0F3UVAyRTZUN0c1R0hSREhKQVp5TnhSNEFFX0E4OUNlZ0xXcC1RWmFydHdaalF5aUtDY3Fsb2pHR041dzF6YjFCbWFhNnFKNzV6dXJqLS10QU1IbFp6YkM?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitAFBVV95cUxOcHNnN2kzTG9IdF9LWjJmUFFER3d3VHVyYVNwQV80RTF6WFlYTFVDM0ttNC1LSlgwclBOaDhHekh4WElkakd5OS1QV2pnWmZjRG96YUw2TmFjRjBmX0F3UVAyRTZUN0c1R0hSREhKQVp5TnhSNEFFX0E4OUNlZ0xXcC1RWmFydHdaalF5aUtDY3Fsb2pHR041dzF6YjFCbWFhNnFKNzV6dXJqLS10QU1IbFp6YkM?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-immigration-service-intercepts-24-burkinabe-nationals-allege",
+      "date": "2026-11-30",
+      "category": "arrest",
+      "title": "Immigration Service intercepts 24 Burkinabe nationals allegedly heading to Ghana for galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Immigration Service intercepts 24 Burkinabe nationals allegedly heading to Ghana for galamsey Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSG5qa1lDeUdjWGZZM1BJQnB2QVpJMWtnRUJMRjkyYVBrSFp2NjNnakVWc000blZlLVdEQTdnR2RISlk3NW9hblpmcmhrZFJaQThLQUhOUkl4ZmJxdkZBMGU5ZkVUR04ydy1EMkUzREZPUXd4bDZhRmFOcWw4dUl2UE93TFBOZ2wtY0NBYk9aNjNKT18wNTFHNmJtR3RXMXluZVVhLXlCN0xtMERiakctVG1rcWw1TVFQLVE?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiugFBVV95cUxNSG5qa1lDeUdjWGZZM1BJQnB2QVpJMWtnRUJMRjkyYVBrSFp2NjNnakVWc000blZlLVdEQTdnR2RISlk3NW9hblpmcmhrZFJaQThLQUhOUkl4ZmJxdkZBMGU5ZkVUR04ydy1EMkUzREZPUXd4bDZhRmFOcWw4dUl2UE93TFBOZ2wtY0NBYk9aNjNKT18wNTFHNmJtR3RXMXluZVVhLXlCN0xtMERiakctVG1rcWw1TVFQLVE?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-galamsey-pays-more-than-cocoa-farmer-considers-selling-farml",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "‘Galamsey pays more than cocoa’ - Farmer considers selling farmland",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "‘Galamsey pays more than cocoa’ - Farmer considers selling farmland GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXRyaVBQcklWdzhLY056QmV6MGlVN3ROZGljRFdJWGZONW5wNDlQQno0WEpUQzNvd2hyNXMwZnMtODNnZlZfWHRHZC1YejZtd2xGNGJCX3pfUmpxYl83NUNLZGZfcnNVTVBINFJ4ak5sZlJuN3NTcTJXc1R0V2xHZXFRenF0VU9IdlVFZ2xGLTdpZU5EaDlQNmlsSTBsS2Y1Nzg0U2NBblBvaHh5OU9yb0Jqb182TEFZYTZscmFrcw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXRyaVBQcklWdzhLY056QmV6MGlVN3ROZGljRFdJWGZONW5wNDlQQno0WEpUQzNvd2hyNXMwZnMtODNnZlZfWHRHZC1YejZtd2xGNGJCX3pfUmpxYl83NUNLZGZfcnNVTVBINFJ4ak5sZlJuN3NTcTJXc1R0V2xHZXFRenF0VU9IdlVFZ2xGLTdpZU5EaDlQNmlsSTBsS2Y1Nzg0U2NBblBvaHh5OU9yb0Jqb182TEFZYTZscmFrcw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-cocobod-commends-naimos-for-protecting-cocoa-farms",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "COCOBOD Commends NAIMOS For Protecting Cocoa Farms",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "COCOBOD Commends NAIMOS For Protecting Cocoa Farms DailyGuide Network",
+      "metrics": {},
+      "source": {
+        "name": "DailyGuide Network",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDkzTDRlanhFcW5iaW14WmRzNTdkcGZKdEhCS0ZUMlNkQTFsaG9OdjhyZDMwMUpKY1QtSUlQc3d4MDVHZ2Q3NkE2ME45TW1nRk42STZwUjdlaVhuOGQzQ1dzSVNicHBvYVdWYW1iT0dmMWpVSktiYU5MdnRLeUFvMS1oZFp5akhK?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDkzTDRlanhFcW5iaW14WmRzNTdkcGZKdEhCS0ZUMlNkQTFsaG9OdjhyZDMwMUpKY1QtSUlQc3d4MDVHZ2Q3NkE2ME45TW1nRk42STZwUjdlaVhuOGQzQ1dzSVNicHBvYVdWYW1iT0dmMWpVSktiYU5MdnRLeUFvMS1oZFp5akhK?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-04-galamsey-collapses-achiase-anumso-bridge"
+    },
+    {
+      "id": "auto-2026-11-30-a-big-cartel-runs-galamsey-adansi-north-dce-blows-alarm",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "A Big Cartel Runs Galamsey – Adansi North DCE Blows Alarm",
+      "place": "Adansi",
+      "region": "Ashanti",
+      "lat": 6.2,
+      "lon": -1.67,
+      "summary": "A Big Cartel Runs Galamsey – Adansi North DCE Blows Alarm MyNewsGh",
+      "metrics": {},
+      "source": {
+        "name": "MyNewsGh",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVUzQmlFNE1HSVhnUjBNYUhwY2VVeXhFaFdNNGF3WVl1bHdPSG84QlN6dGxYV1BKWmRmMXpqSGtUZjExZHpaOF9FcktHcnJlZUU4T2hjTFh2RjljNXk5U0g5QjRGLVpCRWs2eHp4UVhSTjFYVXd3dkZRa0dFMktZYmVSUmVTOHAx?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVUzQmlFNE1HSVhnUjBNYUhwY2VVeXhFaFdNNGF3WVl1bHdPSG84QlN6dGxYV1BKWmRmMXpqSGtUZjExZHpaOF9FcktHcnJlZUU4T2hjTFh2RjljNXk5U0g5QjRGLVpCRWs2eHp4UVhSTjFYVXd3dkZRa0dFMktZYmVSUmVTOHAx?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-11-30-mahama-assures-small-scale-miners-of-probe-into-manso-keniag",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "Mahama assures small-scale miners of probe into Manso Keniago shooting and alleged NAIMOS extortion – Association",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "President John Dramani Mahama has assured mining communities of his preparedness to investigate the fatal shooting incident at Manso Keniago and allegations of NAIMOS extortion in mining towns. The assurance was contained in a response from the Presidency to a petition submitted by the ABA Progressive Small Scale Miners Association. The petition of the Association […]",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/mahama-assures-small-scale-miners-of-probe-into-manso-keniago-shooting-and-alleged-naimos-extortion-association/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/mahama-assures-small-scale-miners-of-probe-into-manso-keniago-shooting-and-alleged-naimos-extortion-association/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-wat-2026-02-24-birim-pilot"
+    },
+    {
+      "id": "auto-2026-11-30-ghana-immigration-intercepts-24-burkina-faso-nationals-at-pa",
+      "date": "2026-11-30",
+      "category": "arrest",
+      "title": "Ghana Immigration intercepts 24 Burkina Faso nationals at Paga for illegal entry",
+      "place": "Navrongo",
+      "region": "Upper East",
+      "lat": 10.9,
+      "lon": -1.09,
+      "summary": "The Ghana Immigration Service (GIS) has intercepted 24 nationals of Burkina Faso at the Paga Border for illegally entering Ghana through an unapproved route. According to a statement issued on November 28, the individuals, aged between 19 and 41, were travelling on board an OA bus with registration number AS 8218-19 from Burkina Faso to Ghana. Intelligence gathered by the Service revealed that upon reaching the Burki",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/gis-intercepts-24-burkina-faso-nationals-at-paga-for-illegal-entry.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/gis-intercepts-24-burkina-faso-nationals-at-paga-for-illegal-entry.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-11-burkina-faso-to-kasoa-on-foot-man-completes-22-day-anti-gala"
+    },
+    {
+      "id": "auto-2026-11-30-president-assures-small-scale-miners-of-probe-into-manso-ken",
+      "date": "2026-11-30",
+      "category": "forest",
+      "title": "President assures small scale miners of probe into Manso Keniago shooting, alleged NAIMOS extortion",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "President John Dramani Mahama has assured mining communities of his preparedness to investigate the fatal shooting incident at Manso Keniago and allegations of NAIMOS extortion in mining towns. The assurance was contained in a response from the Presidency to a petition submitted by the ABA Progressive Small Scale Miners Association. The petition of the Association […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/president-assures-small-scale-miners-of-probe-into-manso-keniago-shooting-alleged-naimos-extortion/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/president-assures-small-scale-miners-of-probe-into-manso-keniago-shooting-alleged-naimos-extortion/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-wat-2026-02-24-birim-pilot"
+    },
+    {
+      "id": "auto-2026-11-30-ghana-c-te-d-ivoire-yet-to-hold-direct-talks-on-illegal-mini",
+      "date": "2026-11-30",
+      "category": "policy",
+      "title": "Ghana, Côte d’Ivoire yet to hold Direct talks on illegal mining – Zanetor Agyeman-Rawlings",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana and Côte d’Ivoire are yet to begin direct bilateral discussions on illegal mining and its potential environmental impact on the Ivorian side of their shared border. Minister of Science and Environment, Dr Zanetor Agyeman-Rawlings, disclosed this, indicating that arrangements are underway for the two countries to engage directly on the matter. She said the […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/ghana-cote-divoire-yet-to-hold-direct-talks-on-illegal-mining-zanetor-agyeman-rawlings/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/ghana-cote-divoire-yet-to-hold-direct-talks-on-illegal-mining-zanetor-agyeman-rawlings/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-11-29-galamsey-threatens-oil-palm-industry-in-central-region-topp",
@@ -1869,6 +2396,26 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMizAFBVV95cUxQRzNQX0R1LUNNYzRoWmRoTzVNR0Z6bUdnMFlRb3BxM0JFbEJNVU5GUzB1V0lHSV9EODNpVW1qY0YtREdxVTlzZDl2T3VBT3Y4Szd6VU9xb19fYUVfVnByd1hOV2hzUW53ZVk0TmZIUGtyaU1zWDlHeEd4UlVuem83X1RsLVhLQngzMGNxZUtwTExrUi1lNjdfMGVHMzFpcElWeE01bXFVNjZITC0zWVNEUnEyMzlQelRmQU9jY2dZWXE2WUpRYm9LbGNEMHE?oc=5",
       "via": "rss",
       "verified": false
+    },
+    {
+      "id": "auto-2026-11-26-illegal-chainsaw-operations-hit-gridco-13-naimos-impostors-r",
+      "date": "2026-11-26",
+      "category": "prosecution",
+      "title": "Illegal Chainsaw Operations Hit GRIDCo, 13 NAIMOS Impostors Remanded, ICU Petitions Mahama |JN Today",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Illegal Chainsaw Operations Hit GRIDCo, 13 NAIMOS Impostors Remanded, ICU Petitions Mahama |JN Today Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tTTlVdksxbEhURkIyRXRIbmE1VDRlNzUwT2lnTjM0M1pVRVhXdXNvbUt4OExGYnA4SFQtRm1KZEhuV01FcF9WV2lkQ0xuVWVFNmg3OWwwckh2dlZwS2NMeFpaNjPSAVxBVV95cUxORkNrM3laeXh5VFU0bEhsUE5sSzI3RkhzRTVTSnNLZXh4SEF0azlmX0d1MW1HSGtrYXZ2U2YxNDlsZ2g5aUVRT1k1Si0ySHBQb3ZFTzBCSTY5RVVYbQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tTTlVdksxbEhURkIyRXRIbmE1VDRlNzUwT2lnTjM0M1pVRVhXdXNvbUt4OExGYnA4SFQtRm1KZEhuV01FcF9WV2lkQ0xuVWVFNmg3OWwwckh2dlZwS2NMeFpaNjPSAVxBVV95cUxORkNrM3laeXh5VFU0bEhsUE5sSzI3RkhzRTVTSnNLZXh4SEF0azlmX0d1MW1HSGtrYXZ2U2YxNDlsZ2g5aUVRT1k1Si0ySHBQb3ZFTzBCSTY5RVVYbQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-28-naimos-arrests-10-illegal-miners-seizes-equipment-in-savanna"
     },
     {
       "id": "auto-2026-11-25-naimos-to-extend-galamsey-operation-to-other-water-bodies-be",
@@ -8819,8 +9366,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZmhuZ3dSQlNYc1l4NVZwMU5kX1FXbHZfVVRDcjQwbmY2SlplZjNOVTdmNm9ZMVdDd2tidzlLZm82OTJCcFRTU3Z2NElWVGc0ZkNDRk1pRkY3dWZJWFFUWHBIMU1Vd3RQMi1HQlo3aXNwRjBDR19ON0tNX1BERWMtV2JCazFONkRCdDZPNmNhOGNkM2JpczdIYlVzMGtMdnJUV2xMZUVoNC1rQW1GS042S2xZYjNUMXBKMVJFSlBGbmZKWlhjUWFUX0h2bDg4UFF5aDVtZWZuWjVqVnplM1pTbkxxa1k1WFVacUpFY2JJVzduS3pf?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
+      "verified": false
     },
     {
       "id": "auto-2026-11-09-galamsey-polluted-rivers-could-take-100-years-to-recover-lan",
@@ -8944,7 +9490,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-08T22:00:32.412Z",
-      "thread": "t-pol-2026-07-16-half-year"
+      "thread": "t-auto-2026-11-08-what-kofi-wayo-said-about-galamsey-years-ago"
     },
     {
       "id": "auto-2026-11-08-galamsey-polluted-rivers-and-lands-may-take-100-to-300-years",
@@ -8985,7 +9531,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-09T06:20:48.109Z",
-      "thread": "t-pol-2026-07-16-half-year"
+      "thread": "t-auto-2026-11-08-what-kofi-wayo-said-about-galamsey-years-ago"
     },
     {
       "id": "auto-2026-11-07-galamsey-fight-divert-gh-150m-of-proposed-naimos-funding-to-",
@@ -9106,7 +9652,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-06T19:21:18.865Z",
-      "thread": "t-auto-2026-08-21-galamsey-is-destroying-ghana-s-cognitive-future-one-iq-point"
+      "thread": "t-auto-2026-08-01-akim-oda-mp-challenges-birim-central-mce-to-seek-court-actio"
     },
     {
       "id": "auto-2026-11-06-eu-warns-galamsey-is-undermining-development-investments-in-",
@@ -10996,7 +11542,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-03T00:56:58.219Z",
-      "thread": "t-auto-2026-07-28-galamsey-mpohor-fiase-dce-police-commander-must-be-sentenced"
+      "thread": "t-auto-2026-07-30-in-the-galamsey-issue-the-dce-doesn-t-have-power-to-arrest-b"
     },
     {
       "id": "auto-2026-11-02-fight-against-galamsey-13-arrested-for-illegal-mining-on-the",
@@ -13470,7 +14016,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmpNY0ZYYWRNTm9sOXZCWEV5VWJBZDcxT3laekFZTVBDMWg0UmRZRU5JNHRGMnY0TjMteDhHdFAzVjB5VGhIUFNqb1N4SnQwY29NZTBiU2dERWZmOHEzaFFSS21hUjdXRGJmTDNXQjdRYU9qbktLUjdnY2tMQ2ZFN1RjN1hhc2ZSdlByR0t2RGhUZWJmUmJ3VDYwSWtqcXduS0NsS210YlZEazFxTlBSaG5QS1JTTWlkcnpkcW1oYjFtcG90Y0tDTmp2N2ZRZw?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-30-no-hiding-place-why-the-mpohor-fiase-galamsey-case-must-be-t"
+      "thread": "t-auto-2026-10-30-two-unit-committee-members-among-4-arrested-for-leasing-land"
     },
     {
       "id": "auto-2026-10-30-this-saturday-on-prime-insight-npp-restructuring-galamsey-fi",
@@ -13608,8 +14154,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwJBVV95cUxOYnpHYW9UMy1qdEpwcWxjU1JTTHI5cWxhS0toM3VWN0tSRzlaWWdDTGZWcjdFcmFQcWZ1cGRaUGRuVzJqcVQwa2lJOGJKSU5paXBZRF84VEtwakVkdHJoRXZzcjJnRjM3TDNhb1VENzBjdU1abmtwQm8wYlpGNzRfekNyYkJmTldVWldubEpzdGxMU2JkNzBXREV1eU0xa0pzdHZfSGl6MmtMdkVwYWF0Nk5kZGhQcld1ZmZjdnpNbl9XWTM0SzFDTk5sRmdDMXc4a283VkxtM0tJM29BbTRtOU9JV29kUmZmNEpfZVNkaW5WTnhOMEFkbUc4WG5OMDVobTdESDdtUGZVTGFpUWlF?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
+      "verified": false
     },
     {
       "id": "auto-2026-10-30-mahama-more-determined-to-fight-galamsey-than-akufo-addo-sam",
@@ -21736,7 +22281,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNG9rLXRpRmxDbkdUY1V2empWZHdXMEw0QlFqbXAzUHAyMXJKNlUzVDVaeWtvTkhKaWtDWHVVTDVTS3h3T0VUTExvemoyWUJqODVlZFp6N3ZQQmgxZ1JMTER4ZVVVN0ROb1BmOTFnV0ZIOV9sWUxXazh6TnJPcEpyckxOeTkzYWtRTVctbW5Na29XUUc4bDExZWhkdnVPSVZ2YkkxUjU2ZEI5RHpJeS0zUVpiRFVRN3p6Wi1US2R2T0xaUU9BUlltNg?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-10-11T21:55:33.170Z"
+      "archivedAt": "2026-10-11T21:55:33.170Z",
+      "thread": "t-auto-2026-10-11-burkina-faso-to-kasoa-on-foot-man-completes-22-day-anti-gala"
     },
     {
       "id": "auto-2026-10-11-galamsey-fight-suspend-small-scale-mining-enforce-stricter-r",
@@ -33264,8 +33810,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qT25UN3lUMGpiTS1nTVB2Q1hXY3l4MWVtMWgxY0d1eDBHQjI2bnVLTE9HNFItRXhkVjVRYVlPV3RETldWcDhIanZPblEwZEN2dHV3MmhZckRjaFk3TTluWWh0MA?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-01-akim-oda-mp-challenges-birim-central-mce-to-seek-court-actio"
+      "verified": false
     },
     {
       "id": "auto-2026-08-26-presbyterian-moderator-on-galamsey-corruption-agenda-111-and",
@@ -35412,8 +35957,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFVxZkNBQ3gyNE40Zlp6U3dFQ0NDNG45MWZJWF8zVGF6NVlKNHZMSU1hdFN2SG5ITjJla3hWV0d2SmRfWEc0NFlybUNLMkcyaTFIZmVBRnVXN3ZsMzNkZnlEeC1IRzRTRVlwT3RMLVRUUXEwLUtfekdNOGdWZmpaeGlFVlVtNUZKZ1VLZjFhT2VrWFZ6dVHSAZYBQVVfeXFMT1BVcWZDQUN4MjRONGZaelN3RUNDQzRuOTFmSVhfM1RhejVZSjR2TElNYXRTdkhuSE4yZWt4VldHdkpkX1hHNDRZcm1DSzJHMmkxSGZlQUZ1Vzd2bDMzZGZ5RHgtSEc0U0VZcE90TC1UVFFxMC1LX3pHTThnVmZqWnhpRVZVbTVGSmdVS2YxYU9la1hWenVR?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-21-galamsey-is-destroying-ghana-s-cognitive-future-one-iq-point"
+      "verified": false
     },
     {
       "id": "auto-2026-08-21-panama-arrested-six-people-accused-of-diverting-a-stream-s-c",
