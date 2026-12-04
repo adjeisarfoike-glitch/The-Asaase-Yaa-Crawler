@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-04T07:59:56.169Z",
+  "updated": "2026-12-04T20:50:54.815Z",
   "counts": {
-    "total": 2249,
+    "total": 2273,
     "verified": 28,
-    "automated": 2221,
+    "automated": 2245,
     "earliest": "2024-07-01",
     "latest": "2026-12-04"
   },
@@ -91,6 +91,263 @@
       "verified": false,
       "archivedAt": "2026-12-04T07:54:07.189Z",
       "thread": "t-auto-2026-08-24-galamsey-crisis-some-people-in-government-are-involved-mines"
+    },
+    {
+      "id": "auto-2026-12-04-unemployment-is-no-excuse-for-galamsey-dormaahene-tells-yout",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "Unemployment is no excuse for galamsey – Dormaahene tells youth",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Unemployment is no excuse for galamsey – Dormaahene tells youth CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHRzT3RqNW9yemFKM1I4ay1lVTBpVm1LNGxfaVdqSGdlX0VSWFBBYkgzT3RFZm5IdThDc25WR0djZXUzYVVqejhfa29zMzlsSmt6a3FGaHpoYjFRZjNnZHVEaGpNdW94MlNlQ3o0U1FaOXU1WXVkVUN5ekFibERxZi16aWloQVhKaGdySWthTE9aYnZ6RnJsTVJ4ZHFpNVps?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHRzT3RqNW9yemFKM1I4ay1lVTBpVm1LNGxfaVdqSGdlX0VSWFBBYkgzT3RFZm5IdThDc25WR0djZXUzYVVqejhfa29zMzlsSmt6a3FGaHpoYjFRZjNnZHVEaGpNdW94MlNlQ3o0U1FaOXU1WXVkVUN5ekFibERxZi16aWloQVhKaGdySWthTE9aYnZ6RnJsTVJ4ZHFpNVps?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-04T20:45:43.040Z"
+    },
+    {
+      "id": "auto-2026-12-04-ghana-s-future-food-production-at-risk-as-youth-abandon-farm",
+      "date": "2026-12-04",
+      "category": "arrest",
+      "title": "Ghana’s future food production at risk as youth abandon farming for galamsey – Peasant Farmers",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana’s future food production at risk as youth abandon farming for galamsey – Peasant Farmers CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGxZdVRjbTUyUW80OWdyYjhEblh6YmxUV1NENjJWdy0wajhvUWRnUVAtbWNHOEgzeE5XTDFRSE9tVzJfa0EtUTRLUHRibW1scHNmVlhQVTd6SlhBNmtueVR4My0xUk1NUWs4Vjhta044RFBPNTZHN0lacFZfNUhIX05yY1AwdHlVZGQzeU1INlc4OVg3eUVuUWNjUWJKeEtoQ055MEhmWm1raHBLM0RDR2o5ek5iOE1iUUd3Y1pFaENndjlSMlNUSQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGxZdVRjbTUyUW80OWdyYjhEblh6YmxUV1NENjJWdy0wajhvUWRnUVAtbWNHOEgzeE5XTDFRSE9tVzJfa0EtUTRLUHRibW1scHNmVlhQVTd6SlhBNmtueVR4My0xUk1NUWs4Vjhta044RFBPNTZHN0lacFZfNUhIX05yY1AwdHlVZGQzeU1INlc4OVg3eUVuUWNjUWJKeEtoQ055MEhmWm1raHBLM0RDR2o5ek5iOE1iUUd3Y1pFaENndjlSMlNUSQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-04T20:46:14.096Z",
+      "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
+    },
+    {
+      "id": "auto-2026-12-04-banning-galamsey-alone-will-not-bring-youth-into-farming-kha",
+      "date": "2026-12-04",
+      "category": "policy",
+      "title": "Banning galamsey alone will not bring youth into farming – Khadijah Ama Williams",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Banning galamsey alone will not bring youth into farming – Khadijah Ama Williams Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVVaakNXTmQyNFNhVGV6NlRybFZjaXhxRUNjUkVoRk5VaXoyQTJ4ZkRLcHMxNEt3d0NRZHdRUkNaVm04Y09FMFFTUk1qZXFCbWdrS1B5cWdsbm1CRzRFdjU5b3d6OHItUC1JTXZaVDRMcXFVUk14NXU4bDJ0MUtxXzd0NDBnVm1vaVkzUnlhYUFZcGY1dERJQzV1ZFNkZW5JV0FBWkxn?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVVaakNXTmQyNFNhVGV6NlRybFZjaXhxRUNjUkVoRk5VaXoyQTJ4ZkRLcHMxNEt3d0NRZHdRUkNaVm04Y09FMFFTUk1qZXFCbWdrS1B5cWdsbm1CRzRFdjU5b3d6OHItUC1JTXZaVDRMcXFVUk14NXU4bDJ0MUtxXzd0NDBnVm1vaVkzUnlhYUFZcGY1dERJQzV1ZFNkZW5JV0FBWkxn?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-04-bole-farmer-wins-top-award-galamsey-weather-threaten-cocoa-p",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "Bole farmer wins top award; Galamsey, weather threaten cocoa production | 04-12-2026",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Bole farmer wins top award; Galamsey, weather threaten cocoa production | 04-12-2026 Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzXzMtczRyazhjaThlLWlKOEJMSW9ZMlZGdzNpWHhBbG1hS21qY0hfeGtwMnR2M0FMaGg0UUN3dTN4V2dNN1o2UTc1YWVCVGRNc2xFcWFkVk0xVllZRnhtWVBhakXSAVxBVV95cUxPbGpmdzlSZlpnVFhCRWlzeTRCczRQMGwwaUZRdE4yRFB4bGI5WmV1bE5HaW1peWh3WkVpbjFJNGxfX3RHSGdrRzRZU3Bsc3JydmNMMm5hdU5oSW1aMg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzXzMtczRyazhjaThlLWlKOEJMSW9ZMlZGdzNpWHhBbG1hS21qY0hfeGtwMnR2M0FMaGg0UUN3dTN4V2dNN1o2UTc1YWVCVGRNc2xFcWFkVk0xVllZRnhtWVBhakXSAVxBVV95cUxPbGpmdzlSZlpnVFhCRWlzeTRCczRQMGwwaUZRdE4yRFB4bGI5WmV1bE5HaW1peWh3WkVpbjFJNGxfX3RHSGdrRzRZU3Bsc3JydmNMMm5hdU5oSW1aMg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-04T20:47:03.966Z"
+    },
+    {
+      "id": "auto-2026-12-04-dormaahene-highlights-impact-of-galamsey-to-mahama-in-speech",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "Dormaahene highlights impact of galamsey to Mahama in speech during 2026 National Farmers' Day",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Dormaahene highlights impact of galamsey to Mahama in speech during 2026 National Farmers' Day Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAydVR5Z0ZDTk50czhFWThRSnVLdlNqaUZ1VHEyakxQZDdZNm9oaWFYYWhQVUhiWWJmX0U2S3I3WjdxVDBjajR3Sm83RlBrREoyVlBpRERmaXVjS0t4cC0xMnJjMNIBXEFVX3lxTE1BcENyRk5VckdHd0F4ODkyVHIxN28xU1FPNzZScDZsWHpCdFk0YkFVUXFibUE3X0Zmay1Yd2c0RzNRdFhHODJFenpfdG9EMTVEUk9JZUFaYmNuSXVJ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTFAydVR5Z0ZDTk50czhFWThRSnVLdlNqaUZ1VHEyakxQZDdZNm9oaWFYYWhQVUhiWWJmX0U2S3I3WjdxVDBjajR3Sm83RlBrREoyVlBpRERmaXVjS0t4cC0xMnJjMNIBXEFVX3lxTE1BcENyRk5VckdHd0F4ODkyVHIxN28xU1FPNzZScDZsWHpCdFk0YkFVUXFibUE3X0Zmay1Yd2c0RzNRdFhHODJFenpfdG9EMTVEUk9JZUFaYmNuSXVJ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-04T20:47:29.352Z"
+    },
+    {
+      "id": "auto-2026-12-04-mahama-can-never-end-galamsey-because-he-is-a-human-being-nd",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "Mahama can never end galamsey because he is a human being – NDC’s Mohammed Alhassan",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Mahama can never end galamsey because he is a human being – NDC’s Mohammed Alhassan GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSVh1RGR0ajRFeHNsZGdOY3FGaEJTWW85b3ZtVVJsYXVQc01idG50T1k1eFlpck5uQWc3RWdPTGVoemloTGFYcFZ0a3JJS09LVzd3ejZvNkRHRzZYS1hJb2NSSl92WWdNOTVTU2F6Tk0xd2ljTkZjX1F4VVAyYmwtVGp1d1RwSmRPbmw1TVhUdUc5UjdoM1gxS0JsOE80RG5ISXE4ZGlRX3F4OXVJQzFrWERYSDZ1amZLVTJ1ZGpUMFR1am1nWGZISW1iWkFpLXNOTzhSNUFldw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSVh1RGR0ajRFeHNsZGdOY3FGaEJTWW85b3ZtVVJsYXVQc01idG50T1k1eFlpck5uQWc3RWdPTGVoemloTGFYcFZ0a3JJS09LVzd3ejZvNkRHRzZYS1hJb2NSSl92WWdNOTVTU2F6Tk0xd2ljTkZjX1F4VVAyYmwtVGp1d1RwSmRPbmw1TVhUdUc5UjdoM1gxS0JsOE80RG5ISXE4ZGlRX3F4OXVJQzFrWERYSDZ1amZLVTJ1ZGpUMFR1am1nWGZISW1iWkFpLXNOTzhSNUFldw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-04-galamsey-erratic-weather-threaten-ghana-s-cocoa-production-k",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "Galamsey, Erratic Weather Threaten Ghana's Cocoa Production - Kuapa Kokoo Sounds Alarm | AM News",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey, Erratic Weather Threaten Ghana's Cocoa Production - Kuapa Kokoo Sounds Alarm | AM News Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CWHZmc1BTemR5WWg0ZWZOMVl1QU8tUzJLX2xHbWRmVGYwY0JlNlpaQnhJQWRwbXlvRW5hbUVvamFPXzFySEUzMHJfQTNCSEZNQU5NazVRQXYxU0Y3ajh5Z1hxbXPSAVxBVV95cUxQYzNGLXFPbW1NdUFjMTN2OVAyS3YxbEtkdmRLdC0teEdZZlJkWS02QnRuSlA3ZnZKRkNDMXE2eUdjN1dSbmN6ZUtxSHVtc2VveW1uV08wOXk3Vm91eA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CWHZmc1BTemR5WWg0ZWZOMVl1QU8tUzJLX2xHbWRmVGYwY0JlNlpaQnhJQWRwbXlvRW5hbUVvamFPXzFySEUzMHJfQTNCSEZNQU5NazVRQXYxU0Y3ajh5Z1hxbXPSAVxBVV95cUxQYzNGLXFPbW1NdUFjMTN2OVAyS3YxbEtkdmRLdC0teEdZZlJkWS02QnRuSlA3ZnZKRkNDMXE2eUdjN1dSbmN6ZUtxSHVtc2VveW1uV08wOXk3Vm91eA?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-27-galamsey-erratic-weather-cause-unprecedented-decline-in-ghan"
+    },
+    {
+      "id": "auto-2026-12-04-dormaahene-urges-youth-to-abandon-galamsey-warns-against-con",
+      "date": "2026-12-04",
+      "category": "arrest",
+      "title": "Dormaahene urges youth to abandon galamsey, warns against confronting security personnel",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Dormaahene urges youth to abandon galamsey, warns against confronting security personnel Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcXJ0ZUF1TGYyRWRIWXNGWml6LUxGeFFaMXUzcnRWeEE4VjQ2Skgxb1R2aDUyUXlhSjVVbGl0MWtKZTVIX1U2RV8xN1BjN09DaGtvbDEwamZ4OHJQc3dYVnQwMU5YYko3Rzc1SFI5eUVSVmZmQzRzV084OUtqdzVNb1ZoR1VrXzloOTl5Q0ctWFV1WVBPdHpyZ3RpYm9ZclhOYlA3aFlrdlNQZFNzUnFiRnR0YVQzZw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitgFBVV95cUxNcXJ0ZUF1TGYyRWRIWXNGWml6LUxGeFFaMXUzcnRWeEE4VjQ2Skgxb1R2aDUyUXlhSjVVbGl0MWtKZTVIX1U2RV8xN1BjN09DaGtvbDEwamZ4OHJQc3dYVnQwMU5YYko3Rzc1SFI5eUVSVmZmQzRzV084OUtqdzVNb1ZoR1VrXzloOTl5Q0ctWFV1WVBPdHpyZ3RpYm9ZclhOYlA3aFlrdlNQZFNzUnFiRnR0YVQzZw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-04-eastern-region-regsec-raids-illegal-mining-sites-near-kibi-s",
+      "date": "2026-12-04",
+      "category": "arrest",
+      "title": "Eastern Region: REGSEC raids illegal mining sites near Kibi schools, burns equipment, declares environment security zone",
+      "place": "Eastern Region",
+      "region": "Eastern",
+      "lat": 6.09,
+      "lon": -0.26,
+      "summary": "Eastern Region: REGSEC raids illegal mining sites near Kibi schools, burns equipment, declares environment security zone Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVVfbGVvMlg1RXVWRmE5Y3FJcmpxcEV0V1lJcTA5SnFtTXFTQ1J6emF3emMtS241enZPdV9oSHdRUGdmUFQ5MTFrOEtuQ3ozdjRQblZ0bkR2a3lvYXp3VVcxWUJNY2Rhbk8zSmcybTR6c24tU29pa2FVV1ZSQ0dDMEpxamh3ekk1QUQxTXFhMlNZZ01TOXEwU1c3Q3d1OFdvRW9scnpURi1VV2RVaV8zZXJSRVJaVlhpZWlDUkZjMXk1VTQ1ZTY3Z2NYWjNmSGxxM0VIM2F6bUNudw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVVfbGVvMlg1RXVWRmE5Y3FJcmpxcEV0V1lJcTA5SnFtTXFTQ1J6emF3emMtS241enZPdV9oSHdRUGdmUFQ5MTFrOEtuQ3ozdjRQblZ0bkR2a3lvYXp3VVcxWUJNY2Rhbk8zSmcybTR6c24tU29pa2FVV1ZSQ0dDMEpxamh3ekk1QUQxTXFhMlNZZ01TOXEwU1c3Q3d1OFdvRW9scnpURi1VV2RVaV8zZXJSRVJaVlhpZWlDUkZjMXk1VTQ1ZTY3Z2NYWjNmSGxxM0VIM2F6bUNudw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-09-galamsey-atronie-residents-block-road-over-destruction-of-ri"
+    },
+    {
+      "id": "auto-2026-12-04-galamsey-is-not-the-only-way-to-make-money-2026-national-bes",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "‘Galamsey is not the only way to make money’ – 2026 National Best Farmer",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, has urged the youth to explore opportunities in agriculture rather than engage in illegal small-scale mining, popularly known as galamsey.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/galamsey-is-not-the-only-way-to-make-money-2026-national-best-farmer/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-is-not-the-only-way-to-make-money-2026-national-best-farmer/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-04-fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-",
+      "date": "2026-12-04",
+      "category": "policy",
+      "title": "Fast-track Nyinahin bauxite project to curb galamsey – Atwima Mponua NDC executives",
+      "place": "Nyinahin",
+      "region": "Ashanti",
+      "lat": 6.6,
+      "lon": -2.05,
+      "summary": "The Constituency Executives of the National Democratic Congress (NDC) in Atwima Mponua in the Ashanti region are demanding that government expedites the Nyinahin Bauxite Mining Project. The party executives argue that the project presents a historic opportunity to create sustainable employment for the teeming youth of the district and ensure local economic development and social […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-mponua-ndc-executives/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-mponua-ndc-executives/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2026-07-09-abesewa"
+    },
+    {
+      "id": "auto-2026-12-04-c-te-d-ivoire-raises-possibility-of-taking-ghana-to-internat",
+      "date": "2026-12-04",
+      "category": "water",
+      "title": "Côte d’Ivoire raises possibility of taking Ghana to international court over Tano River pollution – Zanetor",
+      "place": "Tano River",
+      "region": "Western North",
+      "lat": 6.3,
+      "lon": -2.6,
+      "summary": "By Ashiadey Dotse The Minister for Environment, Science and Technology, Dr. Zanetor Agyeman-Rawlings, says a minister from Côte d’Ivoire raised the possibility of taking Ghana to an international court over pollution of the shared Tano River caused by illegal mining. She said, however, that no legal case had been filed before any international court or […]",
+      "metrics": {},
+      "source": {
+        "name": "GBC Ghana",
+        "url": "https://www.gbcghanaonline.com/general/zanetor-cote-divoire-ghana/2026/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/zanetor-cote-divoire-ghana/2026/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+    },
+    {
+      "id": "auto-2026-12-04-ghana-c-te-d-ivoire-plan-joint-strategy-to-curb-tano-river-p",
+      "date": "2026-12-04",
+      "category": "water",
+      "title": "Ghana, Côte d’Ivoire plan joint strategy to curb Tano River pollution amid mining concerns",
+      "place": "Tano River",
+      "region": "Western North",
+      "lat": 6.3,
+      "lon": -2.6,
+      "summary": "By Nana Karikari, Senior International Affairs and Political Analyst Ghana and Côte d’Ivoire are preparing a joint strategy to curb pollution along the Tano River. Illegal mining inside Ghana has fueled cross-border alarm over the shared waterway. Diplomacy to Avert Legal Action Ghana’s Minister for Environment, Science and Technology, Dr. Zanetor Agyeman-Rawlings, says Accra and […]",
+      "metrics": {},
+      "source": {
+        "name": "GBC Ghana",
+        "url": "https://www.gbcghanaonline.com/general/ghana-cote-divoire-mining/2026/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/ghana-cote-divoire-mining/2026/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-12-03-galamsey-annoh-dompreh-demands-90-day-independent-review-of-",
@@ -240,21 +497,21 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
+      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
+      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BOXlRUGNpMW9JRUowQVpwcy1raWt0TXdnV1dXM1pncnJqQmtWSUsxUXRfdU5TdzJkSDRiSURUeGNhZThKSExYSkdGUFh2QlBpcUg2VVRhbEZNVjl4M3AxbnpCbV_SAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11ZUlVSmk4WnRWeWNWVWItWWpqNUNST2lLX01OMHRIZE9MUnRGZmtZMGM1NDY1TDlhZFc3cmpPWUthbW1oUUNUN2pwNmpCVjBudlJ0LWR5ZkgxNE4xOVNIWnNwZlfSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BOXlRUGNpMW9JRUowQVpwcy1raWt0TXdnV1dXM1pncnJqQmtWSUsxUXRfdU5TdzJkSDRiSURUeGNhZThKSExYSkdGUFh2QlBpcUg2VVRhbEZNVjl4M3AxbnpCbV_SAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE11ZUlVSmk4WnRWeWNWVWItWWpqNUNST2lLX01OMHRIZE9MUnRGZmtZMGM1NDY1TDlhZFc3cmpPWUthbW1oUUNUN2pwNmpCVjBudlJ0LWR5ZkgxNE4xOVNIWnNwZlfSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-12-04T07:57:32.302Z",
+      "archivedAt": "2026-12-04T20:50:47.229Z",
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
     },
     {
@@ -356,6 +613,145 @@
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmJGYTBQVzBTbXFnNGlCOTlQN0pkZHhfSHF6YWZGdnJRNEExeTdfQ21LYkg1WEhXeU1TZktHLXZ4bDhEdkF3S1FwcDJ0UEpCUnJkU3RHT01MQm5KclRMWUxrQ0syS2xhSkNqc1NrRlNYamkwOEtOUXhGaFRQVm1jVUI4Mlc?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmJGYTBQVzBTbXFnNGlCOTlQN0pkZHhfSHF6YWZGdnJRNEExeTdfQ21LYkg1WEhXeU1TZktHLXZ4bDhEdkF3S1FwcDJ0UEpCUnJkU3RHT01MQm5KclRMWUxrQ0syS2xhSkNqc1NrRlNYamkwOEtOUXhGaFRQVm1jVUI4Mlc?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2026-04-30-mpatasie"
+    },
+    {
+      "id": "auto-2026-12-03-pfag-warns-galamsey-and-sand-winning-threaten-food-productio",
+      "date": "2026-12-03",
+      "category": "forest",
+      "title": "PFAG warns galamsey and sand winning threaten food production",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "PFAG warns galamsey and sand winning threaten food production Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdXhha0ZRS2kxS3J6b0gzMEJLcHMyV28zaGNjeEowZnBBalFseWg5dUxTZTN3ZDFabUIxNE94TWpyeDhLMU0zamQwUS1yS1VELWhHYktWZy1xUy1DNmhrQmxiQ3FQbjlJSjdNMjBCUzZ6YkVWVnJCb1F5clJnSnVYa0hQUXBQNnlrc0FKb0VXNA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwFBVV95cUxOdXhha0ZRS2kxS3J6b0gzMEJLcHMyV28zaGNjeEowZnBBalFseWg5dUxTZTN3ZDFabUIxNE94TWpyeDhLMU0zamQwUS1yS1VELWhHYktWZy1xUy1DNmhrQmxiQ3FQbjlJSjdNMjBCUzZ6YkVWVnJCb1F5clJnSnVYa0hQUXBQNnlrc0FKb0VXNA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-03-regional-commander-s-name-dragged-into-gh-72-000-galamsey-ex",
+      "date": "2026-12-03",
+      "category": "forest",
+      "title": "Regional Commander’s name dragged into GH¢72,000 galamsey extortion allegation",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Regional Commander’s name dragged into GH¢72,000 galamsey extortion allegation GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0tHY2xIU1lHSFJsUjVNNnlYOU5CNUVGaVdvUjFJUFlhOEJwUGNHc2h1ckU4MFBBbC04allWM2tmVFJabjRJdGVKc0hDbHpxMllBS213VzloV3dqZzVMbGN5eFl5WUFyR3VlV2o5QlVZRS1rYVBwZkZsWmVIQjB6bUdzeThVZ0RDRGxzUnFqSUdMUDZYN3FDeV9XMk8wS0Y0YUtQSEU0Z2MzTWFBeUtxejVCMXNMaC14WWlWV2pFcHJxb0NrNUt0YzJmV2J2SElUdnBF?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0tHY2xIU1lHSFJsUjVNNnlYOU5CNUVGaVdvUjFJUFlhOEJwUGNHc2h1ckU4MFBBbC04allWM2tmVFJabjRJdGVKc0hDbHpxMllBS213VzloV3dqZzVMbGN5eFl5WUFyR3VlV2o5QlVZRS1rYVBwZkZsWmVIQjB6bUdzeThVZ0RDRGxzUnFqSUdMUDZYN3FDeV9XMk8wS0Y0YUtQSEU0Z2MzTWFBeUtxejVCMXNMaC14WWlWV2pFcHJxb0NrNUt0YzJmV2J2SElUdnBF?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-03-over-30-chanfang-machines-set-ablaze-as-eastern-regsec-inten",
+      "date": "2026-12-03",
+      "category": "forest",
+      "title": "Over 30 Chanfang Machines Set Ablaze as Eastern REGSEC Intensifies Fight Against Illegal Mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Over 30 Chanfang Machines Set Ablaze as Eastern REGSEC Intensifies Fight Against Illegal Mining Modern Ghana",
+      "metrics": {
+        "changfan": 30
+      },
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCZUw0b1FuaEpiQWhLMmxXLTEyMzBwV2wwTUhwZTkxUTk5a1RCZTFJaTJ5bWRSQ2YzdUlRdUNmUWZWaThIUjNuV0FjVGtpR0Mzbk5nMV9BSUZJTGRUUF93Q3lpWdIBXEFVX3lxTE1EajN4V3ZrdHVZYmpSZmFCQXFhc2pwUHRkNDJkeVpYMFgtWW5qaG53bjdVUG5xcHg2eVhkRWowQUU3ZV91eG54ZXNsRm1QcnhLR2RjVFo3MkYtMlVF?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCZUw0b1FuaEpiQWhLMmxXLTEyMzBwV2wwTUhwZTkxUTk5a1RCZTFJaTJ5bWRSQ2YzdUlRdUNmUWZWaThIUjNuV0FjVGtpR0Mzbk5nMV9BSUZJTGRUUF93Q3lpWdIBXEFVX3lxTE1EajN4V3ZrdHVZYmpSZmFCQXFhc2pwUHRkNDJkeVpYMFgtWW5qaG53bjdVUG5xcHg2eVhkRWowQUU3ZV91eG54ZXNsRm1QcnhLR2RjVFo3MkYtMlVF?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-24-naimos-arrests-three-destroys-86-chanfang-machines-in-ablebo"
+    },
+    {
+      "id": "auto-2026-12-03-bgl-refutes-engagement-in-illegal-mining-activities-at-gwira",
+      "date": "2026-12-03",
+      "category": "forest",
+      "title": "BGL Refutes Engagement In Illegal Mining Activities At Gwira Banso",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "BGL Refutes Engagement In Illegal Mining Activities At Gwira Banso NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0lIZXZEamZCVGJJRjFMcXVrN0VURVYyZTZzYXJ0Zkh0VHlmZWM1QWtLMTlMQmJBTFdlazdUNmxNaDJkaVU1WnN2TVJBRjNaUi01LWJKcGdBeVVzZzYzNklBUUZJWUN1cjd6UDg4NUQ3c0t5NElfMElqcTJVVV9JR1JLa056TVB0S2dDU3RtQ2tfdnl6X0NN?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0lIZXZEamZCVGJJRjFMcXVrN0VURVYyZTZzYXJ0Zkh0VHlmZWM1QWtLMTlMQmJBTFdlazdUNmxNaDJkaVU1WnN2TVJBRjNaUi01LWJKcGdBeVVzZzYzNklBUUZJWUN1cjd6UDg4NUQ3c0t5NElfMElqcTJVVV9JR1JLa056TVB0S2dDU3RtQ2tfdnl6X0NN?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-24-naimos-arrests-three-destroys-86-chanfang-machines-in-ablebo"
+    },
+    {
+      "id": "auto-2026-12-03-naimos-says-some-community-resistance-is-political",
+      "date": "2026-12-03",
+      "category": "policy",
+      "title": "NAIMOS says some community resistance is political",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NAIMOS says some community resistance is political NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVlCU1JFNndCQ21RSm5RT1c3UEZsVWRZQjllR1pKWU9weFFENUdhckkwV2Zodm1UUDlNTjJHRHBndWZrMTlGMUhnR19uYmtWRGNKUWRraXFlTURXZVExZlRVZW1Pb1dQLVNXdTBObEF4ZmFKTU9WSnJHTEl0NXhiNg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVlCU1JFNndCQ21RSm5RT1c3UEZsVWRZQjllR1pKWU9weFFENUdhckkwV2Zodm1UUDlNTjJHRHBndWZrMTlGMUhnR19uYmtWRGNKUWRraXFlTURXZVExZlRVZW1Pb1dQLVNXdTBObEF4ZmFKTU9WSnJHTEl0NXhiNg?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-03-gh-200m-allocation-to-naimos-is-peanuts-considering-the-scal",
+      "date": "2026-12-03",
+      "category": "forest",
+      "title": "GH¢200m allocation to NAIMOS is peanuts considering the scale of galamsey destruction – Michael Adofo Abuah",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "GH¢200m allocation to NAIMOS is peanuts considering the scale of galamsey destruction – Michael Adofo Abuah MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNjdYZ3QxbHRuV0g3SUxXX3dtcElzbFJDRnpfajRUek5mdm13N3VleEdwOFNoYU1PUk1OUV9rdXNGNjFpOGFEU05wR3o5OHFKUUtickxlemZkcGxjdmxHeUQwWE9iQkZKd2pMQkRYRUEySWRzTUU1ZjRMT21saTRqRWoxazFMWjlra3N1ai1wTE5Id2xuQ0NTN1JrazEtRUc4aldFZ2trUW9kVzBiSVJzaG9MamRyNTlyQ296ZVBsZi1PelI1SXZnbHd0eUVybTBrNmlKN0RB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNjdYZ3QxbHRuV0g3SUxXX3dtcElzbFJDRnpfajRUek5mdm13N3VleEdwOFNoYU1PUk1OUV9rdXNGNjFpOGFEU05wR3o5OHFKUUtickxlemZkcGxjdmxHeUQwWE9iQkZKd2pMQkRYRUEySWRzTUU1ZjRMT21saTRqRWoxazFMWjlra3N1ai1wTE5Id2xuQ0NTN1JrazEtRUc4aldFZ2trUW9kVzBiSVJzaG9MamRyNTlyQ296ZVBsZi1PelI1SXZnbHd0eUVybTBrNmlKN0RB?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-26-2027-budget-and-galamsey-the-budget-allocated-to-naimos-by-t"
+    },
+    {
+      "id": "auto-2026-12-03-annoh-dompreh-seeks-90-day-galamsey-review-emergency-food-pu",
+      "date": "2026-12-03",
+      "category": "forest",
+      "title": "Annoh-Dompreh seeks 90-Day galamsey review, emergency food purchases in five-point appeal To Mahama",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Annoh-Dompreh seeks 90-Day galamsey review, emergency food purchases in five-point appeal To Mahama Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2w0c0Vmcmo5NDhodElaU2RCS3FtUFR1eC1yR3lqMEJWcklYTHZkV0w2aG1KVUkyTHhPRU9oY0xrZnktMEY3Z1NYZjZYY045cGZsVWlZZ3BHbWZidlhMWDc3RlUyamNpU1NER2JMWllZcC1ldnUxT0REUjdvRHVodDBESUlrcUJnZFhXZElSWGstTURlSTFBaWhydjRwUno0WDZCTUpZQVpqTUZKaFV6Z2YyS2hDOGE2dFU3bUFxMkY5T2N2?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2w0c0Vmcmo5NDhodElaU2RCS3FtUFR1eC1yR3lqMEJWcklYTHZkV0w2aG1KVUkyTHhPRU9oY0xrZnktMEY3Z1NYZjZYY045cGZsVWlZZ3BHbWZidlhMWDc3RlUyamNpU1NER2JMWllZcC1ldnUxT0REUjdvRHVodDBESUlrcUJnZFhXZElSWGstTURlSTFBaWhydjRwUno0WDZCTUpZQVpqTUZKaFV6Z2YyS2hDOGE2dFU3bUFxMkY5T2N2?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-arr-2026-04-30-mpatasie"
@@ -535,6 +931,65 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-07-30-the-oda-mce-is-taxing-galamsey-aaron-asiedu-antwi"
+    },
+    {
+      "id": "auto-2026-12-02-top-ndc-officials-still-engaged-in-galamsey-erastus-asare-do",
+      "date": "2026-12-02",
+      "category": "forest",
+      "title": "Top NDC officials still engaged in galamsey - Erastus Asare Donkor alleges",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Top NDC officials still engaged in galamsey - Erastus Asare Donkor alleges GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaU5neEwybjlJLUpxUm5mOWh0Ul9GRnhVOEpUcWxLY190MzBmdkYxZVlhSFhUVGExRjc0TjU3d2VHOEdKeWZKS19sU3UtcmdnWXNQbkxHcWhkVFJPLXVMdjNvdVRhbG1ZQm1xSzZvZmVubTBGT09YTUlHOG1ybHdZa0txbmNrX0RfVHdlNHB3UGkzODB6R2oycjRtNVlmc0RTb010dGlkYlNkZ19WWFYza0tYT2ZrZUdEcFJrUkdGcEdTMG4yTTJILUZtaw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiywFBVV95cUxPaU5neEwybjlJLUpxUm5mOWh0Ul9GRnhVOEpUcWxLY190MzBmdkYxZVlhSFhUVGExRjc0TjU3d2VHOEdKeWZKS19sU3UtcmdnWXNQbkxHcWhkVFJPLXVMdjNvdVRhbG1ZQm1xSzZvZmVubTBGT09YTUlHOG1ybHdZa0txbmNrX0RfVHdlNHB3UGkzODB6R2oycjRtNVlmc0RTb010dGlkYlNkZ19WWFYza0tYT2ZrZUdEcFJrUkdGcEdTMG4yTTJILUZtaw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-12-the-galamsey-fight-the-galamsey-fight-is-regressing-erastus-"
+    },
+    {
+      "id": "auto-2026-12-02-galamsey-fight-remains-half-hearted-despite-government-inter",
+      "date": "2026-12-02",
+      "category": "policy",
+      "title": "Galamsey fight remains half-hearted despite government interventions – A Rocha Ghana",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey fight remains half-hearted despite government interventions – A Rocha Ghana MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkJaQnFmb0dNTXpNSFo1QlVHTktoT21ZQjZ5RmwxZ25mdXE4QmFtTmd1Z1pYVkFaQkI2dkpVZG9SeW1rbFdEbFJUYXZ1VUoyd01jODdpZ3BvaEZiaklKbHA5Q1VhVXg1VGJ0SndhS2lNU241NXljRk5nZTJNNHdtcTB4S2dIYlY0WU5OV21oY0haekh6M19HTmxSSVRYbnRaa29KU3BDbWxiR19BZ3J5cA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkJaQnFmb0dNTXpNSFo1QlVHTktoT21ZQjZ5RmwxZ25mdXE4QmFtTmd1Z1pYVkFaQkI2dkpVZG9SeW1rbFdEbFJUYXZ1VUoyd01jODdpZ3BvaEZiaklKbHA5Q1VhVXg1VGJ0SndhS2lNU241NXljRk5nZTJNNHdtcTB4S2dIYlY0WU5OV21oY0haekh6M19HTmxSSVRYbnRaa29KU3BDbWxiR19BZ3J5cA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-02-galamsey-will-persist-until-mahama-holds-mmdces-accountable-",
+      "date": "2026-12-02",
+      "category": "forest",
+      "title": "Galamsey will persist until Mahama holds MMDCEs accountable – Erastus Asare Donkor reiterates",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey will persist until Mahama holds MMDCEs accountable – Erastus Asare Donkor reiterates MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGdtR2JnVTBQYUdHOGM1RV80NERMZmRYU3ZTRnFELXI3bWxTNGhOZnRNYVdHel82U3dSMXY5eVlibHFnU19QYmFacUVqaTByWHF2cFZMODBqaXFIMTRoSTVxMEJfOEVpTjVpOTRQSjdZdmlFcVBqcUlibEFkZVlFNHVCWUlWcW9IWmRPUEFQeDVMUkVQNGpzM0Z4OFlDcC1FRmFzeVB4MWs3R0c3eUYxNEV3R2tocjllZTBacg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGdtR2JnVTBQYUdHOGM1RV80NERMZmRYU3ZTRnFELXI3bWxTNGhOZnRNYVdHel82U3dSMXY5eVlibHFnU19QYmFacUVqaTByWHF2cFZMODBqaXFIMTRoSTVxMEJfOEVpTjVpOTRQSjdZdmlFcVBqcUlibEFkZVlFNHVCWUlWcW9IWmRPUEFQeDVMUkVQNGpzM0Z4OFlDcC1FRmFzeVB4MWs3R0c3eUYxNEV3R2tocjllZTBacg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-12-the-galamsey-fight-the-galamsey-fight-is-regressing-erastus-"
     },
     {
       "id": "auto-2026-12-01-galamsey-workers-earn-gh-1-500-a-day-kaiptc-deputy-commandan",
@@ -1881,6 +2336,26 @@
       "thread": "t-auto-2026-08-22-galamsey-akufo-addo-s-gov-t-tried-and-failed-ndc-gov-t-is-no"
     },
     {
+      "id": "auto-2026-11-29-two-dead-one-injured-in-galamsey-pit-collapse-at-assin-dansa",
+      "date": "2026-11-29",
+      "category": "forest",
+      "title": "Two dead, one injured in galamsey pit collapse at Assin Dansame",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Two dead, one injured in galamsey pit collapse at Assin Dansame GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHpGU3ZtM1Q0WEVxTlM2RlhaaUtoNlNwa1NhdVhEWEV2aVIzZEpvd2tPZHc1dk8zUVZUaENyUGdOS2g2c0ZMNHpia3lXSDR2T1hYaGJYc0xfYTBZRGZZYjQ5eENFclU5SDZNazJZSDlfcGxyNTdPYzF6eDYxY2x0bXZjRktYTm9FRlBBSGFaZ2NqS19YVDVyYzR5V1M3c2M4MTJkcnpNdkh5RmhFbG9FNE9oOGtJR25zUmZHM1hEbkVwZnNldm5TNGRTSQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHpGU3ZtM1Q0WEVxTlM2RlhaaUtoNlNwa1NhdVhEWEV2aVIzZEpvd2tPZHc1dk8zUVZUaENyUGdOS2g2c0ZMNHpia3lXSDR2T1hYaGJYc0xfYTBZRGZZYjQ5eENFclU5SDZNazJZSDlfcGxyNTdPYzF6eDYxY2x0bXZjRktYTm9FRlBBSGFaZ2NqS19YVDVyYzR5V1M3c2M4MTJkcnpNdkh5RmhFbG9FNE9oOGtJR25zUmZHM1hEbkVwZnNldm5TNGRTSQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-30-mahama-charges-new-environment-minister-to-treat-galamsey-as"
+    },
+    {
       "id": "auto-2026-11-28-live-the-keypoints-new-cedi-notes-galamsey-meeting-and-sanct",
       "date": "2026-11-28",
       "category": "forest",
@@ -2378,7 +2853,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-naros-abandoned-e-block-a-dream-of-secondary-education-fading-into-the-bush.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-08-atwima-mponua-district-wants-government-to-intensify-galamse"
+      "thread": "t-auto-2026-10-27-trading-activities-halted-communities-cut-off-as-galamsey-de"
     },
     {
       "id": "auto-2026-11-28-labour-ministry-wants-stronger-child-labour-reporting-beyond",
@@ -3147,7 +3622,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nT0dIX1hDNENKYk5DZ3ZIZGU5NlNpbzNjbk9Cb29JMHhHblhlb3JYVFVWZ3pvWWxPSWRfcGZHNVhvTG5vV1dseFRfZDI1RnE0Q3o1cHUwenRvVWR5dEU3d3M2UC3SAVxBVV95cUxPT0hoLS1IX3lDMFp5OEo0dFRSamRtb0hyNmhseG91Y2llQ1c2UUdibVNSMnhxVEZ0VkdnTkN2RzBYemdSVDdCUmxaOFRQWVhTVWhJNmFxVGpQaFhpYQ?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-11-26-2027-budget-and-galamsey-the-budget-allocated-to-naimos-by-t"
     },
     {
       "id": "auto-2026-11-26-mahama-convenes-high-level-meeting-on-galamsey-ken-ashigbey-",
@@ -13517,7 +13993,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-10-31T12:21:19.734Z",
-      "thread": "t-auto-2026-08-08-atwima-mponua-district-wants-government-to-intensify-galamse"
+      "thread": "t-auto-2026-10-27-trading-activities-halted-communities-cut-off-as-galamsey-de"
     },
     {
       "id": "auto-2026-10-31-jailing-wontumi-won-t-end-galamsey-so-who-will-protect-ghana",
@@ -15144,7 +15620,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/four-including-two-unit-committee-members-arrested-for-leasing-land-to-galamsey-operators-at-abesua/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-08-atwima-mponua-district-wants-government-to-intensify-galamse"
+      "thread": "t-auto-2026-10-27-trading-activities-halted-communities-cut-off-as-galamsey-de"
     },
     {
       "id": "auto-2026-10-30-livestream-newsfile-discusses-mahama-s-galamsey-fight-gh-49-",
@@ -16595,7 +17071,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivgFBVV95cUxOcFlNeXFKMXZadS10S2JLSXZ1ZTJHM3dGY1VTcE5vaWJlN1RjWDNNVExoNFVocnpxRng4X2tsLXlOc3JTMWF3NzVFb2JqWVBwai13bFVpN3hZU3ZHLUtYMGtQY3pZOHdQb1JwSXQ4Yk0xS2o1Y3lIWXR1bnd0dDkyeFp6UW1falJZM3otc2Y0dXM0aEoxMllrRjhPdEx6QmpONUdwd09GTC1ZSTA0WDJ5TXZaZ21STS1ERkZsN2F3?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-10-27-trading-activities-halted-communities-cut-off-as-galamsey-de"
     },
     {
       "id": "auto-2026-10-27-for-an-institution-keen-on-responsible-sourcing-there-s-no-w",
@@ -16852,7 +17329,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/trading-activities-halted-pupils-drop-out-as-galamsey-destroys-road-access-in-abesua-community/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-08-atwima-mponua-district-wants-government-to-intensify-galamse"
+      "thread": "t-auto-2026-10-27-trading-activities-halted-communities-cut-off-as-galamsey-de"
     },
     {
       "id": "auto-2026-10-27-3-illegal-miners-arrested-in-atewa-forest-as-naimos-launches",
