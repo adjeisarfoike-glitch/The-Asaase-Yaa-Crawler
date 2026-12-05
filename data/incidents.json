@@ -1,13 +1,33 @@
 {
-  "updated": "2026-12-04T20:50:54.815Z",
+  "updated": "2026-12-05T07:46:33.677Z",
   "counts": {
-    "total": 2273,
+    "total": 2277,
     "verified": 28,
-    "automated": 2245,
+    "automated": 2249,
     "earliest": "2024-07-01",
-    "latest": "2026-12-04"
+    "latest": "2026-12-05"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-05-armah-kofi-buah-launches-gh-200-000-fund-to-draw-youth-into-",
+      "date": "2026-12-05",
+      "category": "forest",
+      "title": "Armah-Kofi Buah launches GH¢200,000 fund to draw youth into farming",
+      "place": "Ellembelle",
+      "region": "Western",
+      "lat": 4.87,
+      "lon": -2.24,
+      "summary": "The initiative, which will be administered through the Ellembelle District Assembly, is expected to support agricultural ventures and create livelihood opportunities for young people who might otherwise be drawn into illegal mining.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/armah-kofi-buah-launches-gh%c2%a2200000-fund-to-draw-youth-into-farming/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/armah-kofi-buah-launches-gh%c2%a2200000-fund-to-draw-youth-into-farming/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-11-naimos-arrests-40-illegal-miners-seizes-mining-equipment-acr"
+    },
     {
       "id": "auto-2026-12-04-farmers-day26-food-security-cannot-survive-unchecked-galamse",
       "date": "2026-12-04",
@@ -209,7 +229,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSVh1RGR0ajRFeHNsZGdOY3FGaEJTWW85b3ZtVVJsYXVQc01idG50T1k1eFlpck5uQWc3RWdPTGVoemloTGFYcFZ0a3JJS09LVzd3ejZvNkRHRzZYS1hJb2NSSl92WWdNOTVTU2F6Tk0xd2ljTkZjX1F4VVAyYmwtVGp1d1RwSmRPbmw1TVhUdUc5UjdoM1gxS0JsOE80RG5ISXE4ZGlRX3F4OXVJQzFrWERYSDZ1amZLVTJ1ZGpUMFR1am1nWGZISW1iWkFpLXNOTzhSNUFldw?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "archivedAt": "2026-12-05T07:39:50.513Z"
     },
     {
       "id": "auto-2026-12-04-galamsey-erratic-weather-threaten-ghana-s-cocoa-production-k",
@@ -229,6 +250,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CWHZmc1BTemR5WWg0ZWZOMVl1QU8tUzJLX2xHbWRmVGYwY0JlNlpaQnhJQWRwbXlvRW5hbUVvamFPXzFySEUzMHJfQTNCSEZNQU5NazVRQXYxU0Y3ajh5Z1hxbXPSAVxBVV95cUxQYzNGLXFPbW1NdUFjMTN2OVAyS3YxbEtkdmRLdC0teEdZZlJkWS02QnRuSlA3ZnZKRkNDMXE2eUdjN1dSbmN6ZUtxSHVtc2VveW1uV08wOXk3Vm91eA?oc=5",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-12-05T07:40:15.466Z",
       "thread": "t-auto-2026-11-27-galamsey-erratic-weather-cause-unprecedented-decline-in-ghan"
     },
     {
@@ -248,7 +270,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitgFBVV95cUxNcXJ0ZUF1TGYyRWRIWXNGWml6LUxGeFFaMXUzcnRWeEE4VjQ2Skgxb1R2aDUyUXlhSjVVbGl0MWtKZTVIX1U2RV8xN1BjN09DaGtvbDEwamZ4OHJQc3dYVnQwMU5YYko3Rzc1SFI5eUVSVmZmQzRzV084OUtqdzVNb1ZoR1VrXzloOTl5Q0ctWFV1WVBPdHpyZ3RpYm9ZclhOYlA3aFlrdlNQZFNzUnFiRnR0YVQzZw?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "archivedAt": "2026-12-05T07:40:40.249Z"
     },
     {
       "id": "auto-2026-12-04-eastern-region-regsec-raids-illegal-mining-sites-near-kibi-s",
@@ -287,7 +310,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-is-not-the-only-way-to-make-money-2026-national-best-farmer/",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "archivedAt": "2026-12-05T07:41:36.509Z"
     },
     {
       "id": "auto-2026-12-04-fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-",
@@ -327,6 +351,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/zanetor-cote-divoire-ghana/2026/",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-12-05T07:42:58.718Z",
       "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
@@ -347,7 +372,49 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/ghana-cote-divoire-mining/2026/",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-12-05T07:43:29.901Z",
       "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+    },
+    {
+      "id": "auto-2026-12-04-saving-the-pra-river-communities-officials-outline-roadmap-t",
+      "date": "2026-12-04",
+      "category": "water",
+      "title": "Saving the Pra River: Communities, Officials Outline Roadmap to Recovery from Galamsey",
+      "place": "Pra River",
+      "region": "Central",
+      "lat": 5.6,
+      "lon": -1.45,
+      "summary": "Saving the Pra River: Communities, Officials Outline Roadmap to Recovery from Galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWVM2cGFPTUQ1N3dVYW9nbkFBQmJuY3pVMm1BWXNvUHVSX1BaVmVEeTlyZlRvTnhKR2ticGxWdE9melZuczZObVVUZUdCS3JwazB0UnZkVktUS21pLWs5TWtWUnFWcDMyLU5rbm50a0ZobjBjMktPOUFNUDFlVVhJaWlqX0xNZVA2R3JfcDZjaktxVUhKN3dFMUdR0gGYAUFVX3lxTE43WEpaRHlOT0FiRGphang3M3hQVUYzVzhxX1h4RDA4dmhYSjJkSTRYWjdCMm1idXhtaVdVSmJtMGZHRkJKMzBNREI4NjE4RkdfVFdhdGxiUlBqcEtIQWNhR2lkQWdyUjluUjBfVUF4UkV3bUJ3d0Z5dEE0TXZ1YlBGbmlTUE5sc2xXWnMtcGdaczRwOFRmdERi?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimgFBVV95cUxPWVM2cGFPTUQ1N3dVYW9nbkFBQmJuY3pVMm1BWXNvUHVSX1BaVmVEeTlyZlRvTnhKR2ticGxWdE9melZuczZObVVUZUdCS3JwazB0UnZkVktUS21pLWs5TWtWUnFWcDMyLU5rbm50a0ZobjBjMktPOUFNUDFlVVhJaWlqX0xNZVA2R3JfcDZjaktxVUhKN3dFMUdR0gGYAUFVX3lxTE43WEpaRHlOT0FiRGphang3M3hQVUYzVzhxX1h4RDA4dmhYSjJkSTRYWjdCMm1idXhtaVdVSmJtMGZHRkJKMzBNREI4NjE4RkdfVFdhdGxiUlBqcEtIQWNhR2lkQWdyUjluUjBfVUF4UkV3bUJ3d0Z5dEE0TXZ1YlBGbmlTUE5sc2xXWnMtcGdaczRwOFRmdERi?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-05T07:43:54.619Z"
+    },
+    {
+      "id": "auto-2026-12-04-jerry-ahmed-shaib-urges-gov-t-to-protect-farmlands-from-gala",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "Jerry Ahmed Shaib Urges Gov't to Protect Farmlands from Galamsey at Farmers' Day awards | CNR",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Jerry Ahmed Shaib Urges Gov't to Protect Farmlands from Galamsey at Farmers' Day awards | CNR Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sN21wbWZDdkFlcGJhdlVKb0I0ZDdpbFdaaHpaUWh0SG4tcTZ0Skk3SkozNWdqMmZ0bGFhVFBpNm8yV2FkYlozWmlCZmtiYWtBRzRPYnd4MkplcU5MZTNhWFJRb9IBXEFVX3lxTE1vYmpVNk5mcGRRempUaEV2eU5PRDNlOUNOMlo2OF9oZUdOejdDY3VRMlpVWEFVeEFwOTU3Q1BzZFV1TkdPZkd2d3E3cnZWRjNLQk9MVnJyUHR0Nkxh?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sN21wbWZDdkFlcGJhdlVKb0I0ZDdpbFdaaHpaUWh0SG4tcTZ0Skk3SkozNWdqMmZ0bGFhVFBpNm8yV2FkYlozWmlCZmtiYWtBRzRPYnd4MkplcU5MZTNhWFJRb9IBXEFVX3lxTE1vYmpVNk5mcGRRempUaEV2eU5PRDNlOUNOMlo2OF9oZUdOejdDY3VRMlpVWEFVeEFwOTU3Q1BzZFV1TkdPZkd2d3E3cnZWRjNLQk9MVnJyUHR0Nkxh?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-05T07:44:19.421Z",
+      "thread": "t-auto-2026-08-10-galamsey-atronie-residents-block-sunyani-ntrotroso-route-in-"
     },
     {
       "id": "auto-2026-12-03-galamsey-annoh-dompreh-demands-90-day-independent-review-of-",
@@ -428,7 +495,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivwFBVV95cUxORU5JZjFXUGhaeXFtdHJlNFhkbGdwamJKc3BiYzQ3SnBUZjU4ZTFCLUIwTl9fWHJSbnpDWnFnVks4Q0Jvb0lsaHR1MWViY3NaX1pyMTd5Q0g0WThvRXJ1bEJndUNxUGs2eUlXTzhjNm9Yc3UzeFh5WUVNMGlwSnNUUDFwamU1Zm1QcDkxZWV5UE1GVnV0RjdmY3dYSk54ZmlmaXhhT09zc1pnYjY2TnpSb2R2ZDBrUWpMR2M5ZWpHMA?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "archivedAt": "2026-12-05T07:44:44.294Z"
     },
     {
       "id": "auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-",
@@ -497,21 +565,20 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
+      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
+      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11ZUlVSmk4WnRWeWNWVWItWWpqNUNST2lLX01OMHRIZE9MUnRGZmtZMGM1NDY1TDlhZFc3cmpPWUthbW1oUUNUN2pwNmpCVjBudlJ0LWR5ZkgxNE4xOVNIWnNwZlfSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BOXlRUGNpMW9JRUowQVpwcy1raWt0TXdnV1dXM1pncnJqQmtWSUsxUXRfdU5TdzJkSDRiSURUeGNhZThKSExYSkdGUFh2QlBpcUg2VVRhbEZNVjl4M3AxbnpCbV_SAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE11ZUlVSmk4WnRWeWNWVWItWWpqNUNST2lLX01OMHRIZE9MUnRGZmtZMGM1NDY1TDlhZFc3cmpPWUthbW1oUUNUN2pwNmpCVjBudlJ0LWR5ZkgxNE4xOVNIWnNwZlfSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BOXlRUGNpMW9JRUowQVpwcy1raWt0TXdnV1dXM1pncnJqQmtWSUsxUXRfdU5TdzJkSDRiSURUeGNhZThKSExYSkdGUFh2QlBpcUg2VVRhbEZNVjl4M3AxbnpCbV_SAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-12-04T20:50:47.229Z",
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
     },
     {
@@ -990,6 +1057,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-12-the-galamsey-fight-the-galamsey-fight-is-regressing-erastus-"
+    },
+    {
+      "id": "auto-2026-12-02-c-te-d-ivoire-threatened-legal-action-against-ghana-over-gal",
+      "date": "2026-12-02",
+      "category": "forest",
+      "title": "Côte d’Ivoire threatened legal action against Ghana over galamsey - Dr Zanetor",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Côte d’Ivoire threatened legal action against Ghana over galamsey - Dr Zanetor GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRTFEOXhTWERNQnl3UTZ0TVF0SkUwMzdlR3psT0hHZlpzZlpZNFJXYUswX2tOSk5aMDJxX2NHLTFoNUFSc2JJQUNFcFdnWTVKVWRlcDh1cElIcllDcW84NHNGY3Z5VS0xeDZFLUVwbmZuckNwVWFGZUNoUDc5dnZBcWlaZ1lETWZOa0t6MDF3dXc2MGRCSExsZ1dEN3g1OENpYkc1Y2VRbUQwVmdDX1NrcEZ3NEp5VUdMazFzNXBray1OVDhCT3pFVG5QNFpSejFz?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRTFEOXhTWERNQnl3UTZ0TVF0SkUwMzdlR3psT0hHZlpzZlpZNFJXYUswX2tOSk5aMDJxX2NHLTFoNUFSc2JJQUNFcFdnWTVKVWRlcDh1cElIcllDcW84NHNGY3Z5VS0xeDZFLUVwbmZuckNwVWFGZUNoUDc5dnZBcWlaZ1lETWZOa0t6MDF3dXc2MGRCSExsZ1dEN3g1OENpYkc1Y2VRbUQwVmdDX1NrcEZ3NEp5VUdMazFzNXBray1OVDhCT3pFVG5QNFpSejFz?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-12-01-galamsey-workers-earn-gh-1-500-a-day-kaiptc-deputy-commandan",
