@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-05T07:46:33.677Z",
+  "updated": "2026-12-05T20:31:51.605Z",
   "counts": {
-    "total": 2277,
+    "total": 2282,
     "verified": 28,
-    "automated": 2249,
+    "automated": 2254,
     "earliest": "2024-07-01",
     "latest": "2026-12-05"
   },
@@ -26,7 +26,69 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/armah-kofi-buah-launches-gh%c2%a2200000-fund-to-draw-youth-into-farming/",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-12-05T20:25:53.326Z",
       "thread": "t-auto-2026-08-11-naimos-arrests-40-illegal-miners-seizes-mining-equipment-acr"
+    },
+    {
+      "id": "auto-2026-12-05-gold-dispute-at-galamsey-site-salifu-abdullah-accused-of-kil",
+      "date": "2026-12-05",
+      "category": "prosecution",
+      "title": "Gold Dispute at Galamsey Site: Salifu Abdullah Accused of Killing Foreman's Two-Year-Old Son",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Gold Dispute at Galamsey Site: Salifu Abdullah Accused of Killing Foreman's Two-Year-Old Son GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWm95Q0gyelBWZFJjeFNHanM3R3hUaVVnQnA2MHVtc0FXeDVxTkxZa1pNeWpFNTVKaHdUOGFnX2hKcGJmb3E4MXlEUDBOZFhkalVYNExURVpBZUZ6MVZyQmFlSGJjX2FaVzFCVDZjaUc5eElTTlNOSk1CVlMwd2UzVEVlTHFxR0xPcE4tNzBDNm9wSUVWRFdQWk9BTk5DTVRadW54d1RMNHlGY1pfT0J0cHNoLTJ1dm5CWE1ZTzZBa3R6NWxtYlhSX2lsUHlReE5pUERpTTBUcDNDamM?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWm95Q0gyelBWZFJjeFNHanM3R3hUaVVnQnA2MHVtc0FXeDVxTkxZa1pNeWpFNTVKaHdUOGFnX2hKcGJmb3E4MXlEUDBOZFhkalVYNExURVpBZUZ6MVZyQmFlSGJjX2FaVzFCVDZjaUc5eElTTlNOSk1CVlMwd2UzVEVlTHFxR0xPcE4tNzBDNm9wSUVWRFdQWk9BTk5DTVRadW54d1RMNHlGY1pfT0J0cHNoLTJ1dm5CWE1ZTzZBa3R6NWxtYlhSX2lsUHlReE5pUERpTTBUcDNDamM?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-05T20:26:25.919Z"
+    },
+    {
+      "id": "auto-2026-12-05-ghana-must-invest-in-cybersecurity-capacity-to-withstand-fut",
+      "date": "2026-12-05",
+      "category": "forest",
+      "title": "Ghana must invest in cybersecurity capacity to withstand future attacks – Senyo Hosi",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Convener of the OneGhana Movement and Trustee of the Ghana Coalition Against Galamsey, Senyo Hosi, has called for increased investment in Ghana's cybersecurity infrastructure and institutional capacity, warning that the country could face more severe cyberattacks as criminals increasingly deploy artificial intelligence (AI) tools.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/ghana-must-invest-in-cybersecurity-capacity-to-withstand-future-attacks-senyo-hosi/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/ghana-must-invest-in-cybersecurity-capacity-to-withstand-future-attacks-senyo-hosi/",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-05T20:27:06.140Z",
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-05-livestream-cyberattacks-galamsey-and-new-cedi-notes-up-for-d",
+      "date": "2026-12-05",
+      "category": "forest",
+      "title": "LIVESTREAM: Cyberattacks, galamsey and new cedi notes up for discussion on Nnawotwe Yi",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Recent cyberattacks on banks and fintech companies will come under the spotlight on Adom TV’s Nnawotwe Yi this week. The discussion will look at what caused the attacks, the possible solutions and whether Ghanaian banks are prepared to deal with such threats. The programme will also examine how illegal mining, popularly known as galamsey, is […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/livestream-cyberattacks-galamsey-and-new-cedi-notes-up-for-discussion-on-nnawotwe-yi/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/livestream-cyberattacks-galamsey-and-new-cedi-notes-up-for-discussion-on-nnawotwe-yi/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-14-playback-nnawotwe-yi-tackles-2027-budget-cocaine-busts-naimo"
     },
     {
       "id": "auto-2026-12-04-farmers-day26-food-security-cannot-survive-unchecked-galamse",
@@ -417,6 +479,45 @@
       "thread": "t-auto-2026-08-10-galamsey-atronie-residents-block-sunyani-ntrotroso-route-in-"
     },
     {
+      "id": "auto-2026-12-04-ghana-navy-to-establish-forward-operating-bases-to-fight-gal",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "Ghana Navy to establish Forward Operating Bases to fight galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana Navy to establish Forward Operating Bases to fight galamsey CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUTJDMjc2X1JlcW1QZG1uNlpfdXRZNW1GSk95MUZTRWwxbmZMclJHMnhKakxzRHhVV25DZE1BWG1LTllSX1F6RGZsamdvM214QTd2UkI0aklsREFmdUpZMS1hNmVfOFBGaEVYbGNySjNqZ0p3TWpCRE5jY3NaT2dLSFVfbTMwcERRY1RMQVlGcDhPMThlRGFhWHNmbTJzVEttbmtrMkZ3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipgFBVV95cUxNUTJDMjc2X1JlcW1QZG1uNlpfdXRZNW1GSk95MUZTRWwxbmZMclJHMnhKakxzRHhVV25DZE1BWG1LTllSX1F6RGZsamdvM214QTd2UkI0aklsREFmdUpZMS1hNmVfOFBGaEVYbGNySjNqZ0p3TWpCRE5jY3NaT2dLSFVfbTMwcERRY1RMQVlGcDhPMThlRGFhWHNmbTJzVEttbmtrMkZ3?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-20-when-the-rivers-heal-child-welfare-and-ghana-s-anti-galamsey"
+    },
+    {
+      "id": "auto-2026-12-04-agriculture-is-not-attractive-enough-for-the-youth-pushing-m",
+      "date": "2026-12-04",
+      "category": "forest",
+      "title": "Agriculture Is Not Attractive Enough for the Youth, Pushing Many Towards Galamsey – Mike Kofi Afful",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Agriculture Is Not Attractive Enough for the Youth, Pushing Many Towards Galamsey – Mike Kofi Afful 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEF1V2RRSjVETjZmcTJQcGZfdFNUY1kxdkVZSzg4NnlkOUZNYkYyOXdwVWx1YU1jaVdlRmNQei1FVGlPb1MxdWZlajdYN0FPVm9QTzJCRmdfUk1RVno0d2ZobnlPbFBZSFplU29SaTUtMkdIZmQwQW9QOXZQbVM3OV84X2thWGNlWHl4NA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEF1V2RRSjVETjZmcTJQcGZfdFNUY1kxdkVZSzg4NnlkOUZNYkYyOXdwVWx1YU1jaVdlRmNQei1FVGlPb1MxdWZlajdYN0FPVm9QTzJCRmdfUk1RVno0d2ZobnlPbFBZSFplU29SaTUtMkdIZmQwQW9QOXZQbVM3OV84X2thWGNlWHl4NA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
       "id": "auto-2026-12-03-galamsey-annoh-dompreh-demands-90-day-independent-review-of-",
       "date": "2026-12-03",
       "category": "forest",
@@ -565,18 +666,18 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
+      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
+      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BOXlRUGNpMW9JRUowQVpwcy1raWt0TXdnV1dXM1pncnJqQmtWSUsxUXRfdU5TdzJkSDRiSURUeGNhZThKSExYSkdGUFh2QlBpcUg2VVRhbEZNVjl4M3AxbnpCbV_SAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TdWp1WUVFVE4zR3VBMG9EMHZXbkllVTI0RFl5QkFFTXdvUEpaOTJIMGRnYW5VellvWGdxNVUtQllRS2ZTcV9vWWNVYUJ5Qm4yYWZORUxBcXh1V2U3SlU4Y1pVWVLSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BOXlRUGNpMW9JRUowQVpwcy1raWt0TXdnV1dXM1pncnJqQmtWSUsxUXRfdU5TdzJkSDRiSURUeGNhZThKSExYSkdGUFh2QlBpcUg2VVRhbEZNVjl4M3AxbnpCbV_SAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TdWp1WUVFVE4zR3VBMG9EMHZXbkllVTI0RFl5QkFFTXdvUEpaOTJIMGRnYW5VellvWGdxNVUtQllRS2ZTcV9vWWNVYUJ5Qm4yYWZORUxBcXh1V2U3SlU4Y1pVWVLSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
@@ -682,6 +783,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmJGYTBQVzBTbXFnNGlCOTlQN0pkZHhfSHF6YWZGdnJRNEExeTdfQ21LYkg1WEhXeU1TZktHLXZ4bDhEdkF3S1FwcDJ0UEpCUnJkU3RHT01MQm5KclRMWUxrQ0syS2xhSkNqc1NrRlNYamkwOEtOUXhGaFRQVm1jVUI4Mlc?oc=5",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-12-05T20:31:24.691Z",
       "thread": "t-arr-2026-04-30-mpatasie"
     },
     {
@@ -11100,7 +11202,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-08T21:59:55.615Z",
-      "thread": "t-auto-2026-09-04-8-feared-dead-as-illegal-mining-pit-collapses-at-domi-keniag"
+      "thread": "t-arr-2025-04-18-samreboi"
     },
     {
       "id": "auto-2026-11-08-what-kofi-wayo-said-about-galamsey-years-ago",
