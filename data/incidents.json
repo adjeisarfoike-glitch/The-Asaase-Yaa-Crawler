@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-05T20:31:51.605Z",
+  "updated": "2026-12-06T07:31:11.917Z",
   "counts": {
-    "total": 2282,
+    "total": 2284,
     "verified": 28,
-    "automated": 2254,
+    "automated": 2256,
     "earliest": "2024-07-01",
     "latest": "2026-12-05"
   },
@@ -88,7 +88,29 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/livestream-cyberattacks-galamsey-and-new-cedi-notes-up-for-discussion-on-nnawotwe-yi/",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-12-06T07:26:12.156Z",
       "thread": "t-auto-2026-11-14-playback-nnawotwe-yi-tackles-2027-budget-cocaine-busts-naimo"
+    },
+    {
+      "id": "auto-2026-12-05-galamsey-if-ghana-cannot-stop-a-preventable-disaster-how-pre",
+      "date": "2026-12-05",
+      "category": "forest",
+      "title": "Galamsey: If Ghana Cannot Stop a Preventable Disaster, How Prepared Are We for a National Crisis?",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey: If Ghana Cannot Stop a Preventable Disaster, How Prepared Are We for a National Crisis? Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdVlCenpadml2ckg2QlMwc2wydm1ZZ3o0T2FIQjhSSTZIbkVTZDNtRnlyMEZ6bVljM04wU0p5MDhoMklsVXJhV1ZSX2x2bENjUldHNFJaaTUyVHZnSldsb2VkNGlTWlhtRW1fLVJ4MGxRZHNQaV94Z1lEWlNIZm5CWFJpR3BlMjVsa1cwb3h6QnNUZnAwMGN2VnZNTdIBmgFBVV95cUxPNzVZNzhtSC00NUJDNW9LeWFfVFFBT1h5WERHUXBPS21uMzJKaUdkX2JTNWJDVEl6VDhMaG9Dazl2WkFTSzNzZmRoWGhOTDRieVNuN3BmMloyQjRsZFZwNjBLWlRoakJicmxfNGR4SjFSWUZIZUJKd0FHcTAxeXdwMXcxT0NoV1ZGdmlObng3Y0FkRUFaeUl4d1Nn?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimwFBVV95cUxPdVlCenpadml2ckg2QlMwc2wydm1ZZ3o0T2FIQjhSSTZIbkVTZDNtRnlyMEZ6bVljM04wU0p5MDhoMklsVXJhV1ZSX2x2bENjUldHNFJaaTUyVHZnSldsb2VkNGlTWlhtRW1fLVJ4MGxRZHNQaV94Z1lEWlNIZm5CWFJpR3BlMjVsa1cwb3h6QnNUZnAwMGN2VnZNTdIBmgFBVV95cUxPNzVZNzhtSC00NUJDNW9LeWFfVFFBT1h5WERHUXBPS21uMzJKaUdkX2JTNWJDVEl6VDhMaG9Dazl2WkFTSzNzZmRoWGhOTDRieVNuN3BmMloyQjRsZFZwNjBLWlRoakJicmxfNGR4SjFSWUZIZUJKd0FHcTAxeXdwMXcxT0NoV1ZGdmlObng3Y0FkRUFaeUl4d1Nn?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-06T07:26:38.560Z",
+      "thread": "t-auto-2026-11-19-ndc-cannot-stop-galamsey-because-politicalnews"
     },
     {
       "id": "auto-2026-12-04-farmers-day26-food-security-cannot-survive-unchecked-galamse",
@@ -393,6 +415,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-mponua-ndc-executives/",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-12-06T07:27:40.271Z",
       "thread": "t-arr-2026-07-09-abesewa"
     },
     {
@@ -666,18 +689,18 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
+      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
+      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TdWp1WUVFVE4zR3VBMG9EMHZXbkllVTI0RFl5QkFFTXdvUEpaOTJIMGRnYW5VellvWGdxNVUtQllRS2ZTcV9vWWNVYUJ5Qm4yYWZORUxBcXh1V2U3SlU4Y1pVWVLSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSkp1eC1pRVRZZWd1eUNSLVFoUDAtQ2tRelRubDZSaXMyRzM2bTRfZzhEWVBhN1lWZ1BZOFg0Q0dfa0tnYnZUZ3RtR0FsRzFEdVB0cW1PVjk2UGM1Q0o5bVFicUTSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TdWp1WUVFVE4zR3VBMG9EMHZXbkllVTI0RFl5QkFFTXdvUEpaOTJIMGRnYW5VellvWGdxNVUtQllRS2ZTcV9vWWNVYUJ5Qm4yYWZORUxBcXh1V2U3SlU4Y1pVWVLSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSkp1eC1pRVRZZWd1eUNSLVFoUDAtQ2tRelRubDZSaXMyRzM2bTRfZzhEWVBhN1lWZ1BZOFg0Q0dfa0tnYnZUZ3RtR0FsRzFEdVB0cW1PVjk2UGM1Q0o5bVFicUTSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
@@ -903,6 +926,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNjdYZ3QxbHRuV0g3SUxXX3dtcElzbFJDRnpfajRUek5mdm13N3VleEdwOFNoYU1PUk1OUV9rdXNGNjFpOGFEU05wR3o5OHFKUUtickxlemZkcGxjdmxHeUQwWE9iQkZKd2pMQkRYRUEySWRzTUU1ZjRMT21saTRqRWoxazFMWjlra3N1ai1wTE5Id2xuQ0NTN1JrazEtRUc4aldFZ2trUW9kVzBiSVJzaG9MamRyNTlyQ296ZVBsZi1PelI1SXZnbHd0eUVybTBrNmlKN0RB?oc=5",
       "via": "rss",
       "verified": false,
+      "archivedAt": "2026-12-06T07:31:03.994Z",
       "thread": "t-auto-2026-11-26-2027-budget-and-galamsey-the-budget-allocated-to-naimos-by-t"
     },
     {
@@ -1596,6 +1620,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-01-akim-oda-mp-challenges-birim-central-mce-to-seek-court-actio"
+    },
+    {
+      "id": "auto-2026-12-01-ghana-gradually-making-progress-in-fight-against-illegal-min",
+      "date": "2026-12-01",
+      "category": "forest",
+      "title": "Ghana gradually making progress in fight against illegal mining – CeSIS",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana gradually making progress in fight against illegal mining – CeSIS GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVXVHOTBuSWUzVXMtdUZ6TlBnbnBQMkhnOUVpNHlYdHN3XzBSTEFuQjRMZFI3SU96b0Fmdk5FS0VEajdMbjA1dzNqN19yNGhJNlNpYVZ1MXpEMnhJM3NsUk9MSkVuLXR3N0JQUS1XQV9lQkt4MGNtNklKTlplWXFxZjR3SHJ3czF3WEVUVzVwMlVNaHYzRHh3VnNrMnhma2JWbDUyNzZSOTRYbm43OElIQmdzbzJqeWhlc19Wd0QweklOQjI2NzAw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMixwFBVV95cUxQVXVHOTBuSWUzVXMtdUZ6TlBnbnBQMkhnOUVpNHlYdHN3XzBSTEFuQjRMZFI3SU96b0Fmdk5FS0VEajdMbjA1dzNqN19yNGhJNlNpYVZ1MXpEMnhJM3NsUk9MSkVuLXR3N0JQUS1XQV9lQkt4MGNtNklKTlplWXFxZjR3SHJ3czF3WEVUVzVwMlVNaHYzRHh3VnNrMnhma2JWbDUyNzZSOTRYbm43OElIQmdzbzJqeWhlc19Wd0QweklOQjI2NzAw?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-11-30-kofi-bentil-to-mahama-sack-armah-buah-now-galamsey-fight-nee",
@@ -6061,7 +6104,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiQkFVX3lxTE5MZy1kcXQwRVVYV05jelYzekpldXlKY3M5a2JXMkJnTk9Hekh4Sy02enV6aGkyVjhUa203NmxzQWpYQQ?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-11-19-ndc-cannot-stop-galamsey-because-politicalnews"
     },
     {
       "id": "auto-2026-11-19-anti-galamsey-mandate-not-a-license-to-kill-manso-adubia-npp",
