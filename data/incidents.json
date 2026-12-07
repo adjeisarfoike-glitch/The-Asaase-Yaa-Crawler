@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-06T20:32:04.451Z",
+  "updated": "2026-12-07T08:02:23.903Z",
   "counts": {
-    "total": 2289,
+    "total": 2290,
     "verified": 28,
-    "automated": 2261,
+    "automated": 2262,
     "earliest": "2024-07-01",
     "latest": "2026-12-06"
   },
@@ -772,18 +772,18 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
+      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
+      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TdWp1WUVFVE4zR3VBMG9EMHZXbkllVTI0RFl5QkFFTXdvUEpaOTJIMGRnYW5VellvWGdxNVUtQllRS2ZTcV9vWWNVYUJ5Qm4yYWZORUxBcXh1V2U3SlU4Y1pVWVLSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSkp1eC1pRVRZZWd1eUNSLVFoUDAtQ2tRelRubDZSaXMyRzM2bTRfZzhEWVBhN1lWZ1BZOFg0Q0dfa0tnYnZUZ3RtR0FsRzFEdVB0cW1PVjk2UGM1Q0o5bVFicUTSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TdWp1WUVFVE4zR3VBMG9EMHZXbkllVTI0RFl5QkFFTXdvUEpaOTJIMGRnYW5VellvWGdxNVUtQllRS2ZTcV9vWWNVYUJ5Qm4yYWZORUxBcXh1V2U3SlU4Y1pVWVLSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSkp1eC1pRVRZZWd1eUNSLVFoUDAtQ2tRelRubDZSaXMyRzM2bTRfZzhEWVBhN1lWZ1BZOFg0Q0dfa0tnYnZUZ3RtR0FsRzFEdVB0cW1PVjk2UGM1Q0o5bVFicUTSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
@@ -1032,6 +1032,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-arr-2026-04-30-mpatasie"
+    },
+    {
+      "id": "auto-2026-12-03-one-arrested-as-regsec-raids-illegal-mining-site-behind-abua",
+      "date": "2026-12-03",
+      "category": "arrest",
+      "title": "One arrested as REGSEC raids illegal mining site behind Abuakwa SHS",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "One arrested as REGSEC raids illegal mining site behind Abuakwa SHS CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZVNqTDU3VjdCMkFxVTJWSXRmaG5QOFBpcGc0czdaQU1JSGJWYWlXaUFsbGtPekg3Sm5IcEhxOW9ZWkVvb0Rib1owZkFGZFAzbndSM2Y1Mlp5cW52dEI4RmpPT1U5UnFXV0JWcXZoYVJKeEtOWFZ4dER6UmRoNGtVYXllenNmdUlFRnIwTThuWW9EYXBaTHJqc3dneE1Nb2I1VzBEWjR6Z0E?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZVNqTDU3VjdCMkFxVTJWSXRmaG5QOFBpcGc0czdaQU1JSGJWYWlXaUFsbGtPekg3Sm5IcEhxOW9ZWkVvb0Rib1owZkFGZFAzbndSM2Y1Mlp5cW52dEI4RmpPT1U5UnFXV0JWcXZoYVJKeEtOWFZ4dER6UmRoNGtVYXllenNmdUlFRnIwTThuWW9EYXBaTHJqc3dneE1Nb2I1VzBEWjR6Z0E?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-06-bono-regsec-seizes-11-excavators-32-motorbikes-in-galamsey-c"
     },
     {
       "id": "auto-2026-12-02-ten-shss-showcase-innovations-to-combat-galamsey-at-sci-tech",
