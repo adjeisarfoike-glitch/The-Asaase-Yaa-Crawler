@@ -1,13 +1,291 @@
 {
-  "updated": "2026-12-07T08:02:23.903Z",
+  "updated": "2026-12-08T02:01:07.947Z",
   "counts": {
-    "total": 2290,
+    "total": 2304,
     "verified": 28,
-    "automated": 2262,
+    "automated": 2276,
     "earliest": "2024-07-01",
-    "latest": "2026-12-06"
+    "latest": "2026-12-07"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-07-galamsey-warnings-are-true-prophecy-not-predictions-about-ma",
+      "date": "2026-12-07",
+      "category": "forest",
+      "title": "Galamsey warnings are true prophecy, not predictions about Mahama’s third term – Catholic Bishops",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey warnings are true prophecy, not predictions about Mahama’s third term – Catholic Bishops CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWxWY1d6dFBwaGpOSGU0SWdKbEJzeXJvVkR3UVJUcHNxVDdjRWNvUG5tQmNtc2wtamtGMVdTVWl0MzFMUUZuUWdtcmNuT21PeFR2RFIyUHd6eTJyMFNlRnUwOE1nazJrM2VKVkVDQ1RsOERPdkFSdUpTdUlmeWtsUkV1SS1HT0ZMbnlfbkNaWWg0MVdaRXRVbWdnYnZCNF84QUZGMHN2TkpnTDJtYndsMDZXUjBNalhfekVtMkJCYktCVnZ6VnR1bzctMA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWxWY1d6dFBwaGpOSGU0SWdKbEJzeXJvVkR3UVJUcHNxVDdjRWNvUG5tQmNtc2wtamtGMVdTVWl0MzFMUUZuUWdtcmNuT21PeFR2RFIyUHd6eTJyMFNlRnUwOE1nazJrM2VKVkVDQ1RsOERPdkFSdUpTdUlmeWtsUkV1SS1HT0ZMbnlfbkNaWWg0MVdaRXRVbWdnYnZCNF84QUZGMHN2TkpnTDJtYndsMDZXUjBNalhfekVtMkJCYktCVnZ6VnR1bzctMA?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-08T01:56:12.382Z"
+    },
+    {
+      "id": "auto-2026-12-07-wass-wins-sci-tech-challenge-with-anti-galamsey-innovation",
+      "date": "2026-12-07",
+      "category": "forest",
+      "title": "WASS wins Sci-Tech Challenge with anti-galamsey innovation",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "WASS wins Sci-Tech Challenge with anti-galamsey innovation Ghana News Agency",
+      "metrics": {},
+      "source": {
+        "name": "Ghana News Agency",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1RMdi02ZkFTa19XRkVDb1djY290Wlg2NWhzSkFkSVlUb3QwNzZIUkxHVXl1TUJoOTc0OGNSZEEtcGpabEI4VXdwa2lfaHJIcnBPdG5RRjFmdndYZERiQTRjbkd2Y2R1c2lrWkE2U1loMmNHRUZaYjN6eERGLU84XzZXcVRkS3ZuQWxHTVk5UQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1RMdi02ZkFTa19XRkVDb1djY290Wlg2NWhzSkFkSVlUb3QwNzZIUkxHVXl1TUJoOTc0OGNSZEEtcGpabEI4VXdwa2lfaHJIcnBPdG5RRjFmdndYZERiQTRjbkd2Y2R1c2lrWkE2U1loMmNHRUZaYjN6eERGLU84XzZXcVRkS3ZuQWxHTVk5UQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "archivedAt": "2026-12-08T01:56:46.889Z",
+      "thread": "t-auto-2026-12-02-ten-shss-showcase-innovations-to-combat-galamsey-at-sci-tech"
+    },
+    {
+      "id": "auto-2026-12-07-from-galamsey-to-international-disgrace-where-is-illegal-min",
+      "date": "2026-12-07",
+      "category": "forest",
+      "title": "From Galamsey To International Disgrace: Where Is Illegal Mining Leading Ghana?",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "From Galamsey To International Disgrace: Where Is Illegal Mining Leading Ghana? Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTc4eWJYcVE1UW9WbFRLMWxFR2FCOENwajN1eVpNZkx2OERKU0xTQmNDTUdST0dyRDh2YXBXWEFHWmEzcmp1ZE4wNUdSZVJPaVg2Wmp4QW1zY3UxblRhMDdJSkcxcnR0UEE2djBHUmY2WWNKQllGRlF2a3RhazJpa1BXdmVvc212Z05ieU5mX1dReHpN0gGUAUFVX3lxTE1tNzh5YlhxUTVRb1ZsVEsxbEVHYUI4Q3BqM3V5Wk1mTHY4REpTTFNCY0NNR1JPR3JEOHZhcFdYQUdaYTNyanVkTjA1R1JlUk9pWDZaanhBbXNjdTFuVGEwN0lKRzFydHRQQTZ2MEdSZjZZY0pCWUZGUXZrdGFrMmlrUFd2ZW9zbXZnTmJ5TmZfV1F4ek0?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilAFBVV95cUxNbTc4eWJYcVE1UW9WbFRLMWxFR2FCOENwajN1eVpNZkx2OERKU0xTQmNDTUdST0dyRDh2YXBXWEFHWmEzcmp1ZE4wNUdSZVJPaVg2Wmp4QW1zY3UxblRhMDdJSkcxcnR0UEE2djBHUmY2WWNKQllGRlF2a3RhazJpa1BXdmVvc212Z05ieU5mX1dReHpN0gGUAUFVX3lxTE1tNzh5YlhxUTVRb1ZsVEsxbEVHYUI4Q3BqM3V5Wk1mTHY4REpTTFNCY0NNR1JPR3JEOHZhcFdYQUdaYTNyanVkTjA1R1JlUk9pWDZaanhBbXNjdTFuVGEwN0lKRzFydHRQQTZ2MEdSZjZZY0pCWUZGUXZrdGFrMmlrUFd2ZW9zbXZnTmJ5TmZfV1F4ek0?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-31-galamsey-fight-under-mahama-where-is-the-progress-newsfile"
+    },
+    {
+      "id": "auto-2026-12-07-forestry-commission-task-force-arrests-8-illegal-miners-in-p",
+      "date": "2026-12-07",
+      "category": "arrest",
+      "title": "Forestry Commission task force arrests 8 illegal miners in Pra Anum Forest Reserve",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Forestry Commission task force arrests 8 illegal miners in Pra Anum Forest Reserve 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDAwamtYRGJhY2JoQUtlQklWOFM5eWNmMUlHRjUzazhXRHU5ckNYSDg4elc1bFZ2bERrZlVITmt4Q0V0WUxoUVpKMFNIclg0NzQ1MlVjdnVTaC1GVWduN2F3V1p2b3JPQ3ZDaHJfYnVQZGZocllOYkFZSkVvX3VSMTVFQUhvVFl6VmJQOA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDAwamtYRGJhY2JoQUtlQklWOFM5eWNmMUlHRjUzazhXRHU5ckNYSDg4elc1bFZ2bERrZlVITmt4Q0V0WUxoUVpKMFNIclg0NzQ1MlVjdnVTaC1GVWduN2F3V1p2b3JPQ3ZDaHJfYnVQZGZocllOYkFZSkVvX3VSMTVFQUhvVFl6VmJQOA?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-07-forestry-commission-task-force-arrests-8-illegal-miners-in-p"
+    },
+    {
+      "id": "auto-2026-12-07-forestry-commission-arrests-eight-suspected-illegal-miners-i",
+      "date": "2026-12-07",
+      "category": "forest",
+      "title": "Forestry Commission arrests eight suspected illegal miners in Pra Anum Forest Reserve",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Forestry Commission arrests eight suspected illegal miners in Pra Anum Forest Reserve 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUowUW5QU1A1bnhqc3FmZjNzUFR0UzFNV09OQ3czeTV1QU9rT0UyaGRYbHZnZVYwRk5adVR0RVg0Q21QQnJyZmJBcUE5SmFDMGxwanphNWd4SG4xTW9DbHlOcHlWNEpLelBzb2ZKcWhSSnBPSFF3U3M0VGNzenczSg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUowUW5QU1A1bnhqc3FmZjNzUFR0UzFNV09OQ3czeTV1QU9rT0UyaGRYbHZnZVYwRk5adVR0RVg0Q21QQnJyZmJBcUE5SmFDMGxwanphNWd4SG4xTW9DbHlOcHlWNEpLelBzb2ZKcWhSSnBPSFF3U3M0VGNzenczSg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-07-forestry-commission-task-force-arrests-8-illegal-miners-in-p"
+    },
+    {
+      "id": "auto-2026-12-07-dr-congo-frees-13-french-nationals-suspected-of-illegal-mini",
+      "date": "2026-12-07",
+      "category": "forest",
+      "title": "DR Congo frees 13 French nationals suspected of illegal mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "DR Congo frees 13 French nationals suspected of illegal mining Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGlyblJnTnVzc0dFTWxkUm1DWVN1S1NqSWJ2OE9Eb051UnZqNm43VkdSTVFkOXhUb0dkVl9neU1QVzBRc1c0dWF3MF9yRmdfYnRMVC1DRUZTQ19YSzBsMUxRMExkeF9qeDFOOHJ6WXBVT3k5d0xKbzYtRVpKQ1dRbV9mZ0NKUmFMRWhqd3EtQlJFT0JfY2440gGXAUFVX3lxTFB0aXJuUmdOdXNzR0VNbGRSbUNZU3VLU2pJYnY4T0RvTnVSdmo2bjdWR1JNUWQ5eFRvR2RWX2d5TVBXMFFzVzR1YXcwX3JGZ19idExULUNFRlNDX1hLMGwxTFEwTGR4X2p4MU44cnpZcFVPeTl3TEpvNi1FWkpDV1FtX2ZnQ0pSYUxFaGp3cS1CUkVPQl9jbjg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGlyblJnTnVzc0dFTWxkUm1DWVN1S1NqSWJ2OE9Eb051UnZqNm43VkdSTVFkOXhUb0dkVl9neU1QVzBRc1c0dWF3MF9yRmdfYnRMVC1DRUZTQ19YSzBsMUxRMExkeF9qeDFOOHJ6WXBVT3k5d0xKbzYtRVpKQ1dRbV9mZ0NKUmFMRWhqd3EtQlJFT0JfY2440gGXAUFVX3lxTFB0aXJuUmdOdXNzR0VNbGRSbUNZU3VLU2pJYnY4T0RvTnVSdmo2bjdWR1JNUWQ5eFRvR2RWX2d5TVBXMFFzVzR1YXcwX3JGZ19idExULUNFRlNDX1hLMGwxTFEwTGR4X2p4MU44cnpZcFVPeTl3TEpvNi1FWkpDV1FtX2ZnQ0pSYUxFaGp3cS1CUkVPQl9jbjg?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-07-naimos-orders-illegal-miner-to-reclaim-over-200-football-fie",
+      "date": "2026-12-07",
+      "category": "reclamation",
+      "title": "NAIMOS orders illegal miner to reclaim over 200 football fields of degraded land in Ntobroso",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NAIMOS orders illegal miner to reclaim over 200 football fields of degraded land in Ntobroso Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwTkV4Y2ZVX0Jpb0NnMWU2emVGQmw2RjBMQVk1TG14Ql9PaWhNWkY5RkNrcElDb3hsQkFTYTlOdlg5SndyUzFrbE12RW9wemNEME53dkNiSWEyZmhN0gFcQVVfeXFMUHBORXhjZlVfQmlvQ2cxZTZ6ZUZCbDZGMExBWTVMbXhCX09paE1aRjlGQ2twSUNveGxCQVNhOU52WDlKd3JTMWtsTXZFb3B6Y0QwTnd2Q2JJYTJmaE0?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwTkV4Y2ZVX0Jpb0NnMWU2emVGQmw2RjBMQVk1TG14Ql9PaWhNWkY5RkNrcElDb3hsQkFTYTlOdlg5SndyUzFrbE12RW9wemNEME53dkNiSWEyZmhN0gFcQVVfeXFMUHBORXhjZlVfQmlvQ2cxZTZ6ZUZCbDZGMExBWTVMbXhCX09paE1aRjlGQ2twSUNveGxCQVNhOU52WDlKd3JTMWtsTXZFb3B6Y0QwTnd2Q2JJYTJmaE0?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-07-ministry-moves-to-tame-illegal-mining",
+      "date": "2026-12-07",
+      "category": "policy",
+      "title": "Ministry moves to tame illegal mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ministry moves to tame illegal mining Nation Online",
+      "metrics": {},
+      "source": {
+        "name": "Nation Online",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JdWN6eWwwYzFHeW1XM2YzbDJ5VU5RNm9mNmlCdnBvaWNLNXQ0cEZIeGc2aEhaeFdMbVRWMngxUXF6TktJUng3NzJjQS1wd3ZWbFNWZExFdVdSMGlBckJpR2xUNmxGem5vZ3l3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMia0FVX3lxTE1JdWN6eWwwYzFHeW1XM2YzbDJ5VU5RNm9mNmlCdnBvaWNLNXQ0cEZIeGc2aEhaeFdMbVRWMngxUXF6TktJUng3NzJjQS1wd3ZWbFNWZExFdVdSMGlBckJpR2xUNmxGem5vZ3l3?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-07-forestry-commission-arrests-8-illegal-miners-at-pra-anum-for",
+      "date": "2026-12-07",
+      "category": "forest",
+      "title": "Forestry Commission arrests 8 illegal miners at Pra Anum Forest Reserve",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Forestry Commission arrests 8 illegal miners at Pra Anum Forest Reserve GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNlZ1dTdpdU9XY3ZkUFNzLVlVVDBCODZtd1k5MEt6bk11WnJlX0pHRFdUalZKbVFvbnZTM1A1LWdXMjhtR0l1alFjNUMycU04dFhLdm5rWWVnYWVHZ1l5cW54Rko2MTJpSEZBcnV4UVc2c0J5Rld0WXNJeFV4bWNDQWRWc25Jcjg1aXZqRVRndGZRT05lWC1weGozVmFtZU1LUVNVSVhjRk5XaXZpTVVPZlZRSU4ydGh4NE1kNEhrdnhrcU9JbFk2bWZB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiygFBVV95cUxNNlZ1dTdpdU9XY3ZkUFNzLVlVVDBCODZtd1k5MEt6bk11WnJlX0pHRFdUalZKbVFvbnZTM1A1LWdXMjhtR0l1alFjNUMycU04dFhLdm5rWWVnYWVHZ1l5cW54Rko2MTJpSEZBcnV4UVc2c0J5Rld0WXNJeFV4bWNDQWRWc25Jcjg1aXZqRVRndGZRT05lWC1weGozVmFtZU1LUVNVSVhjRk5XaXZpTVVPZlZRSU4ydGh4NE1kNEhrdnhrcU9JbFk2bWZB?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-07-forestry-commission-task-force-arrests-8-illegal-miners-in-p"
+    },
+    {
+      "id": "auto-2026-12-07-8-arrested-granted-gh-500-000-bail-each-over-galamsey-in-pra",
+      "date": "2026-12-07",
+      "category": "arrest",
+      "title": "8 arrested, granted GH¢500,000 bail each over galamsey in Pra Anum Forest",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "8 arrested, granted GH¢500,000 bail each over galamsey in Pra Anum Forest MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUhIQlhJNFpWcVN6eXVlazNmcG9GNVdNYUYxSmNoNF83b2poOGl3MG1pejgwYjdrX3BuZHdrbjdVRkVBV3lPUHVZSVlyMFhkX2w5VXFkckd0NUNIamxYZnhVRlhaaWVYSEhqTVRnT1NBZG92RHo4RnVWLXZ6SEFGbHg3X1pXcGwxNkd1bjI5d1RkZ2tNVURYQS10Zm9XcXdBTXZIX2RSTVo?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUhIQlhJNFpWcVN6eXVlazNmcG9GNVdNYUYxSmNoNF83b2poOGl3MG1pejgwYjdrX3BuZHdrbjdVRkVBV3lPUHVZSVlyMFhkX2w5VXFkckd0NUNIamxYZnhVRlhaaWVYSEhqTVRnT1NBZG92RHo4RnVWLXZ6SEFGbHg3X1pXcGwxNkd1bjI5d1RkZ2tNVURYQS10Zm9XcXdBTXZIX2RSTVo?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-07-arrested-galamsey-miner-forced-to-reclaim-over-200-football-",
+      "date": "2026-12-07",
+      "category": "arrest",
+      "title": "Arrested galamsey miner forced to reclaim over 200 football fields of land at Ntobroso",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Arrested galamsey miner forced to reclaim over 200 football fields of land at Ntobroso MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXBEVXJxWWxjSHo5WE01RXZhTDkzVWp6bnRrZVZjeDdOQzRqNFJHajg3YjBLQ2tBRTlQY242QUd4eWpzOFFZVjhRLTZhV3BTYldrN1N5ZXRDWW9RdnljT3FDMElLUk5YX1pmRGx5OUhTMGRuRE80dDJuZ25XUHQ5cDY5aGYtZTBNNXl3QkxfWl8wS3VYNWpJRWpuWnBkaThaY3dtbmFkdFhUSDNYbmpGenpBdF9sdw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXBEVXJxWWxjSHo5WE01RXZhTDkzVWp6bnRrZVZjeDdOQzRqNFJHajg3YjBLQ2tBRTlQY242QUd4eWpzOFFZVjhRLTZhV3BTYldrN1N5ZXRDWW9RdnljT3FDMElLUk5YX1pmRGx5OUhTMGRuRE80dDJuZ25XUHQ5cDY5aGYtZTBNNXl3QkxfWl8wS3VYNWpJRWpuWnBkaThaY3dtbmFkdFhUSDNYbmpGenpBdF9sdw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-07-ghana-must-channel-us-68-million-forest-carbon-credit-funds-",
+      "date": "2026-12-07",
+      "category": "forest",
+      "title": "Ghana Must Channel US$68 Million Forest Carbon Credit Funds into the Fight Against Illegal Mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana Must Channel US$68 Million Forest Carbon Credit Funds into the Fight Against Illegal Mining Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTU5nV1VPdDdfVXVxLUJwM2QtSnBrcnhVUmdiVWxxYlV0QWs4T2tRaGtFeXk5RTk2d21zc2duUEM4alhHS180YXljcnBDS29OZjBXaGRKUDZtcERodGJmQ3E3b0FLQzlRaVFFdE9RQXNTZXBZR0licnFzVXF3bldGZk8yeUp4dDk4ckNTWF9uRlREeDBFUVd0bNIBmAFBVV95cUxQTU5nV1VPdDdfVXVxLUJwM2QtSnBrcnhVUmdiVWxxYlV0QWs4T2tRaGtFeXk5RTk2d21zc2duUEM4alhHS180YXljcnBDS29OZjBXaGRKUDZtcERodGJmQ3E3b0FLQzlRaVFFdE9RQXNTZXBZR0licnFzVXF3bldGZk8yeUp4dDk4ckNTWF9uRlREeDBFUVd0bA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxQTU5nV1VPdDdfVXVxLUJwM2QtSnBrcnhVUmdiVWxxYlV0QWs4T2tRaGtFeXk5RTk2d21zc2duUEM4alhHS180YXljcnBDS29OZjBXaGRKUDZtcERodGJmQ3E3b0FLQzlRaVFFdE9RQXNTZXBZR0licnFzVXF3bldGZk8yeUp4dDk4ckNTWF9uRlREeDBFUVd0bNIBmAFBVV95cUxQTU5nV1VPdDdfVXVxLUJwM2QtSnBrcnhVUmdiVWxxYlV0QWs4T2tRaGtFeXk5RTk2d21zc2duUEM4alhHS180YXljcnBDS29OZjBXaGRKUDZtcERodGJmQ3E3b0FLQzlRaVFFdE9RQXNTZXBZR0licnFzVXF3bldGZk8yeUp4dDk4ckNTWF9uRlREeDBFUVd0bA?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-31-channel-one-tv-live-the-fight-against-galamsey-a-closer-look"
+    },
+    {
+      "id": "auto-2026-12-07-from-canada-to-farming-74-year-old-wins-national-best-farmer",
+      "date": "2026-12-07",
+      "category": "arrest",
+      "title": "From Canada to farming: 74-year-old wins National Best Farmer",
+      "place": "Asante Akim",
+      "region": "Ashanti",
+      "lat": 6.62,
+      "lon": -1.22,
+      "summary": "A 74-year-old Ghanaian who retired as a lecturer in Canada more than 20 years ago and returned home to pursue farming has emerged as the Overall National Best Farmer for 2026. Dr David Kwabena Mensah, who operates his farming enterprise at Carpenter in the Bole District in the Savannah Region, received the top honour at the 42nd National Farmers’ Day celebration at Fiapre, near Sunyani, in the Bono Region. His recogn",
+      "metrics": {
+        "acres": 5000
+      },
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-news-from-canada-to-farming-74-year-old-wins-national-best-farmer.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-from-canada-to-farming-74-year-old-wins-national-best-farmer.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-04-galamsey-is-not-the-only-way-to-make-money-2026-national-bes"
+    },
+    {
+      "id": "auto-2026-12-07-naimos-officers-to-wear-body-cameras-and-id-badges-after-min",
+      "date": "2026-12-07",
+      "category": "water",
+      "title": "NAIMOS officers to wear body cameras and ID badges after miners report impostors",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Lands Minister Emmanuel Armah-Kofi Buah also announced that the Ghana Navy will be deployed to protect water bodies from illegal mining.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/naimos-body-cameras-id-badges-impersonation"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/naimos-body-cameras-id-badges-impersonation",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-pol-2026-07-16-half-year"
+    },
     {
       "id": "auto-2026-12-06-galamsey-luring-farm-workers-away-threatening-food-productio",
       "date": "2026-12-06",
@@ -478,7 +756,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-is-not-the-only-way-to-make-money-2026-national-best-farmer/",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-12-05T07:41:36.509Z"
+      "archivedAt": "2026-12-05T07:41:36.509Z",
+      "thread": "t-auto-2026-12-04-galamsey-is-not-the-only-way-to-make-money-2026-national-bes"
     },
     {
       "id": "auto-2026-12-04-fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-",
@@ -772,18 +1051,18 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
+      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
+      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSkp1eC1pRVRZZWd1eUNSLVFoUDAtQ2tRelRubDZSaXMyRzM2bTRfZzhEWVBhN1lWZ1BZOFg0Q0dfa0tnYnZUZ3RtR0FsRzFEdVB0cW1PVjk2UGM1Q0o5bVFicUTSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16dXFTU1pJM0ZjUWJ1Ujg0dUhkeV81T0xVelp2MWY5YUZuT2JvX3FFN1U1eDBmUXZoaV92OWhZeDFpVkhYQ2ZTRUw5M05CWUtKTUl0SjFIY1o0M3dLajNRUEg2SHXSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSkp1eC1pRVRZZWd1eUNSLVFoUDAtQ2tRelRubDZSaXMyRzM2bTRfZzhEWVBhN1lWZ1BZOFg0Q0dfa0tnYnZUZ3RtR0FsRzFEdVB0cW1PVjk2UGM1Q0o5bVFicUTSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE16dXFTU1pJM0ZjUWJ1Ujg0dUhkeV81T0xVelp2MWY5YUZuT2JvX3FFN1U1eDBmUXZoaV92OWhZeDFpVkhYQ2ZTRUw5M05CWUtKTUl0SjFIY1o0M3dLajNRUEg2SHXSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
@@ -1070,7 +1349,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinwFBVV95cUxQODhyNjgxY0Z1aE1MSGtST0s1RE94bE9mZE8ybC13R3hEdnZRTVlaWWtKWjQzSnpZQzhQTlZuUzVrV0NyUklQUTVNeG81M0hsQmVHUjRYRWhVSGNyb2p0UDdHSF9uVUNWenVFcWwwaUdpSjdKc1FXcWF4VlE0TjZnb1MzelpRX3F0RjNoUmNuNWFULXhvbGVmQXZTNHhENTQ?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-02-ten-shss-showcase-innovations-to-combat-galamsey-at-sci-tech"
     },
     {
       "id": "auto-2026-12-02-galamsey-poor-cocobod-leadership-threatening-ghana-s-cocoa-i",
@@ -8738,7 +9018,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3Vjc2dIcDlrRnJyTUFGU2kwSEhyWWN1TGJjWHpOUW5zM216VmRjNFRtM1dHSmpPWWRvd2UwWGtRNERvb0V5alZTN0M3R1dCN1JpV2RfT1ZyQzJEbDY4Y3BDN0drVEZlTV9JVDVlZnI2TmR5YlVIUF9fcGNlMi1rd09sWHhTeXRCQnhvR2o2TUhXTy1mMjUyRGFR0gGYAUFVX3lxTE1IbTEtQ2JzVzdtNW1rSXZvcWlzT1MtMXhvTVBELVJRUGU4X1hKcnMzTksxSExidWVOUGc1T1pvenk1ajNxaHNNRkhObDhoR3RQbE1xRDNtaWF2Q0hmTjBpNnRYZHQ2UVRhVkJCVWJnc3BYRFp2d0FxNzRYZ3EwVFJsQ3NRWGNsNllmV2lLQTJQekJEb1U5NHp3?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-14T22:24:59.024Z"
+      "archivedAt": "2026-11-14T22:24:59.024Z",
+      "thread": "t-auto-2026-07-30-no-hiding-place-why-the-mpohor-fiase-galamsey-case-must-be-t"
     },
     {
       "id": "auto-2026-11-14-kenneth-ashigbey-calls-for-targeted-state-of-emergency-in-vi",
@@ -9499,7 +9780,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlV4bU85OHg2MmhwVUdEUzJmNUNVUHJFdjNzM0dKTjl1cExkVklQNkFhQXpyWlVPRWpLOW1YaUlTQ3d0dXFDSG1XMGR6aW1IVi11Vi0tcFBPV1A2dGplMjVuY1hPUk9xNnZWMlJzQW05NExTSGdScy1QWUVUQkZBcFRIM0M2V3NCa0JYTG0ycDFxNGc0VWlEeGdCNUR1dlJGZDRORDlfLWNieXl0NHJJSHd0WldUaDA0bjJpanhxSQ?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-12T23:35:49.610Z"
+      "archivedAt": "2026-11-12T23:35:49.610Z",
+      "thread": "t-auto-2026-08-06-government-s-galamsey-fight-would-make-fallen-helicopter-cra"
     },
     {
       "id": "auto-2026-11-12-galamsey-would-be-worse-without-naimos-operations-paa-kwesi-",
@@ -9519,7 +9801,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFZtS2dtTS1HUU53U2w2ckRWVlZJcGlEdm5LWEVsU1V2X1NWOHlhdW5QRklDX3M3dVdZeEZNSmRCYXFMUnIya2dSaVNJQVpWZ25LdVpHZHk3ZEV6aFo2U1lDNkJaRVppYm1CdDNkTUp6OUhtRHVYQXJwcFhDUUwxU2g3SVRJT1ItdWp3dUFuRjNmUXhYaWtOZGR0QWN5RkU?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-13T06:39:28.252Z"
+      "archivedAt": "2026-11-13T06:39:28.252Z",
+      "thread": "t-auto-2026-08-06-government-s-galamsey-fight-would-make-fallen-helicopter-cra"
     },
     {
       "id": "auto-2026-11-12-four-dead-15-injured-in-clash-between-manso-keniago-resident",
@@ -12419,7 +12702,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/naimos-only-embarks-on-lawful-arrests-but-it-may-go-offensive-where-necessary-paa-kwesi-schandorf/",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-wat-2026-02-24-birim-pilot"
     },
     {
       "id": "auto-2026-11-04-naimos-to-receive-gh-200m-in-2027-budget-paa-kwesi-schandorf",
@@ -12439,7 +12723,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/naimos-to-receive-gh%c2%a2200m-in-2027-budget-paa-kwesi-schandorf/",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-07T21:51:16.314Z"
+      "archivedAt": "2026-11-07T21:51:16.314Z",
+      "thread": "t-wat-2026-02-24-birim-pilot"
     },
     {
       "id": "auto-2026-11-04-naimos-does-not-use-aggression-in-operations-unless-necessar",
@@ -13789,7 +14074,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE40U0lwdkNJNzdFQ3FsZmJSYmd2cExDUVpqOFZld0tNSWxhcDg5cFJyUGpNVTVZRFQtcC13VzZMRjQtLTB1TGpSeGptbjl6ZUcwYnZ1UUdyYldkZE5GaWZVVGFuUXTSAVxBVV95cUxPeGVTU3BOdWYzek1TSFRGSkNlR09ZUDdEMi15RWVfV3JlV0cwajlVX2RtcjRNT1VUTVhsSmg0dDBsTGpVd3RTWnBjVkhDNHhQRWI1Vld0T0Ryc1EyQQ?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-08-06-government-s-galamsey-fight-would-make-fallen-helicopter-cra"
     },
     {
       "id": "auto-2026-11-02-ghana-under-scrutiny-46-7kg-cocaine-bust-and-renewed-galamse",
@@ -15271,7 +15557,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YMUVwQ21nUnBaM0pabFFfc1JsVjk4emY4eFd1MUtzWlV0QV9iNkhLT3lHclpJNk1Pbm9ELVlkRmctSDF4VEllVEVGb1B6allHSnJwYjh1dVZhUFc3X09IWi0wVzXSAVxBVV95cUxNNm01RGlMcVduV2p6WFludlc0c05rQk14d1ZRLXMxV0dnLVg1NzdoSkJmaXZpUTdwSmdFMktmdFV1Z2dpQThzTzVkMUZVNm5FUHNRS0FyV2hkWV82Nw?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-10-31-galamsey-fight-under-mahama-where-is-the-progress-newsfile"
     },
     {
       "id": "auto-2026-10-31-miif-leads-50-hectare-forest-restoration-project-in-sekyere-",
@@ -15312,7 +15599,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sWXVVR1VibXliaVNjeUEzaVJZZXFHTEdvelBkOXYxSTVuSy16X0NicEh6UUF3VWxIa0d3b2ViTU9RUFdPb0ozemFudm9SZHAtRjNVOHR1WFJVNUMyTUpMSlBrOWLSAVxBVV95cUxQYnVIdEhxQUFOOE9Uak8tNUwwREZMLWpfNXFHTnBWejE2aG5fa05wQ3JBc29IN2tTRmtmZllZLUY4S25fWDJLVUQ5eFZnSVlUMDR6Q1JoSWZtc2pqZA?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-08-06-government-s-galamsey-fight-would-make-fallen-helicopter-cra"
     },
     {
       "id": "auto-2026-10-31-if-just-arresting-miners-and-burning-equipment-could-end-ill",
@@ -19713,7 +20001,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjaVUzSHFvOEM4TDJYNUEtMlFjdk9YRVp6bG9BMURIVGxjblBfazJhR2Fmbk44LU5IbU45T1dsMVNULTNsM3BWUmtPRjlPcXE4OHZZNVNBVXJ4bXFTaFZrakhCNHDSAVxBVV95cUxNT0xRQ3Fxc3U1MGF1NmxXMF9Zc0VVWk42dEVyVFZOa0J3QkNud3J5ZERCMDNXY2p0UFRuZE55VC11TlFwV3ZkbzNOUm9KMTBXX0ZaSUYxTW9ydVktdQ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-galamsey-fight-military-presence-in-forest-reserves-will-be-"
+      "thread": "t-auto-2026-08-06-government-s-galamsey-fight-would-make-fallen-helicopter-cra"
     },
     {
       "id": "auto-2026-10-23-fighting-illegal-mining-naimos-makes-illegal-miners-restore-",
@@ -27191,7 +27479,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIWHNBZFQtRHVCREItSjcxODhKSlh4WExJZ01vV1hnbGlocXpkR2JNcko1RlB4NUtCa0RQU3lxTEY4Zkd5Y0lnd1QyMkJxTmE1VHlKZFRRVUwxMlN20gFcQVVfeXFMUEhYc0FkVC1EdUJEQi1KNzE4OEpKWHhYTElnTW9XWGdsaWhxemRHYk1ySjVGUHg1S0JrRFBTeXFMRjhmR3ljSWd3VDIyQnFOYTVUeUpkVFFVTDEyU3Y?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-07-30-no-hiding-place-why-the-mpohor-fiase-galamsey-case-must-be-t"
     },
     {
       "id": "auto-2026-09-28-let-s-de-escalate-the-politics-naimos-on-tackling-galamsey",
@@ -33646,7 +33935,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXBiNVZtb09sWG5PY3M1MFBTcC10LXJVdDI1MVJNS1RjUElfM2ZLTDV1aUFacWQ5UlpFbF9kcjgxaXBEZlFidlZOZENDSXo1QXlTTnpjbnFmdzd4TW9hQzlBaFEyZk9zXzNQWHFmVTk5dGI1ckNyZEZlUmM3WkJCTHdKWS1tUTRtdVZYejdRYmt6RF9NRDJBcWNqTjJuNUVBT2tvSTd3WnZmYkR2d3MyNFhUejRGT2VN?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-08-06-government-s-galamsey-fight-would-make-fallen-helicopter-cra"
     },
     {
       "id": "auto-2026-09-01-ndc-npp-must-admit-their-role-in-politicising-galamsey-schan",
@@ -43521,7 +43811,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUTA5cVlvOG45bHZrRjl4WERRSV9rM1Ftd3dSbHZsQzhBUkxNLUYtRTRZa3M2ck9TdUJhSGw5UVg5NHB6RHJ4dHdySVVCOFpGWlFtdVFYZFpfZWF6VzMzX21qYVd1NndLWU9aQUw5RzlrckU4Rk41TWJIMzlYNWJfTU9jaHlCR09BZmlaTXMyVDlvTWhlbEN2T3hSZFVVZ1lVQy1lMTM3UTNPOE1YRmpXRjBqMkhlMWVzNVdfM3FjUWt5dw?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-08-06-government-s-galamsey-fight-would-make-fallen-helicopter-cra"
     },
     {
       "id": "auto-2026-08-06-bono-regional-minister-vows-not-to-relent-on-galamsey-crackd",
