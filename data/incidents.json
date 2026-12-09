@@ -1,13 +1,328 @@
 {
-  "updated": "2026-12-09T03:50:37.649Z",
+  "updated": "2026-12-09T20:54:42.414Z",
   "counts": {
-    "total": 2320,
+    "total": 2336,
     "verified": 28,
-    "automated": 2292,
+    "automated": 2308,
     "earliest": "2024-07-01",
-    "latest": "2026-12-08"
+    "latest": "2026-12-09"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-09-environmental-protection-authority-epa-cannot-protect-the-en",
+      "date": "2026-12-09",
+      "category": "forest",
+      "title": "Environmental Protection Authority (EPA) Cannot Protect the Environment Amid Unprecedented Galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Environmental Protection Authority (EPA) Cannot Protect the Environment Amid Unprecedented Galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1pDUFhzbG9BWmlhOHQ3WFN2b1Z1NFI5a0hKNW55elpXRDNuTElqTm5mOThHMF9jR0NsN1hydTE3MEJSMmFnSHRMS1lyb2V4SlB1Zk1vcFRtQ3dkeE1vSzBVRElhcGtvdXd1VDJJMXowV1pzcW9IWkNQYnV6SXB6V3d3a2FWLUhmOXFlRXMwbG9tMFp1RkHSAZQBQVVfeXFMT01tQmwxMFp2N0hXR0FJTkRyU0R0WGwzcjBiQVBOZkZOS19Bdmg0VUxEVFlWV0V3VnRmNkFYSDZ1VXRiWjNlN0RBdklPUWNnWjdPWmpYdDktdTRoMjRwUFNPMnZYZmNOVFR0NGt6YjN4YjlMeU8tbGRaQU53RGVFZU9DRWJqV19PRURDWTdKVDk5ZE9BMA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1pDUFhzbG9BWmlhOHQ3WFN2b1Z1NFI5a0hKNW55elpXRDNuTElqTm5mOThHMF9jR0NsN1hydTE3MEJSMmFnSHRMS1lyb2V4SlB1Zk1vcFRtQ3dkeE1vSzBVRElhcGtvdXd1VDJJMXowV1pzcW9IWkNQYnV6SXB6V3d3a2FWLUhmOXFlRXMwbG9tMFp1RkHSAZQBQVVfeXFMT01tQmwxMFp2N0hXR0FJTkRyU0R0WGwzcjBiQVBOZkZOS19Bdmg0VUxEVFlWV0V3VnRmNkFYSDZ1VXRiWjNlN0RBdklPUWNnWjdPWmpYdDktdTRoMjRwUFNPMnZYZmNOVFR0NGt6YjN4YjlMeU8tbGRaQU53RGVFZU9DRWJqV19PRURDWTdKVDk5ZE9BMA?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+    },
+    {
+      "id": "auto-2026-12-09-galamsey-fight-naimos-receives-3-pick-up-vehicles-to-enhance",
+      "date": "2026-12-09",
+      "category": "forest",
+      "title": "Galamsey fight- NAIMOS receives 3 pick-up vehicles to enhance operations",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey fight- NAIMOS receives 3 pick-up vehicles to enhance operations 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNGRfTGk3clJBTVRoZ2h0U1N6cGZOdENyOEpNWXN4Z29rdmR4U2lDOFlSNl80U3ZKcklvTFZBMlFOQW5FOHZDSFdXQ3Z0Uy1EWlZsUzRuM2dTSHNCV0VEWVdzYXY1RzZjeDFCM2lVZ3JDZ281RE9sa0NBbm4?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNGRfTGk3clJBTVRoZ2h0U1N6cGZOdENyOEpNWXN4Z29rdmR4U2lDOFlSNl80U3ZKcklvTFZBMlFOQW5FOHZDSFdXQ3Z0Uy1EWlZsUzRuM2dTSHNCV0VEWVdzYXY1RzZjeDFCM2lVZ3JDZ281RE9sa0NBbm4?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-09-galamsey-fight-naimos-vows-to-maintain-operations-during-fes",
+      "date": "2026-12-09",
+      "category": "forest",
+      "title": "Galamsey Fight: NAIMOS Vows to Maintain Operations During Festive Season",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey Fight: NAIMOS Vows to Maintain Operations During Festive Season Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MMGNyNHFJMldUZnEwTWRFcTNlWFFYajUzZ1JPOC1sQjFBakI0WVlaTkVsYkVhSWNJYXkxWUltM3N5VlB3dGZacXJsN05FZ3BvM0p1LTl1a3IwcnVfZ2xYWjI2SdIBXEFVX3lxTFA3LUJWaUozXy1PLUl0UjMzNTB4SXNRbFFCamVLS3N4emx1UFNMSDNaNVNJU0o5WEVld1ZMdDJZN283QnhMNUtQTTZMUFZJN2xya3FlTE1uQkhDRTVw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MMGNyNHFJMldUZnEwTWRFcTNlWFFYajUzZ1JPOC1sQjFBakI0WVlaTkVsYkVhSWNJYXkxWUltM3N5VlB3dGZacXJsN05FZ3BvM0p1LTl1a3IwcnVfZ2xYWjI2SdIBXEFVX3lxTFA3LUJWaUozXy1PLUl0UjMzNTB4SXNRbFFCamVLS3N4emx1UFNMSDNaNVNJU0o5WEVld1ZMdDJZN283QnhMNUtQTTZMUFZJN2xya3FlTE1uQkhDRTVw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-13-mahama-condemns-attacks-on-naimos-during-anti-galamsey-opera"
+    },
+    {
+      "id": "auto-2026-12-09-district-best-farmer-in-ashanti-region-laments-effects-of-ga",
+      "date": "2026-12-09",
+      "category": "reclamation",
+      "title": "District Best Farmer in Ashanti Region laments effects of galamsey on seedlings",
+      "place": "Ashanti Region",
+      "region": "Ashanti",
+      "lat": 6.69,
+      "lon": -1.62,
+      "summary": "District Best Farmer in Ashanti Region laments effects of galamsey on seedlings 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNGp1NXFzQW1XZmlVQThUOEphS2JWb2psRzR3eUZPQkRFYnNSRlY0a09fS25IaTR2M3dCWnlXWllYRkdnNU92SGxILXRTWE1JYno1Vmhzamt5WEJBaGhqZlVuOS1vaUFGREhGNDRnYVA4OHo3ODNoM2htcmhnLXRNeHVRcFEwMzBnZTVWdi1NN0gwOGd0cFhha2lQekF4Vk5xX3c?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiogFBVV95cUxPNGp1NXFzQW1XZmlVQThUOEphS2JWb2psRzR3eUZPQkRFYnNSRlY0a09fS25IaTR2M3dCWnlXWllYRkdnNU92SGxILXRTWE1JYno1Vmhzamt5WEJBaGhqZlVuOS1vaUFGREhGNDRnYVA4OHo3ODNoM2htcmhnLXRNeHVRcFEwMzBnZTVWdi1NN0gwOGd0cFhha2lQekF4Vk5xX3c?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-04-galamsey-is-not-the-only-way-to-make-money-2026-national-bes"
+    },
+    {
+      "id": "auto-2026-12-09-eight-arrested-over-illegal-mining-in-pra-anum-forest-reserv",
+      "date": "2026-12-09",
+      "category": "arrest",
+      "title": "Eight arrested over illegal mining in Pra Anum Forest Reserve",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Eight arrested over illegal mining in Pra Anum Forest Reserve Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRV9sNkZBNzNPeGcyMDhHbXhhVDJDZ205aHNQUWZhSm95aUhNbklPMEFMdmhZU2JwOWRiWnhqWlVwZVlYMHZCQVJKZGQxeVN6OFJrUHFueTNsYVlIazUyUktYdlNaT3FLSU9qVTJyX1N2blVfaUNGLTl5WnJjWG5OLU5DdjZoejRJN3pZZHdnOUdqOWdHMldIaXNGQmFOLXZBb2diX0xRSkZDTDlhQXJkQg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMisAFBVV95cUxQRV9sNkZBNzNPeGcyMDhHbXhhVDJDZ205aHNQUWZhSm95aUhNbklPMEFMdmhZU2JwOWRiWnhqWlVwZVlYMHZCQVJKZGQxeVN6OFJrUHFueTNsYVlIazUyUktYdlNaT3FLSU9qVTJyX1N2blVfaUNGLTl5WnJjWG5OLU5DdjZoejRJN3pZZHdnOUdqOWdHMldIaXNGQmFOLXZBb2diX0xRSkZDTDlhQXJkQg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-08-eight-held-over-illegal-mining-in-pra-anum-reserve"
+    },
+    {
+      "id": "auto-2026-12-09-13-arrested-for-impersonating-naimos-officials-and-extorting",
+      "date": "2026-12-09",
+      "category": "arrest",
+      "title": "13 Arrested for Impersonating NAIMOS Officials and Extorting Illegal Miners",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "13 Arrested for Impersonating NAIMOS Officials and Extorting Illegal Miners Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IQWhNZ1VKeUNIMm9LaThmNVFOaTVFUk1MUV9CWFJMWVlsT0RBNm5mcVUzWXBXMUFpVUYycTVROE5sZ3dhZEdSOG5RYmtuX3ZleTRlbHVwZUxiZEZXdEFTanRrc9IBXEFVX3lxTFBpSzlna3d0NWhaeTN1TkxoZm9hcDZ0TVpPaTdGLTNRUUNFNDViY1JwZU0tYURnSFVxOFY3a0pCLW8zSnc2LVFYcWtSTHVBeFQybVpWODR5YWFCLVFW?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IQWhNZ1VKeUNIMm9LaThmNVFOaTVFUk1MUV9CWFJMWVlsT0RBNm5mcVUzWXBXMUFpVUYycTVROE5sZ3dhZEdSOG5RYmtuX3ZleTRlbHVwZUxiZEZXdEFTanRrc9IBXEFVX3lxTFBpSzlna3d0NWhaeTN1TkxoZm9hcDZ0TVpPaTdGLTNRUUNFNDViY1JwZU0tYURnSFVxOFY3a0pCLW8zSnc2LVFYcWtSTHVBeFQybVpWODR5YWFCLVFW?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-11-naimos-targets-galamsey-financiers-facilitators-and-equipmen"
+    },
+    {
+      "id": "auto-2026-12-09-lands-minister-threatens-ruthless-action-against-naimos-impo",
+      "date": "2026-12-09",
+      "category": "prosecution",
+      "title": "Lands Minister threatens ruthless action against NAIMOS impostors after 13 suspects remanded",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Lands Minister threatens ruthless action against NAIMOS impostors after 13 suspects remanded MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUx1WXBEX0lnLXNUNTlyTVlzUlBVcXVrdF94bTZWbHNtRnFjTTg1VlE5dDU3cGVORWRWSk1Cd2tBUVQ5aEQ2cHNIdWZCMFlkR0tCV2Vfa1dTckxEbGFBaldoQzJUQkdOMW5Xc295U3JRSDFyd2hiMnM5VWRLYWZGNTFaV3dVWmFYMERaNXkzOGt5UlFYSFRycGllNFV2R3ExQkVuWlBLS3lYNzNSWDVUNHVfV3h1ZmtEZndQbW9R?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUx1WXBEX0lnLXNUNTlyTVlzUlBVcXVrdF94bTZWbHNtRnFjTTg1VlE5dDU3cGVORWRWSk1Cd2tBUVQ5aEQ2cHNIdWZCMFlkR0tCV2Vfa1dTckxEbGFBaldoQzJUQkdOMW5Xc295U3JRSDFyd2hiMnM5VWRLYWZGNTFaV3dVWmFYMERaNXkzOGt5UlFYSFRycGllNFV2R3ExQkVuWlBLS3lYNzNSWDVUNHVfV3h1ZmtEZndQbW9R?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-09-mdf-supports-naimos-operations-with-new-field-vehicle-pledge",
+      "date": "2026-12-09",
+      "category": "forest",
+      "title": "MDF supports NAIMOS operations with new field vehicle; pledges more partnership to promote responsible mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Mineral Development Fund (MDF) has reaffirmed its commitment to working with the National Anti-Illegal Mining Operations Secretariat (NAIMOS) and other state agencies to tackle illegal mining and promote responsible mining practices.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/mdf-supports-naimos-operations-with-new-field-vehicle-pledges-more-partnership-to-promote-responsible-mining/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/mdf-supports-naimos-operations-with-new-field-vehicle-pledges-more-partnership-to-promote-responsible-mining/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-09-mdf-supports-naimos-operations-with-new-field-vehicle-pledge"
+    },
+    {
+      "id": "auto-2026-12-09-gov-t-boosts-naimos-fight-against-galamsey-with-three-hilux-",
+      "date": "2026-12-09",
+      "category": "policy",
+      "title": "Gov’t boosts NAIMOS fight against galamsey with three Hilux pick-ups",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah Kofi-Buah, has reaffirmed the government's commitment to the fight against illegal mining, reiterating that the government will not relent in its efforts to protect the country's forests, water bodies and other natural resources.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/govt-boosts-naimos-fight-against-galamsey-with-three-hilux-pick-ups/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/govt-boosts-naimos-fight-against-galamsey-with-three-hilux-pick-ups/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-pol-2026-07-16-half-year"
+    },
+    {
+      "id": "auto-2026-12-09-naimos-rules-out-festive-season-break-in-anti-galamsey-opera",
+      "date": "2026-12-09",
+      "category": "forest",
+      "title": "NAIMOS rules out festive-season break in anti-galamsey operations",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The National Anti-Illegal Mining Operations Secretariat (NAIMOS) says its nationwide operations against illegal mining will continue throughout the Christmas and New Year festivities.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/naimos-rules-out-festive-season-break-in-anti-galamsey-operations/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/naimos-rules-out-festive-season-break-in-anti-galamsey-operations/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-09-naimos-officers-to-wear-id-badges-and-body-cameras-amid-impe",
+      "date": "2026-12-09",
+      "category": "policy",
+      "title": "NAIMOS officers to wear ID badges and body cameras amid impersonation and extortion concerns",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The government is planning to introduce identification badges and body cameras for officers of the National Anti-Illegal Mining Operations Secretariat (NAIMOS) as part of measures to address concerns over impersonation and alleged misconduct during anti-galamsey operations.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/naimos-officers-to-wear-id-badges-and-body-cameras-amid-impersonation-and-extortion-concerns/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/naimos-officers-to-wear-id-badges-and-body-cameras-amid-impersonation-and-extortion-concerns/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm",
+      "date": "2026-12-09",
+      "category": "forest",
+      "title": "“I’m actively involved in galamsey” – Manso Akataniase Chief admits",
+      "place": "Ashanti Region",
+      "region": "Ashanti",
+      "lat": 6.69,
+      "lon": -1.62,
+      "summary": "The Chief of Manso Akataniase in the Ashanti Region, Nana Owusu Ababio II, has boldly admitted that he is actively involved in illegal mining activities.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/im-actively-involved-in-galamsey-manso-akataniase-chief-admits/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/im-actively-involved-in-galamsey-manso-akataniase-chief-admits/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+    },
+    {
+      "id": "auto-2026-12-09-mineral-development-fund-supports-naimos-operations-with-fie",
+      "date": "2026-12-09",
+      "category": "forest",
+      "title": "Mineral Development Fund supports NAIMOS operations with field vehicle",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The vehicle is the first of eight pick-ups the Fund intends to donate to the Secretariat to strengthen its nationwide operations.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/mineral-development-fund-supports-naimos-operations-field"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/mineral-development-fund-supports-naimos-operations-field",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-09-mdf-supports-naimos-operations-with-new-field-vehicle-pledge"
+    },
+    {
+      "id": "auto-2026-12-09-government-to-introduce-body-cameras-id-badges-for-naimos-of",
+      "date": "2026-12-09",
+      "category": "policy",
+      "title": "Government to introduce body cameras, ID badges for NAIMOS officers",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The government is taking steps to improve the identification and accountability of officers of the National Anti-Illegal Mining Operations Secretariat (NAIMOS), including plans to equip them with identification badges and body cameras. The measures are expected to address concerns about individuals impersonating NAIMOS officers and allegations of misconduct during anti-illegal mining operations. The Minister for […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/government-to-introduce-body-cameras-id-badges-for-naimos-officers/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/government-to-introduce-body-cameras-id-badges-for-naimos-officers/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-bol",
+      "date": "2026-12-09",
+      "category": "policy",
+      "title": "I’m actively involved in galamsey – Manso Akataniase Chief boldly admits",
+      "place": "Ashanti Region",
+      "region": "Ashanti",
+      "lat": 6.69,
+      "lon": -1.62,
+      "summary": "The Chief of Manso Akataniase in the Ashanti region, Nana Owusu Ababio II, has boldly admitted that he is actively involved in illegal mining activities. He emphatically states that no government can halt such activities currently going on in his area. Nana Owusu Ababio made the admission while addressing participants at a seminar on responsible […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/im-actively-involved-in-galamsey-manso-akataniase-chief-boldly-admits/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/im-actively-involved-in-galamsey-manso-akataniase-chief-boldly-admits/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+    },
+    {
+      "id": "auto-2026-12-09-naimos-to-maintain-anti-illegal-mining-operations-through-ch",
+      "date": "2026-12-09",
+      "category": "forest",
+      "title": "NAIMOS to maintain anti-illegal mining operations through Christmas and New Year holidays – Col. K. S. Appiah",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The National Anti-Illegal Mining Operations Secretariat (NAIMOS) has assured the public that its operations against illegal mining will continue uninterrupted throughout the Christmas and New Year holidays. Director of Operations at NAIMOS, Colonel Kwame Sam Appiah, gave the assurance while speaking to the media during a presentation of pickup vehicles to the Secretariat by the […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/naimos-to-maintain-anti-illegal-mining-operations-through-christmas-and-new-year-holidays-col-k-s-appiah/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/naimos-to-maintain-anti-illegal-mining-operations-through-christmas-and-new-year-holidays-col-k-s-appiah/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-19-jaga-patrols-forest-frontiers-to-keep-jema-galamsey-free"
+    },
     {
       "id": "auto-2026-12-08-galamsey-warnings-are-true-prophecy-not-mahama-s-third-term-",
       "date": "2026-12-08",
@@ -88,7 +403,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMickFVX3lxTE9PcXc0V245aWh4dTFNdVNJOG81WS13bENabnVIeVhFQ0dIYzVpU0JfVDYwNk5vWTc2c0p2UGp5Qlc5c0F3SWkyYmtDUXE2Q2pZOTF3ZkxvQXhqcGd4MkxIQjc4Y1B3dEdPRTU5TkRJTHRXQQ?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-12-08T18:17:21.238Z"
+      "archivedAt": "2026-12-08T18:17:21.238Z",
+      "thread": "t-auto-2026-12-08-eight-held-over-illegal-mining-in-pra-anum-reserve"
     },
     {
       "id": "auto-2026-12-08-kade-npp-urges-nana-boadi-to-advise-mahama-on-galamsey-unemp",
