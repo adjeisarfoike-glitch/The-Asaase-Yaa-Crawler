@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-08T18:21:13.639Z",
+  "updated": "2026-12-09T03:50:37.649Z",
   "counts": {
-    "total": 2317,
+    "total": 2320,
     "verified": 28,
-    "automated": 2289,
+    "automated": 2292,
     "earliest": "2024-07-01",
     "latest": "2026-12-08"
   },
@@ -67,7 +67,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY0tDei1HOEEwN0M4Z0w5RlBReGtQcmNUamNZZVpEelZMUTYxQzFyWGpoYWdsOXJkOXdGNlJ2eHZhMnk1TTZsb25qZDhUZ08wWmxZWTlxODhRMXJFMk9aYXAxRlFsUENLNE84OW1wVjZoNVlPY0FSZ21wZ3NORXd0VDVabXZidnlFb0FZcWtIX1h1SFhGTUNKZ3VDTzZ1cmFNbkI5eGhlaFVSREVtQ01CQWRGS3FteEJyV2xoZkNSb1B4RjNDU1FPYlVTa0RwODIweFVJ?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-12-08T18:16:30.594Z"
+      "archivedAt": "2026-12-08T18:16:30.594Z",
+      "thread": "t-auto-2026-12-08-ghana-arrests-8-for-galamsey-in-pra-anum-forest-reserve"
     },
     {
       "id": "auto-2026-12-08-eight-held-over-illegal-mining-in-pra-anum-reserve",
@@ -167,6 +168,46 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-11-naimos-arrests-40-illegal-miners-seizes-mining-equipment-acr"
+    },
+    {
+      "id": "auto-2026-12-08-advise-mahama-on-galamsey-instead-of-attacking-bawumia-kade-",
+      "date": "2026-12-08",
+      "category": "forest",
+      "title": "Advise Mahama on galamsey instead of attacking Bawumia – Kade NPP to Nana Boadi",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Advise Mahama on galamsey instead of attacking Bawumia – Kade NPP to Nana Boadi GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2NFYkduSmxLMEYtS2JfNzVMUmVpcFhZLXZfdjFGbm04aWxzUTZuQkg3VzdQZGtvdFZCWEpFeF9lc1AyejR4RnZWLW95Wm5HQXExOTMwaXlZWmpYLVRvdEk2YV84bjJiNkVnMVBoU21YMG0zcVR0ZDE3ZHVlWkdSeWRSNWV1RXZmVUd5UmlRaXc1ejJnTzRPWm9mazBmMWRhLTZMbzZ1aHFXZmhUNWhNWmprWHBYR1pVSnh4bUxRMUtnbGdRVUpxWFJnaXFkQ0tvd0E?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2NFYkduSmxLMEYtS2JfNzVMUmVpcFhZLXZfdjFGbm04aWxzUTZuQkg3VzdQZGtvdFZCWEpFeF9lc1AyejR4RnZWLW95Wm5HQXExOTMwaXlZWmpYLVRvdEk2YV84bjJiNkVnMVBoU21YMG0zcVR0ZDE3ZHVlWkdSeWRSNWV1RXZmVUd5UmlRaXc1ejJnTzRPWm9mazBmMWRhLTZMbzZ1aHFXZmhUNWhNWmprWHBYR1pVSnh4bUxRMUtnbGdRVUpxWFJnaXFkQ0tvd0E?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+    },
+    {
+      "id": "auto-2026-12-08-ghana-arrests-eight-for-illegal-gold-mining-in-a-research-pl",
+      "date": "2026-12-08",
+      "category": "arrest",
+      "title": "Ghana Arrests Eight for Illegal Gold Mining in a Research Plot of the Pra Anum Forest Reserve",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana Arrests Eight for Illegal Gold Mining in a Research Plot of the Pra Anum Forest Reserve Nature World News",
+      "metrics": {},
+      "source": {
+        "name": "Nature World News",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY0tDei1HOEEwN0M4Z0w5RlBReGtQcmNUamNZZVpEelZMUTYxQzFyWGpoYWdsOXJkOXdGNlJ2eHZhMnk1TTZsb25qZDhUZ08wWmxZWTlxODhRMXJFMk9aYXAxRlFsUENLNE84OW1wVjZoNVlPY0FSZ21wZ3NORXd0VDVabXZidnlFb0FZcWtIX1h1SFhGTUNKZ3VDTzZ1cmFNbkI5eGhlaFVSREVtQ01CQWRGS3FteEJyV2xoZkNSb1B4RjNDU1FPYlVTa0RwODIweFVJ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY0tDei1HOEEwN0M4Z0w5RlBReGtQcmNUamNZZVpEelZMUTYxQzFyWGpoYWdsOXJkOXdGNlJ2eHZhMnk1TTZsb25qZDhUZ08wWmxZWTlxODhRMXJFMk9aYXAxRlFsUENLNE84OW1wVjZoNVlPY0FSZ21wZ3NORXd0VDVabXZidnlFb0FZcWtIX1h1SFhGTUNKZ3VDTzZ1cmFNbkI5eGhlaFVSREVtQ01CQWRGS3FteEJyV2xoZkNSb1B4RjNDU1FPYlVTa0RwODIweFVJ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-08-ghana-arrests-8-for-galamsey-in-pra-anum-forest-reserve"
     },
     {
       "id": "auto-2026-12-07-galamsey-warnings-are-true-prophecy-not-predictions-about-ma",
@@ -1232,18 +1273,18 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
+      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
+      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSkp1eC1pRVRZZWd1eUNSLVFoUDAtQ2tRelRubDZSaXMyRzM2bTRfZzhEWVBhN1lWZ1BZOFg0Q0dfa0tnYnZUZ3RtR0FsRzFEdVB0cW1PVjk2UGM1Q0o5bVFicUTSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16dXFTU1pJM0ZjUWJ1Ujg0dUhkeV81T0xVelp2MWY5YUZuT2JvX3FFN1U1eDBmUXZoaV92OWhZeDFpVkhYQ2ZTRUw5M05CWUtKTUl0SjFIY1o0M3dLajNRUEg2SHXSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSkp1eC1pRVRZZWd1eUNSLVFoUDAtQ2tRelRubDZSaXMyRzM2bTRfZzhEWVBhN1lWZ1BZOFg0Q0dfa0tnYnZUZ3RtR0FsRzFEdVB0cW1PVjk2UGM1Q0o5bVFicUTSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE16dXFTU1pJM0ZjUWJ1Ujg0dUhkeV81T0xVelp2MWY5YUZuT2JvX3FFN1U1eDBmUXZoaV92OWhZeDFpVkhYQ2ZTRUw5M05CWUtKTUl0SjFIY1o0M3dLajNRUEg2SHXSAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
@@ -2280,6 +2321,25 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVXVHOTBuSWUzVXMtdUZ6TlBnbnBQMkhnOUVpNHlYdHN3XzBSTEFuQjRMZFI3SU96b0Fmdk5FS0VEajdMbjA1dzNqN19yNGhJNlNpYVZ1MXpEMnhJM3NsUk9MSkVuLXR3N0JQUS1XQV9lQkt4MGNtNklKTlplWXFxZjR3SHJ3czF3WEVUVzVwMlVNaHYzRHh3VnNrMnhma2JWbDUyNzZSOTRYbm43OElIQmdzbzJqeWhlc19Wd0QweklOQjI2NzAw?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMixwFBVV95cUxQVXVHOTBuSWUzVXMtdUZ6TlBnbnBQMkhnOUVpNHlYdHN3XzBSTEFuQjRMZFI3SU96b0Fmdk5FS0VEajdMbjA1dzNqN19yNGhJNlNpYVZ1MXpEMnhJM3NsUk9MSkVuLXR3N0JQUS1XQV9lQkt4MGNtNklKTlplWXFxZjR3SHJ3czF3WEVUVzVwMlVNaHYzRHh3VnNrMnhma2JWbDUyNzZSOTRYbm43OElIQmdzbzJqeWhlc19Wd0QweklOQjI2NzAw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-01-nothing-could-have-prepared-us-for-what-we-saw-sky-news-repo",
+      "date": "2026-12-01",
+      "category": "forest",
+      "title": "'Nothing could have prepared us for what we saw' - Sky News reporter on galamsey in Ghana",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "'Nothing could have prepared us for what we saw' - Sky News reporter on galamsey in Ghana GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3pCaFBjZ09Wa2kzQkQ0cFVFVUlaVGc5Z19qUUJnc3MtRzB0azNobmI3OGg5aGpPaEZqQ1FCYVZtV1FMUXlXY1hBaENIa2EwN3NmTTE5WEFqQVd2T3NGeUlDSkZjSWhHeUZIT3FSUWY4cGs5SjM2ai12Zm55bEQzd3lkWE41dVYwXzJlaUUzLTlCYzl0cGZBOXZQczBwOXd4S0tzRXpvTF9zd2RocndDd2FSRkFZR2szUnE3Qk91M1FBVzl3NnhGQzJMVDdwU2psNGdQUnU4N1RaTEVk?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3pCaFBjZ09Wa2kzQkQ0cFVFVUlaVGc5Z19qUUJnc3MtRzB0azNobmI3OGg5aGpPaEZqQ1FCYVZtV1FMUXlXY1hBaENIa2EwN3NmTTE5WEFqQVd2T3NGeUlDSkZjSWhHeUZIT3FSUWY4cGs5SjM2ai12Zm55bEQzd3lkWE41dVYwXzJlaUUzLTlCYzl0cGZBOXZQczBwOXd4S0tzRXpvTF9zd2RocndDd2FSRkFZR2szUnE3Qk91M1FBVzl3NnhGQzJMVDdwU2psNGdQUnU4N1RaTEVk?oc=5",
       "via": "rss",
       "verified": false
     },
@@ -11810,8 +11870,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZmhuZ3dSQlNYc1l4NVZwMU5kX1FXbHZfVVRDcjQwbmY2SlplZjNOVTdmNm9ZMVdDd2tidzlLZm82OTJCcFRTU3Z2NElWVGc0ZkNDRk1pRkY3dWZJWFFUWHBIMU1Vd3RQMi1HQlo3aXNwRjBDR19ON0tNX1BERWMtV2JCazFONkRCdDZPNmNhOGNkM2JpczdIYlVzMGtMdnJUV2xMZUVoNC1rQW1GS042S2xZYjNUMXBKMVJFSlBGbmZKWlhjUWFUX0h2bDg4UFF5aDVtZWZuWjVqVnplM1pTbkxxa1k1WFVacUpFY2JJVzduS3pf?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
+      "verified": false
     },
     {
       "id": "auto-2026-11-09-galamsey-polluted-rivers-could-take-100-years-to-recover-lan",
@@ -16606,8 +16665,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwJBVV95cUxOYnpHYW9UMy1qdEpwcWxjU1JTTHI5cWxhS0toM3VWN0tSRzlaWWdDTGZWcjdFcmFQcWZ1cGRaUGRuVzJqcVQwa2lJOGJKSU5paXBZRF84VEtwakVkdHJoRXZzcjJnRjM3TDNhb1VENzBjdU1abmtwQm8wYlpGNzRfekNyYkJmTldVWldubEpzdGxMU2JkNzBXREV1eU0xa0pzdHZfSGl6MmtMdkVwYWF0Nk5kZGhQcld1ZmZjdnpNbl9XWTM0SzFDTk5sRmdDMXc4a283VkxtM0tJM29BbTRtOU9JV29kUmZmNEpfZVNkaW5WTnhOMEFkbUc4WG5OMDVobTdESDdtUGZVTGFpUWlF?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
+      "verified": false
     },
     {
       "id": "auto-2026-10-30-mahama-more-determined-to-fight-galamsey-than-akufo-addo-sam",
