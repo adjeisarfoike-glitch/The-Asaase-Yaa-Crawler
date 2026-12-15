@@ -1,13 +1,209 @@
 {
-  "updated": "2026-12-14T07:55:50.264Z",
+  "updated": "2026-12-15T10:07:56.573Z",
   "counts": {
-    "total": 2398,
+    "total": 2408,
     "verified": 28,
-    "automated": 2370,
+    "automated": 2380,
     "earliest": "2024-07-01",
-    "latest": "2026-12-13"
+    "latest": "2026-12-15"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-15-fight-against-illegal-mining-becomes-a-second-chance-for-som",
+      "date": "2026-12-15",
+      "category": "forest",
+      "title": "Fight Against Illegal Mining Becomes a 'Second Chance' for Some Criminals",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Fight Against Illegal Mining Becomes a 'Second Chance' for Some Criminals Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORjBNWExnQU04X1lQbHBLZ0ZSQzR5dnF1RVoyWVVGRElRYWlKcXk0cl9ac3Z1aTBhbE41T3c3eU9pRlVpY1VibFpzSGNFYjBwRGwyVlVXYmNsQnFUT0ozcTJyT1RNT3VkOWEtQktmVEVXZUcyS3lKRlVUR1dSaTFYbzNGRWhkU1V6Z1JlQXdUSTk5bzdLLXfSAZQBQVVfeXFMTi1zNnRUdTJOZ1JVNU1mU3NuMUc4Mjl1N1haNzV6d2F3VTVZcjBCdGlyYV9BSUpuV0hOYW5PLU82V3RmakNveWowN084MkgyV2hsRDdLcXM0emNxUkZvbDdud21QRUxVckxxcXM4RGNqZ1BTQktNeGhuVFRubnNJS192Y1NRXzFlZXpRQ3I5b2VXSlBTLQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxORjBNWExnQU04X1lQbHBLZ0ZSQzR5dnF1RVoyWVVGRElRYWlKcXk0cl9ac3Z1aTBhbE41T3c3eU9pRlVpY1VibFpzSGNFYjBwRGwyVlVXYmNsQnFUT0ozcTJyT1RNT3VkOWEtQktmVEVXZUcyS3lKRlVUR1dSaTFYbzNGRWhkU1V6Z1JlQXdUSTk5bzdLLXfSAZQBQVVfeXFMTi1zNnRUdTJOZ1JVNU1mU3NuMUc4Mjl1N1haNzV6d2F3VTVZcjBCdGlyYV9BSUpuV0hOYW5PLU82V3RmakNveWowN084MkgyV2hsRDdLcXM0emNxUkZvbDdud21QRUxVckxxcXM4RGNqZ1BTQktNeGhuVFRubnNJS192Y1NRXzFlZXpRQ3I5b2VXSlBTLQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-15-in-okroase-galamsey-is-recruiting-its-own-victims",
+      "date": "2026-12-15",
+      "category": "forest",
+      "title": "In Okroase, galamsey is recruiting its own victims",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "In Okroase, galamsey is recruiting its own victims MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjZCUFRaeXNtVG5TcExCLU1hTElqUVZ4d0x0Q0M5RDQ4Q2FnMDczOXE5THBGOHBFUEpBR01MOWJMWjRwYmlVbVRVZDNmdVVYLVE4NWZfd0REdXZjcmpfcDFmZ3lORENkRmpUb0Y3V29EOWpmMVpvcFlRU3hYdDVZem85b24?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjZCUFRaeXNtVG5TcExCLU1hTElqUVZ4d0x0Q0M5RDQ4Q2FnMDczOXE5THBGOHBFUEpBR01MOWJMWjRwYmlVbVRVZDNmdVVYLVE4NWZfd0REdXZjcmpfcDFmZ3lORENkRmpUb0Y3V29EOWpmMVpvcFlRU3hYdDVZem85b24?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-07-galamsey-activities-redirect-mankran-stream-destroy-farms-an"
+    },
+    {
+      "id": "auto-2026-12-15-galamsey-s-impact-deadly-mining-pits-dying-farms",
+      "date": "2026-12-15",
+      "category": "forest",
+      "title": "Galamsey’s impact: Deadly mining pits, dying farms",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey’s impact: Deadly mining pits, dying farms Ghana Business News",
+      "metrics": {},
+      "source": {
+        "name": "Ghana Business News",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFlsQTZBV3pBancwYXlWZnNXNXV2YmtZSW83TXUzYUtma1E4UmtjeTJiQWNuUXdXbERjam9GZWR0V2lpeWhiU1VmRm1ENnhGbWlwSWlJb0VDWF80N1ZoRF9EM3VPblU0VkVMQ1ZyZm5tTS1FWmwwZHZLQzZvYzN5YzREVjZxSzJKMGtHeDg5ZHBKaHR0S2dqUw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFlsQTZBV3pBancwYXlWZnNXNXV2YmtZSW83TXUzYUtma1E4UmtjeTJiQWNuUXdXbERjam9GZWR0V2lpeWhiU1VmRm1ENnhGbWlwSWlJb0VDWF80N1ZoRF9EM3VPblU0VkVMQ1ZyZm5tTS1FWmwwZHZLQzZvYzN5YzREVjZxSzJKMGtHeDg5ZHBKaHR0S2dqUw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-15-lands-minister-armah-kofi-buah-says-govt-has-decentralised-g",
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "Lands Minister Armah-Kofi Buah says govt has decentralised galamsey fight; Assemblies are now leading charge",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Read More &hellip;",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-news-govt-decentralises-galamsey-fight-assemblies-lead-charge-now-lands-minister.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-govt-decentralises-galamsey-fight-assemblies-lead-charge-now-lands-minister.html",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-15-assemblies-lead-charge-as-govt-decentralises-galamsey-fight-",
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "Assemblies lead charge as govt decentralises galamsey fight – Lands Minister",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The government is decentralising the fight against illegal mining by shifting enforcement responsibilities to the district level to strengthen the regulation of mining activities and ensure accountability. Under the new arrangement, which is part of a major Cabinet decision, metropolitan, municipal and district chief executives (MMDCEs) will be held accountable for mining regulation, illegal mining […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/assemblies-lead-charge-as-govt-decentralises-galamsey-fight-lands-minister/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/assemblies-lead-charge-as-govt-decentralises-galamsey-fight-lands-minister/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-12-mmdces-to-lead-galamsey-fight-as-cabinet-reviews-strategy"
+    },
+    {
+      "id": "auto-2026-12-14-naimos-arrests-44-suspected-illegal-miners-dismantles-mining",
+      "date": "2026-12-14",
+      "category": "arrest",
+      "title": "NAIMOS arrests 44 suspected illegal miners, dismantles mining sites in Bono Region",
+      "place": "Bono Region",
+      "region": "Bono",
+      "lat": 7.34,
+      "lon": -2.33,
+      "summary": "NAIMOS arrests 44 suspected illegal miners, dismantles mining sites in Bono Region Adomonline.com",
+      "metrics": {
+        "arrests": 44
+      },
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTQ4YzlwSUg1LVdqcnRIdWp6X1d1aFR2X3FmcTZGVjVPWkk2SEZNdldNYXFrTW1JUEFZaXdSWENIQnBIQzBPdXRHVVFMdm1vekdhNjNUbTVnNWotalM4dFlreEdMRWRjeXVBWENybER5Vml2ak5MWlFDMm4td1J1M0VZUjhTSjY4NlItSERoS1dCbUNCTDBmT2Z6bFpfYmNJT19MWk5DaDBzUFFzZEE?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTQ4YzlwSUg1LVdqcnRIdWp6X1d1aFR2X3FmcTZGVjVPWkk2SEZNdldNYXFrTW1JUEFZaXdSWENIQnBIQzBPdXRHVVFMdm1vekdhNjNUbTVnNWotalM4dFlreEdMRWRjeXVBWENybER5Vml2ak5MWlFDMm4td1J1M0VZUjhTSjY4NlItSERoS1dCbUNCTDBmT2Z6bFpfYmNJT19MWk5DaDBzUFFzZEE?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-14-chiefs-need-economic-support-to-help-fight-illegal-mining-pr",
+      "date": "2026-12-14",
+      "category": "forest",
+      "title": "Chiefs need economic support to help fight illegal mining – Prof Abotsi",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Chiefs need economic support to help fight illegal mining – Prof Abotsi MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnZhenBaQmRiUzR6UEJrdEFabXpUeWV6T3M1SmdiNjlJeEVCWlg3UC1QTXJqVUVJUUxzSmI2MGFUTGpYVWt0aEZoclFQcG1GUVpveUYzQldBa0VZMUc1d0ZsWmg2bTFIS2JNaVRXZUk5RGhWRmpMUUM5eWtWSHhTOGJ0UDdfa2lSQlB2ZTRHZlowU2NCajljak53ZndtLXc?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnZhenBaQmRiUzR6UEJrdEFabXpUeWV6T3M1SmdiNjlJeEVCWlg3UC1QTXJqVUVJUUxzSmI2MGFUTGpYVWt0aEZoclFQcG1GUVpveUYzQldBa0VZMUc1d0ZsWmg2bTFIS2JNaVRXZUk5RGhWRmpMUUM5eWtWSHhTOGJ0UDdfa2lSQlB2ZTRHZlowU2NCajljak53ZndtLXc?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-14-naimos-holds-44-over-illegal-mining-on-banda-farmland",
+      "date": "2026-12-14",
+      "category": "forest",
+      "title": "NAIMOS holds 44 over illegal mining on Banda farmland",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NAIMOS holds 44 over illegal mining on Banda farmland NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QNUxERDA1RlV6b3RydFZUcWRpMlg2RVQzRDdWUGk5TWhXWHNiaXFfYWFZQnRTWUtudURlUVhqTXBLMms4NnpWWWdWVXJicjh3bHBYNkpONFBnSkpMS25ubE1VRVdma2t6Snc?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiakFVX3lxTE9QNUxERDA1RlV6b3RydFZUcWRpMlg2RVQzRDdWUGk5TWhXWHNiaXFfYWFZQnRTWUtudURlUVhqTXBLMms4NnpWWWdWVXJicjh3bHBYNkpONFBnSkpMS25ubE1VRVdma2t6Snc?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-14-awula-serwah-says-galamsey-strategy-needs-mmdce-deadlines-an",
+      "date": "2026-12-14",
+      "category": "forest",
+      "title": "Awula Serwah says galamsey strategy needs MMDCE deadlines and dismissals",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Awula Serwah says galamsey strategy needs MMDCE deadlines and dismissals 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oYmtPMWp1dGYwX0lJR0xuSGtBTFhXM2Nabm1CcUFKQmdlM0dBaWkwNTExSnFzVmg5eTZGR2VhSE85elVYVXBDU3g1bmpDck9QaS16dm1rSGhpZVB0WFVpNnBqYjF3SFE3OGptTkJPN3ozNW5lZmVIYQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMieEFVX3lxTE5oYmtPMWp1dGYwX0lJR0xuSGtBTFhXM2Nabm1CcUFKQmdlM0dBaWkwNTExSnFzVmg5eTZGR2VhSE85elVYVXBDU3g1bmpDck9QaS16dm1rSGhpZVB0WFVpNnBqYjF3SFE3OGptTkJPN3ozNW5lZmVIYQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-06-we-have-not-started-the-fight-against-illegal-mining-awula-s"
+    },
+    {
+      "id": "auto-2026-12-14-kuapa-kookoo-urges-cocobod-to-pay-invoices-promptly",
+      "date": "2026-12-14",
+      "category": "forest",
+      "title": "Kuapa Kookoo urges COCOBOD to pay invoices promptly",
+      "place": "Ashanti Region",
+      "region": "Ashanti",
+      "lat": 6.69,
+      "lon": -1.62,
+      "summary": "The National President of the Kuapa Kookoo Cooperative Cocoa Farmers and Marketing Union (KKFU), James Agyekum Kwarteng, has urged the Ghana Cocoa Board (COCOBOD) to ensure the prompt payment of cocoa purchase invoices submitted to it for repayment. “Payment delays on the part of COCOBOD make it harder for license buying companies to service bank loans and secure new credit for purchasing cocoa from farmers,” he stat",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/kuapa-kookoo-urges-cocobod-to-pay-invoices-promptly.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/kuapa-kookoo-urges-cocobod-to-pay-invoices-promptly.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-27-galamsey-erratic-weather-cause-unprecedented-decline-in-ghan"
+    },
     {
       "id": "auto-2026-12-13-galamsey-kingpin-aisha-huang-deported-to-china-after-prison-",
       "date": "2026-12-13",
@@ -187,7 +383,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijgFBVV95cUxQNjI5NHcybWlhRmpvc3VGbzktMXNmWTFXa1pwbGd2QksxSEZkc19wYjlUQlE3eVF5aU5lbHBxVkplOV9LMWo0MWs2X2lncTZjWnkxUTUtWHpCLVV6cjFRVzlTVjdsNGZzTHoyM1hpZmFseVVfR3RNSk96eVgwX3A0eTZXZTk2VW1TX0dYUm93?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+      "thread": "t-auto-2026-12-12-mmdces-to-lead-galamsey-fight-as-cabinet-reviews-strategy"
     },
     {
       "id": "auto-2026-12-12-illegal-mining-aisha-huang-deported-to-china-after-prison-te",
@@ -23987,7 +24183,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/48-forest-reserves-have-been-breached-by-illegal-miners-mahama/2026/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-19-methodist-church-ghana-calls-for-stronger-action-on-environm"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-10-19-deploy-more-military-police-to-fight-galamsey-christian-coun",
@@ -43508,8 +43704,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwFBVV95cUxQdE5nVjBCVUFSTXBuS1A4aTFNakFpcGQ2WFZsRHBIUUhvMTgxb3luSTR6QXRYdTYxY0VrSUIzUHFxbnlCVndqcDhIT1h1ZE8yOV9XdEpMdFlNT1QtdERHaTlrZGRZSk96V0J5ZkpjY1J5b0xTdW1TNFZwNnFIZFZqZnBpUEp2ZGhrMlJFaVVQRQ?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-08-11T19:19:30.914Z",
-      "thread": "t-auto-2026-08-06-galamsey-three-arrested-along-birim-river"
+      "archivedAt": "2026-08-11T19:19:30.914Z"
     },
     {
       "id": "auto-2026-08-11-naimos-launches-major-operation-to-clear-illegal-mining-alon",
@@ -45580,8 +45775,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMieEFVX3lxTE5xMGxoTlRsMjZvVl8wVEdQME0tYmo1N3llUjJ3SGtydWpfNzhHYU9odElzZEhDd0tqUUw5eWdrc3IzRlk1YXpFZUxqa1FSUXZPamMzaHhEb2haTVRKQ2FHZTNTRk1PZVdIVXBJdHFtdWpodEN6cUNDWA?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-06-galamsey-three-arrested-along-birim-river"
+      "verified": false
     },
     {
       "id": "auto-2026-08-06-finish-their-work-samuel-aboagye-s-widow-urges-action-agains",
@@ -45995,8 +46189,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipAFBVV95cUxQa29UQ3FPNERfRGhDYmdsdURtWDlDSnhuX1BaSVU4UDB3WlpXUkZtX0VNbjhSUnJ0WTZJcjQzNENxZ21uYzJBUkRYTzlkTC1TbUNKX1o3UUw0dS1mR2ZUUV9qUnhlVzBHRDZiX2RpekJSNGFYMEFYUFVBaUYybTZWU1I4MC1Va3pTeUtiaV95Q2E3bDBiMjdGazdlMVVWWXQzTDdFUg?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-07-29-they-threatened-to-cut-our-heads-atronie-chief-alleges-threa"
+      "verified": false
     },
     {
       "id": "auto-2026-08-04-clergy-not-silent-on-galamsey-fight-methodist-minister-rejec",
