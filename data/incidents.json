@@ -1,13 +1,92 @@
 {
-  "updated": "2026-12-17T00:02:54.114Z",
+  "updated": "2026-12-17T05:50:31.558Z",
   "counts": {
-    "total": 2447,
+    "total": 2452,
     "verified": 28,
-    "automated": 2419,
+    "automated": 2424,
     "earliest": "2024-07-01",
-    "latest": "2026-12-16"
+    "latest": "2026-12-17"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-17-joseph-yamin-says-he-will-sue-own-government-if-galamsey-pro",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Joseph Yamin says he will sue own government if galamsey probe does not clear his name",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Joseph Yamin says he will sue own government if galamsey probe does not clear his name 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcG1rSURuU2p3b0VBZDRWNWR0aTIzVlNjVExfZUVIVWs3Y21aX0JobldaVFJEX1dZSWFEM2Y1OFdyT1pSQjEwWllfTmtOVlJQaDJyUldzcno1OTlTYW1KdTN4YThRdVk3WVpjOU1kR0ZGcEVFem1XcTA1bERxc1h1TTFSSVMxSUU?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihwFBVV95cUxNcG1rSURuU2p3b0VBZDRWNWR0aTIzVlNjVExfZUVIVWs3Y21aX0JobldaVFJEX1dZSWFEM2Y1OFdyT1pSQjEwWllfTmtOVlJQaDJyUldzcno1OTlTYW1KdTN4YThRdVk3WVpjOU1kR0ZGcEVFem1XcTA1bERxc1h1TTFSSVMxSUU?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-17-young-man-breaks-down-in-tears-as-vehicle-is-burnt-during-an",
+      "date": "2026-12-17",
+      "category": "arrest",
+      "title": "Young man breaks down in tears as vehicle is burnt during anti-galamsey operation",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Young man breaks down in tears as vehicle is burnt during anti-galamsey operation Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2VqY1UwUm1lckNTRjMtTzczSnk5VlBLaDhuMDc2djJSaEl1ZF9PTXBqQ0tWTUs5RFNiOTFkdHNxLUpnWkFPZFVsSi1OVDVpbHkyVGRhTS1NUDRpdXFCRWVKbm5qd0lPVENFZ1p5ZjJ6b0hJbVkyVTJ1M016R3hScjBKV0pLREhZWnM5MzRCRl9ZVXNEeEVCeEp4Z3bSAZsBQVVfeXFMT21WeWxmb28yTUpiSEZaLVVadkIycmF2Yjc3Z2pxcURSTENQb0xiTEdKeHlhQ0UySjExS3pzelVXWW5SOXYyYkl2Yi11RVdoRDI5Q2lLN2lUU2JMZWFRSDBKS2xyUFc4MTV1X3NzNG9maXVfUHZDUGwxZ2g3SjA4MVotTlpxazdnSUcybnpyaVNpVGRldHF5d0tjZ2s?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2VqY1UwUm1lckNTRjMtTzczSnk5VlBLaDhuMDc2djJSaEl1ZF9PTXBqQ0tWTUs5RFNiOTFkdHNxLUpnWkFPZFVsSi1OVDVpbHkyVGRhTS1NUDRpdXFCRWVKbm5qd0lPVENFZ1p5ZjJ6b0hJbVkyVTJ1M016R3hScjBKV0pLREhZWnM5MzRCRl9ZVXNEeEVCeEp4Z3bSAZsBQVVfeXFMT21WeWxmb28yTUpiSEZaLVVadkIycmF2Yjc3Z2pxcURSTENQb0xiTEdKeHlhQ0UySjExS3pzelVXWW5SOXYyYkl2Yi11RVdoRDI5Q2lLN2lUU2JMZWFRSDBKS2xyUFc4MTV1X3NzNG9maXVfUHZDUGwxZ2g3SjA4MVotTlpxazdnSUcybnpyaVNpVGRldHF5d0tjZ2s?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-26-young-men-must-work-and-eat-prophet-badu-kobi-backs-sammy-gy"
+    },
+    {
+      "id": "auto-2026-12-17-investigate-me-or-i-will-sue-you-yammin-to-attorney-general-",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Investigate me, or I will sue you – Yammin to Attorney General over galamsey allegations",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NDC National Organiser aspirant Joseph Yammin has threatened to sue his own government over allegations linking him to illegal mining, demanding that the Attorney General’s directive to investigate him be acted on.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/investigate-me-or-i-will-sue-you-yammin-to-attorney-general-over-galamsey-allegations/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/investigate-me-or-i-will-sue-you-yammin-to-attorney-general-over-galamsey-allegations/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
+    },
+    {
+      "id": "auto-2026-12-17-galamsey-allegations-yammin-threatens-to-sue-his-own-governm",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Galamsey allegations: Yammin threatens to sue his own government",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NDC National Organiser aspirant Joseph Yammin has threatened to sue his own government over its failure to investigate allegations linking him to illegal mining, popularly known as galamsey.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/galamsey-allegations-yammin-threatens-to-sue-his-own-government/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-allegations-yammin-threatens-to-sue-his-own-government/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
+    },
     {
       "id": "auto-2026-12-16-security-analyst-accuses-top-officials-of-sabotaging-galamse",
       "date": "2026-12-16",
@@ -244,6 +323,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-wat-2026-02-24-birim-pilot"
+    },
+    {
+      "id": "auto-2026-12-16-otumfuo-to-invite-paediatric-society-to-brief-chiefs-on-gala",
+      "date": "2026-12-16",
+      "category": "forest",
+      "title": "Otumfuo to invite Paediatric Society to brief Chiefs on galamsey health risks",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Otumfuo to invite Paediatric Society to brief Chiefs on galamsey health risks CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2hEbERqd01GX2JZT3FYOGN6a0NxQ3lnbGU1WUg5WHlHZ1NsT04yMzdIbDh5X3dTWWU2VldPc2VmUnBldm4tdzBrOHgxU2JSRWZlaTgyOWRSNDZTU0dJM2dhYUxJSDFqNVl6SHZzOW5hV1ZVRktES1V3UVBDRlpfTW9sUGhjVXZ1Ni1pOFI0akdaVHpiLU9na3lBQi0yUGxjNEs3UzhkN3N6dTZyaGxkSFpfMWxWdw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2hEbERqd01GX2JZT3FYOGN6a0NxQ3lnbGU1WUg5WHlHZ1NsT04yMzdIbDh5X3dTWWU2VldPc2VmUnBldm4tdzBrOHgxU2JSRWZlaTgyOWRSNDZTU0dJM2dhYUxJSDFqNVl6SHZzOW5hV1ZVRktES1V3UVBDRlpfTW9sUGhjVXZ1Ni1pOFI0akdaVHpiLU9na3lBQi0yUGxjNEs3UzhkN3N6dTZyaGxkSFpfMWxWdw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-21-2027-budget-statement-must-pivot-around-job-creation-greater"
     },
     {
       "id": "auto-2026-12-15-fight-against-illegal-mining-becomes-a-second-chance-for-som",
@@ -3693,18 +3792,18 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
+      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
+      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETWJpd2dFNHZFQVN0TEIwd1FrQXJKU09XblVDRWpCSDkybjNNVnBrS28xaUY5UGhLSkI5V2VpRWJJanR2Z090VzNzY2ZLeGQ0THNPY3dRYjVmZUFmR2w2N0k5OE7SAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aeDlNeGt1d3BjenJmT09iX3Vud3ZwZEtZTWtzdkRoNEFfVzczWkNMNDdjSDVsMFdNR2Q3NEIzTE9KVk9JV1R3akxyOHg1LTJfZElCYl95dmRqOUhNUzZ1Szd1QnrSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETWJpd2dFNHZFQVN0TEIwd1FrQXJKU09XblVDRWpCSDkybjNNVnBrS28xaUY5UGhLSkI5V2VpRWJJanR2Z090VzNzY2ZLeGQ0THNPY3dRYjVmZUFmR2w2N0k5OE7SAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aeDlNeGt1d3BjenJmT09iX3Vud3ZwZEtZTWtzdkRoNEFfVzczWkNMNDdjSDVsMFdNR2Q3NEIzTE9KVk9JV1R3akxyOHg1LTJfZElCYl95dmRqOUhNUzZ1Szd1QnrSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
@@ -14365,7 +14464,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZmhuZ3dSQlNYc1l4NVZwMU5kX1FXbHZfVVRDcjQwbmY2SlplZjNOVTdmNm9ZMVdDd2tidzlLZm82OTJCcFRTU3Z2NElWVGc0ZkNDRk1pRkY3dWZJWFFUWHBIMU1Vd3RQMi1HQlo3aXNwRjBDR19ON0tNX1BERWMtV2JCazFONkRCdDZPNmNhOGNkM2JpczdIYlVzMGtMdnJUV2xMZUVoNC1rQW1GS042S2xZYjNUMXBKMVJFSlBGbmZKWlhjUWFUX0h2bDg4UFF5aDVtZWZuWjVqVnplM1pTbkxxa1k1WFVacUpFY2JJVzduS3pf?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
     },
     {
       "id": "auto-2026-11-09-galamsey-polluted-rivers-could-take-100-years-to-recover-lan",
@@ -19160,7 +19260,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwJBVV95cUxOYnpHYW9UMy1qdEpwcWxjU1JTTHI5cWxhS0toM3VWN0tSRzlaWWdDTGZWcjdFcmFQcWZ1cGRaUGRuVzJqcVQwa2lJOGJKSU5paXBZRF84VEtwakVkdHJoRXZzcjJnRjM3TDNhb1VENzBjdU1abmtwQm8wYlpGNzRfekNyYkJmTldVWldubEpzdGxMU2JkNzBXREV1eU0xa0pzdHZfSGl6MmtMdkVwYWF0Nk5kZGhQcld1ZmZjdnpNbl9XWTM0SzFDTk5sRmdDMXc4a283VkxtM0tJM29BbTRtOU9JV29kUmZmNEpfZVNkaW5WTnhOMEFkbUc4WG5OMDVobTdESDdtUGZVTGFpUWlF?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
     },
     {
       "id": "auto-2026-10-30-mahama-more-determined-to-fight-galamsey-than-akufo-addo-sam",
@@ -21266,7 +21367,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxPNDZzamszYzZjZ1JQemR0czNvb3ktRGVyNVNPRDcyS3A3TmswcFdhcWpCLUJCNEFZTEt5eEpnZnVSTWVlZ29uaVM0YkdVMUJLUzMzbVBaYnB0S1ViZGY5X3Q4ZmQwZ1pJSDR6Qi1EV291X210VnN6TmZkODVhQXo0bnJtLXQ4b3pWQnJuVWtkNFRXUjNjRWfSAZQBQVVfeXFMUFA4cm9oUWxsZmxJV3p3MHpCancta2E5Z20yTTI5eTh2X2o2dUJlWHJwcl85eF9GR0FuM2cybFZWZ2hnZmtOVnB6YTFEYl85cEFGY09BMG92bXV4V0dhb2czMk5BdXI2Q1ozaTM0cmFKMmcybWkxOF9DMkhzUU1SaVVPN3RBWlNXOGlPb2c2c3JtTlg4dQ?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-10-26-young-men-must-work-and-eat-prophet-badu-kobi-backs-sammy-gy"
     },
     {
       "id": "auto-2026-10-26-ghana-galamsey-now-threatens-ghana-s-energy-security",
