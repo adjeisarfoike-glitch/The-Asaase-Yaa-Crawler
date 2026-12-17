@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T17:14:03.048Z",
+  "updated": "2026-12-17T00:02:54.114Z",
   "counts": {
-    "total": 2440,
+    "total": 2447,
     "verified": 28,
-    "automated": 2412,
+    "automated": 2419,
     "earliest": "2024-07-01",
     "latest": "2026-12-16"
   },
@@ -204,6 +204,46 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+    },
+    {
+      "id": "auto-2026-12-16-otumfuo-to-invite-paediatric-society-to-brief-asanteman-coun",
+      "date": "2026-12-16",
+      "category": "forest",
+      "title": "Otumfuo to Invite Paediatric Society to Brief Asanteman Council on Galamsey Health Effects",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Otumfuo to Invite Paediatric Society to Brief Asanteman Council on Galamsey Health Effects Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aWVNOeHh5NWprYlMxbEUwbUNiQzcyc3FWOGxXM1BKSzQzaUstRGxfRW1EZnNuT3hmR085akI4OGxHZ0Ffa0I4d2hJZ29rTU1vZks5WHRiZ2ptSEozeWtnQ2hHWdIBXEFVX3lxTE53MnJSSU40OGw2dWt3VEJ3TW1JcU9mUDRENjVjcFpKSXFPcUc1R2FZQ0xuRnJQSUJmTU1rMXprcGo5MGZ1RG9Xc1ZreXJFeTZzZW1NVWdwSnhIWkd0?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aWVNOeHh5NWprYlMxbEUwbUNiQzcyc3FWOGxXM1BKSzQzaUstRGxfRW1EZnNuT3hmR085akI4OGxHZ0Ffa0I4d2hJZ29rTU1vZks5WHRiZ2ptSEozeWtnQ2hHWdIBXEFVX3lxTE53MnJSSU40OGw2dWt3VEJ3TW1JcU9mUDRENjVjcFpKSXFPcUc1R2FZQ0xuRnJQSUJmTU1rMXprcGo5MGZ1RG9Xc1ZreXJFeTZzZW1NVWdwSnhIWkd0?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-21-2027-budget-statement-must-pivot-around-job-creation-greater"
+    },
+    {
+      "id": "auto-2026-12-16-ghana-standards-authority-warns-consumers-against-fake-produ",
+      "date": "2026-12-16",
+      "category": "policy",
+      "title": "Ghana Standards Authority warns consumers against fake products ahead of Christmas",
+      "place": "Accra",
+      "region": "Greater Accra",
+      "lat": 5.6,
+      "lon": -0.19,
+      "summary": "With just days until the Christmas festivities, the Ghana Standards Authority (GSA) has intensified market surveillance and enforcement activities to clamp down on fake, substandard and improperly labelled products. The exercise is aimed at protecting consumers from unsafe products as demand for food, beverages and other household goods increases during the festive season. The authority is also calling on consumers t",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-standards-authority-warns-consumers-against-fake-products-ahead-of-christmas.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-standards-authority-warns-consumers-against-fake-products-ahead-of-christmas.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-wat-2026-02-24-birim-pilot"
     },
     {
       "id": "auto-2026-12-15-fight-against-illegal-mining-becomes-a-second-chance-for-som",
@@ -514,6 +554,26 @@
       "verified": false
     },
     {
+      "id": "auto-2026-12-15-cabinet-has-approved-that-now-mmdces-will-now-be-sanctioned-",
+      "date": "2026-12-15",
+      "category": "forest",
+      "title": "Cabinet has approved that now MMDCEs will now be sanctioned in areas where galamsey happen—Schandorf",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Cabinet has approved that now MMDCEs will now be sanctioned in areas where galamsey happen—Schandorf Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZbDRDSnNUb1lJMHp0UUxTdl9XbjVHRlJMNC0zOGQ0WDRIMzRleDNhTVZVS2Y3QjhUSVBnWU91TzZJYWp6U1pZTE5YZlhkdmpkV09ON1ZFZkVYSS1PZ1VVbUkyNHLSAVxBVV95cUxQSnUySGZCWlpYUVlhbk1YQkRoSHRBejRWWUFEYkF0dlMtVURodFBWVDFOMHltc0NvSk1xZGFSaGlNb2VUb25aWE8yaXREOHMyU25lMzA2YmVveU1Leg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZbDRDSnNUb1lJMHp0UUxTdl9XbjVHRlJMNC0zOGQ0WDRIMzRleDNhTVZVS2Y3QjhUSVBnWU91TzZJYWp6U1pZTE5YZlhkdmpkV09ON1ZFZkVYSS1PZ1VVbUkyNHLSAVxBVV95cUxQSnUySGZCWlpYUVlhbk1YQkRoSHRBejRWWUFEYkF0dlMtVURodFBWVDFOMHltc0NvSk1xZGFSaGlNb2VUb25aWE8yaXREOHMyU25lMzA2YmVveU1Leg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-12-mmdces-to-lead-galamsey-fight-as-cabinet-reviews-strategy"
+    },
+    {
       "id": "auto-2026-12-14-naimos-arrests-44-suspected-illegal-miners-dismantles-mining",
       "date": "2026-12-14",
       "category": "arrest",
@@ -766,6 +826,44 @@
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjlFYW83UGZua0lMUV90Tl83WUt1UUFDY3dpV28yRGpRMGZZZUFqN2ZtMEVSbDgySnNCc1d4dDFEZDNFeTNCS1lRTlZXZFdKNVpncDMxbzZNSWlCclJmckt6YlBVM2pOV2hlWWRCR3JKdTAyd3ZVeThNaHdBRExvR2NxY2NKRFRjdkl5Q1hEd3BVTlFHNFozRGdWSHJwR1lyQ0RWZF9mZUsxR1VldWtneV9sdnFwVDNKMWItTnIxYzBjcFRSRlE?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjlFYW83UGZua0lMUV90Tl83WUt1UUFDY3dpV28yRGpRMGZZZUFqN2ZtMEVSbDgySnNCc1d4dDFEZDNFeTNCS1lRTlZXZFdKNVpncDMxbzZNSWlCclJmckt6YlBVM2pOV2hlWWRCR3JKdTAyd3ZVeThNaHdBRExvR2NxY2NKRFRjdkl5Q1hEd3BVTlFHNFozRGdWSHJwR1lyQ0RWZF9mZUsxR1VldWtneV9sdnFwVDNKMWItTnIxYzBjcFRSRlE?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-14-campaigner-calls-for-dismissal-of-mmdces-who-fail-to-curb-il",
+      "date": "2026-12-14",
+      "category": "forest",
+      "title": "Campaigner calls for dismissal of MMDCEs who fail to curb illegal mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Campaigner calls for dismissal of MMDCEs who fail to curb illegal mining Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVRhQ0V4U0JzczV1b01YWFN0N2M0ekZNdGo3djc0bmd3QUxhLXJDZW11dlZlYnp0a21nSzVTY2E0ZG4xU0Y3UnZvY3V6N0dxVWltX3FBcVhwZ2U3b0RRMkxta2VraUpDWEZqRURmYUhvMzRfaTh0X09nXy1NNEhyeEJBV2pBdHRYMTJkZ3JpNVF5UF9SRWw2Uzlpa9IBmgFBVV95cUxOSElGdm9hREtzanZIUktWZ05NR011NXEyV2VBVDBmMTdmUUFPbkRxUVppUHJBSHd6bS1oY05EdHRxV1lMWF9tYWQ0d0Q1aEl2eFRhQ0xIY0ZIQ2dsVmZIWmJwb05Fa0sybldZUVV2Y0pQYy1WMUZ0Y0VvNzM1N3lLNUtlcmt6YXJqSkl0Uy1GS1JHNWtzMmJTTUt3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVRhQ0V4U0JzczV1b01YWFN0N2M0ekZNdGo3djc0bmd3QUxhLXJDZW11dlZlYnp0a21nSzVTY2E0ZG4xU0Y3UnZvY3V6N0dxVWltX3FBcVhwZ2U3b0RRMkxta2VraUpDWEZqRURmYUhvMzRfaTh0X09nXy1NNEhyeEJBV2pBdHRYMTJkZ3JpNVF5UF9SRWw2Uzlpa9IBmgFBVV95cUxOSElGdm9hREtzanZIUktWZ05NR011NXEyV2VBVDBmMTdmUUFPbkRxUVppUHJBSHd6bS1oY05EdHRxV1lMWF9tYWQ0d0Q1aEl2eFRhQ0xIY0ZIQ2dsVmZIWmJwb05Fa0sybldZUVV2Y0pQYy1WMUZ0Y0VvNzM1N3lLNUtlcmt6YXJqSkl0Uy1GS1JHNWtzMmJTTUt3?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-14-jema-explosion-minister-assesses-damage-clinton-yeboah-probe",
+      "date": "2026-12-14",
+      "category": "policy",
+      "title": "Jema explosion: Minister assesses damage; Clinton Yeboah probes attacks on journalists over galamsey",
+      "place": "Jema",
+      "region": "Bono East",
+      "lat": 7.9,
+      "lon": -1.8,
+      "summary": "Jema explosion: Minister assesses damage; Clinton Yeboah probes attacks on journalists over galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ba0k0SXpxeG1LbU1EUkhKeGxXa09NZ1VrTzM4MjJ3VG1oMzNkZUdoX2FiM3RJTXFfdU91V3F5YUVGNlA1VWVwYVdTbEFOU1FOOUJKdHdrZG9qeS0wOTNsYW9pem3SAVxBVV95cUxPTUhwY1BrcWg4UTJsVXdtQ2N2OEl3Qmw4QnNWLUV3RDB3cHlmVkQzMDBDQWM1bUdrVFdzYUlZOFVscWpiRGlKOU9maFhjS2NENThmRmJCQWJZUXZ3cg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ba0k0SXpxeG1LbU1EUkhKeGxXa09NZ1VrTzM4MjJ3VG1oMzNkZUdoX2FiM3RJTXFfdU91V3F5YUVGNlA1VWVwYVdTbEFOU1FOOUJKdHdrZG9qeS0wOTNsYW9pem3SAVxBVV95cUxPTUhwY1BrcWg4UTJsVXdtQ2N2OEl3Qmw4QnNWLUV3RDB3cHlmVkQzMDBDQWM1bUdrVFdzYUlZOFVscWpiRGlKOU9maFhjS2NENThmRmJCQWJZUXZ3cg?oc=5",
       "via": "rss",
       "verified": false
     },
@@ -1026,8 +1124,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVlDa0NZM3I0U21aaHVGa1J1WVhVajRpeFE0ZkRzS05kM1ZhOVUyLUtlcEp2OUZfTEJiaE40N1RUODlmWWFsb3ROU3gtbl9xSnJhUnB0OHp3NmFrLXlaX1RIb0JqZGVSY3dVWkVkRXVqQktKTzkzb3lyMnE1cExZaGxGYUgwXzlO?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-10-naimos-intensifies-river-patrols-as-illegal-mining-ravages-b"
+      "verified": false
     },
     {
       "id": "auto-2026-12-11-akataniase-chief-s-galamsey-admission-was-made-in-context-ma",
@@ -1380,6 +1477,25 @@
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDNZcVNoR1JGM0ZiTFpiSmxtVFl1SDBsSl9BbmlqWG81eUwyTUpwNW02NV8xOHRFdDFDNl9DUklNNXozamZodDVkbktiQWRoZjdkZlVRb0dKWEttNUVoWS1QaGxET2RaUndSMXA4M21aUnRhUVhxN2luZlhrdEl2NVZTdFNiMVp0WktLWUh3VFEzdmoxUHZ6VzJMbTE1R2d4Qmc2NGNxNUV2V1d0Wi0yMmJZR28xUDZhZ042M2szcEZrUUs2UU1HTGluamdhTUU?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDNZcVNoR1JGM0ZiTFpiSmxtVFl1SDBsSl9BbmlqWG81eUwyTUpwNW02NV8xOHRFdDFDNl9DUklNNXozamZodDVkbktiQWRoZjdkZlVRb0dKWEttNUVoWS1QaGxET2RaUndSMXA4M21aUnRhUVhxN2luZlhrdEl2NVZTdFNiMVp0WktLWUh3VFEzdmoxUHZ6VzJMbTE1R2d4Qmc2NGNxNUV2V1d0Wi0yMmJZR28xUDZhZ042M2szcEZrUUs2UU1HTGluamdhTUU?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-11-cabinet-puts-districts-in-charge-of-local-galamsey-response",
+      "date": "2026-12-11",
+      "category": "forest",
+      "title": "Cabinet puts districts in charge of local galamsey response",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Cabinet puts districts in charge of local galamsey response NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEFWYU5mMy13aXdiU3ZJRDdROG02eHVaLWRvQm5mNUNkYzNFQXZSZWlkYkdaNGl0RV9aQnpSbERBX3JONjRCUVRNYkNQVHJYU2dfZUlGdjZVSmtoa0d1cHVleC0yM0hWRE9yTm9EY0M0M1gzb3k4SlBtVGtPU3ZqcUZUVmkwYXFES29ObUZR?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEFWYU5mMy13aXdiU3ZJRDdROG02eHVaLWRvQm5mNUNkYzNFQXZSZWlkYkdaNGl0RV9aQnpSbERBX3JONjRCUVRNYkNQVHJYU2dfZUlGdjZVSmtoa0d1cHVleC0yM0hWRE9yTm9EY0M0M1gzb3k4SlBtVGtPU3ZqcUZUVmkwYXFES29ObUZR?oc=5",
       "via": "rss",
       "verified": false
     },
@@ -3577,18 +3693,18 @@
       "id": "auto-2026-12-03-peasant-farmers-demand-action-on-galamsey-irrigation-and-fai",
       "date": "2026-12-03",
       "category": "forest",
-      "title": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day",
+      "title": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26)",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Peasant farmers demand action on galamsey, irrigation and fair prices ahead of Farmers’ Day Modern Ghana",
+      "summary": "Peasant Farmers Demand Action on Galamsey, Irrigation and Fair Prices| Business Live (3-12-26) Modern Ghana",
       "metrics": {},
       "source": {
         "name": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aeDlNeGt1d3BjenJmT09iX3Vud3ZwZEtZTWtzdkRoNEFfVzczWkNMNDdjSDVsMFdNR2Q3NEIzTE9KVk9JV1R3akxyOHg1LTJfZElCYl95dmRqOUhNUzZ1Szd1QnrSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETWJpd2dFNHZFQVN0TEIwd1FrQXJKU09XblVDRWpCSDkybjNNVnBrS28xaUY5UGhLSkI5V2VpRWJJanR2Z090VzNzY2ZLeGQ0THNPY3dRYjVmZUFmR2w2N0k5OE7SAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aeDlNeGt1d3BjenJmT09iX3Vud3ZwZEtZTWtzdkRoNEFfVzczWkNMNDdjSDVsMFdNR2Q3NEIzTE9KVk9JV1R3akxyOHg1LTJfZElCYl95dmRqOUhNUzZ1Szd1QnrSAVxBVV95cUxPdEVqakVQbHFpVTZJWjFUQWdVYkY3VzRUbEZ6My1sRld2bXpHVHdSVVoyVGhsNXJxT3E3QjI3QllXOEY0a3kyaGF2MXY0SUpGdUtINkF1dXgyWnhkTg?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETWJpd2dFNHZFQVN0TEIwd1FrQXJKU09XblVDRWpCSDkybjNNVnBrS28xaUY5UGhLSkI5V2VpRWJJanR2Z090VzNzY2ZLeGQ0THNPY3dRYjVmZUFmR2w2N0k5OE7SAVxBVV95cUxPZkh6ckIxVE9KR2I4SHhrX29GYkpKYUExQ0hnZnJDQ1BUUmJfaWlraklHWkFYcWdMV0V3eFJRSGlBb29UYTBkM0ZOSU9ZRTFuMGNYNDgtMk54R3lwdA?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-03-national-farmers-day-peasant-farmers-cite-galamsey-and-poor-"
@@ -3933,8 +4049,27 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjc1VjlkS19vLUdDT0R6VVhfUG0zYWhoNlhHTE9ER3c0TUk0TTYtWGZ2YkVaU3cwcWZzSHhNXzBON3A5TmRTX2I2aVlnbWtIUXBUTkFObDNpbl9CU2E1dHgxM2pVZ012cWNJenNfRXJGNVB5Z2g3MkVDTDRLRktCVVp0S23SAYMBQVVfeXFMTUljZndMbTM3QkluS0RPWDduLXNJXzYzSE00MkZlY2s5U3g5eVVibkQyX0dRZkdiN045TDhNdlZwQWk3OFJFZGZrTXRpVEJVbkVaLUwwcGJadFFMbEpoZ2V4dWdQOFZUNkZHcGJHZTc5QWNJVHlBRUV1RDFQWGRnOWFIUWc?oc=5",
       "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-03-betterland-ghana-refutes-galamsey-allegations-cites-legal-mi",
+      "date": "2026-12-03",
+      "category": "forest",
+      "title": "Betterland Ghana: Refutes Galamsey Allegations, Cites Legal Mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Betterland Ghana: Refutes Galamsey Allegations, Cites Legal Mining Wansom AI",
+      "metrics": {},
+      "source": {
+        "name": "Wansom AI",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkl2Zl9abXFVN0Ffb0ltNVU1S2pienFIVHdYZXlEdG1TREZUU2NPaExfMUNpUWRWY1FyQnJtck04RFZXVVFoaUdXZ3ZLX2hXX2tJX3BUWFZubHFvWDd1ZTJBUUZ2dHBzcWRWb1hHeVJlaWtUamlHOWQ1dlNoZ0MyNkhvVlhlNEw4cUZtT3l2S1VUNE9tczdFeUxnOWNhU2hVN0hpLVpJMHF1RUNBSkpyNC1IaExIbzFEQkdWNWRvX0M3cUNFYktiMTJ3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkl2Zl9abXFVN0Ffb0ltNVU1S2pienFIVHdYZXlEdG1TREZUU2NPaExfMUNpUWRWY1FyQnJtck04RFZXVVFoaUdXZ3ZLX2hXX2tJX3BUWFZubHFvWDd1ZTJBUUZ2dHBzcWRWb1hHeVJlaWtUamlHOWQ1dlNoZ0MyNkhvVlhlNEw4cUZtT3l2S1VUNE9tczdFeUxnOWNhU2hVN0hpLVpJMHF1RUNBSkpyNC1IaExIbzFEQkdWNWRvX0M3cUNFYktiMTJ3?oc=5",
+      "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-13-betterland-gives-gtv-3-days-to-retract-false-and-defamatory-"
+      "thread": "t-auto-2026-09-06-frimpong-boateng-ghana-galamsey-safeguards-abandoned-undermi"
     },
     {
       "id": "auto-2026-12-02-ten-shss-showcase-innovations-to-combat-galamsey-at-sci-tech",
@@ -14230,8 +14365,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZmhuZ3dSQlNYc1l4NVZwMU5kX1FXbHZfVVRDcjQwbmY2SlplZjNOVTdmNm9ZMVdDd2tidzlLZm82OTJCcFRTU3Z2NElWVGc0ZkNDRk1pRkY3dWZJWFFUWHBIMU1Vd3RQMi1HQlo3aXNwRjBDR19ON0tNX1BERWMtV2JCazFONkRCdDZPNmNhOGNkM2JpczdIYlVzMGtMdnJUV2xMZUVoNC1rQW1GS042S2xZYjNUMXBKMVJFSlBGbmZKWlhjUWFUX0h2bDg4UFF5aDVtZWZuWjVqVnplM1pTbkxxa1k1WFVacUpFY2JJVzduS3pf?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
+      "verified": false
     },
     {
       "id": "auto-2026-11-09-galamsey-polluted-rivers-could-take-100-years-to-recover-lan",
@@ -19026,8 +19160,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwJBVV95cUxOYnpHYW9UMy1qdEpwcWxjU1JTTHI5cWxhS0toM3VWN0tSRzlaWWdDTGZWcjdFcmFQcWZ1cGRaUGRuVzJqcVQwa2lJOGJKSU5paXBZRF84VEtwakVkdHJoRXZzcjJnRjM3TDNhb1VENzBjdU1abmtwQm8wYlpGNzRfekNyYkJmTldVWldubEpzdGxMU2JkNzBXREV1eU0xa0pzdHZfSGl6MmtMdkVwYWF0Nk5kZGhQcld1ZmZjdnpNbl9XWTM0SzFDTk5sRmdDMXc4a283VkxtM0tJM29BbTRtOU9JV29kUmZmNEpfZVNkaW5WTnhOMEFkbUc4WG5OMDVobTdESDdtUGZVTGFpUWlF?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
+      "verified": false
     },
     {
       "id": "auto-2026-10-30-mahama-more-determined-to-fight-galamsey-than-akufo-addo-sam",
@@ -43689,8 +43822,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilAFBVV95cUxNNjZJWExaUE9fRjZFdEJncVZPdjBYS3RGZFU0UURIT21NblJjQVI1NWg3T2RJUzdPNGdXbWF1MlhwR2lVd2NaTDh2XzlxNXd3ZHJXcko2cjJFQ0REd0JtYzloVmw4QkdBSTVsVEU5akRnWlk1ZVNBczM3ZVBuOFExeHd4Z1BRR0VPQkQ5czdzQ1RHMm930gGTAUFVX3lxTE83VWNtclY5MEJIcmNkdndoN2J2a2ZiYndYRHdXenVDYk54VFI1N0J1dXlHZm5FalpjT3lOdmlkb19fRmNQZi14VU80ZUdJbk1ZcHYtenFfNkVvR2FiMmtfeUZDMDZtNmdfWlJ4Mnc4VkI3LVRPNlpUME9KZTdNSEIycjBRN3pTRXVjOTg2d0dmeDJlOA?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-13-betterland-gives-gtv-3-days-to-retract-false-and-defamatory-"
+      "verified": false
     },
     {
       "id": "auto-2026-08-13-squeezed-by-eu-rules-and-threat-of-illegal-mining-cocoa-farm",
