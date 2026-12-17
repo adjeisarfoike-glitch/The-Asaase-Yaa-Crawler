@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T13:00:47.898Z",
+  "updated": "2026-12-17T22:05:02.667Z",
   "counts": {
-    "total": 2459,
+    "total": 2474,
     "verified": 28,
-    "automated": 2431,
+    "automated": 2446,
     "earliest": "2024-07-01",
     "latest": "2026-12-17"
   },
@@ -25,7 +25,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihwFBVV95cUxNcG1rSURuU2p3b0VBZDRWNWR0aTIzVlNjVExfZUVIVWs3Y21aX0JobldaVFJEX1dZSWFEM2Y1OFdyT1pSQjEwWllfTmtOVlJQaDJyUldzcno1OTlTYW1KdTN4YThRdVk3WVpjOU1kR0ZGcEVFem1XcTA1bERxc1h1TTFSSVMxSUU?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-17-joseph-yamin-says-he-will-sue-own-government-if-galamsey-pro"
     },
     {
       "id": "auto-2026-12-17-young-man-breaks-down-in-tears-as-vehicle-is-burnt-during-an",
@@ -226,6 +227,284 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-24-while-goldbod-cannot-account-for-gh-22bn-mining-communities-"
+    },
+    {
+      "id": "auto-2026-12-17-lower-volta-dredgers-seek-government-support-to-create-7-000",
+      "date": "2026-12-17",
+      "category": "water",
+      "title": "Lower Volta dredgers seek government support to create 7,000 jobs, tackle galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Lower Volta dredgers seek government support to create 7,000 jobs, tackle galamsey Ghana Business News",
+      "metrics": {},
+      "source": {
+        "name": "Ghana Business News",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRElEQ3g5ejFrMktya2pSZ0ljLU9hRDJwQ2lucS1DUHJRMXBPUGh3bTZiVHNqMm5VOE9fU2lyelRBRUdNQUlkU3NRVDg1NGJtakxoUW5pLU84SHBqQWl6UVlITmFQT1J5WE0xSUlPcUlkYS1feXUzQllwSllucXN6OF9Pb2Vyc1Yzb1MzazRKb3lmUU9XSmNMaFlLNUZmVlNMMFdlTE1JV2NzTVZTMFJzTE8wZk5fb29KUk1uUkJxTE1XcjVa?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMixAFBVV95cUxNRElEQ3g5ejFrMktya2pSZ0ljLU9hRDJwQ2lucS1DUHJRMXBPUGh3bTZiVHNqMm5VOE9fU2lyelRBRUdNQUlkU3NRVDg1NGJtakxoUW5pLU84SHBqQWl6UVlITmFQT1J5WE0xSUlPcUlkYS1feXUzQllwSllucXN6OF9Pb2Vyc1Yzb1MzazRKb3lmUU9XSmNMaFlLNUZmVlNMMFdlTE1JV2NzTVZTMFJzTE8wZk5fb29KUk1uUkJxTE1XcjVa?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-28-why-togbe-afede-xiv-is-calling-galamsey-a-crime-against-huma"
+    },
+    {
+      "id": "auto-2026-12-17-galamsey-environmental-degradation-expose-ghanaian-children-",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Galamsey, environmental degradation expose Ghanaian children to multiple risks – UNICEF",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey, environmental degradation expose Ghanaian children to multiple risks – UNICEF Ghana News Agency",
+      "metrics": {},
+      "source": {
+        "name": "Ghana News Agency",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFdJTEJ5MTRxLVRjLTBYb05xNHFZeXNmM3ZaZERreGxrQkIyaFVvREM5cWVmbWsyOEFpNEZSTFI3N0tjYXFRZzVMOURPODh2UDBlTTZ0QUJUbU5kRXVSNTh3RzJyWVc5ZlpRTUo1VjJHVHg1WWRfZktCUG9ZLTFZcW5WRjY4bWRnTjFsaUJIQW81Z2FaQkoxb013UGZYLVllVnE4TldXNHBkazc2WjNuT093?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFdJTEJ5MTRxLVRjLTBYb05xNHFZeXNmM3ZaZERreGxrQkIyaFVvREM5cWVmbWsyOEFpNEZSTFI3N0tjYXFRZzVMOURPODh2UDBlTTZ0QUJUbU5kRXVSNTh3RzJyWVc5ZlpRTUo1VjJHVHg1WWRfZktCUG9ZLTFZcW5WRjY4bWRnTjFsaUJIQW81Z2FaQkoxb013UGZYLVllVnE4TldXNHBkazc2WjNuT093?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-17-i-ll-sue-government-to-clear-my-name-over-galamsey-claims-ya",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "I’ll sue government to clear my name over galamsey claims – Yammin",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "I’ll sue government to clear my name over galamsey claims – Yammin CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkNKNHdtWjl0dG1UV1VfX285QnVnbVVxLXJ2cTZCNGNZZmxhcjlJNHFfb0xwd2FuRTE5ZGYzWlhKc2pKUzh4MkgwbGJUZzF5UW53OS0xWGZqVHBTcmJ3NnFtVHZldmpPOF9KLUdMR1ZUVjBJU2JqRlowTkwtRGMzVzljcGJuLV93RVF3Z0xkSUQ2VGxSOE53TEFuVUtITDBHNjMw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkNKNHdtWjl0dG1UV1VfX285QnVnbVVxLXJ2cTZCNGNZZmxhcjlJNHFfb0xwd2FuRTE5ZGYzWlhKc2pKUzh4MkgwbGJUZzF5UW53OS0xWGZqVHBTcmJ3NnFtVHZldmpPOF9KLUdMR1ZUVjBJU2JqRlowTkwtRGMzVzljcGJuLV93RVF3Z0xkSUQ2VGxSOE53TEFuVUtITDBHNjMw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-17-galamsey-allegations-against-yammin-we-demand-action-from-go",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Galamsey Allegations Against Yammin: We demand action from government - Ken Ashigbey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey Allegations Against Yammin: We demand action from government - Ken Ashigbey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4SVV6X0tWNUJGV1RjVklpV0taLThGZThsaUhNN0JYNHYwWE5uZ1UwclRRRzRfQnZaN1lYMzgwQVBMaXI3a1lTZzlVeU1YQzMzaHdibnRpQ1RoVm84bTZ6b1RYUHbSAVxBVV95cUxORHltX1lSTEs0aFZCY0ZRWVBPdmJKM2hqSXlQWmsyVDByVnJROHF4ZHNIQmhKNExLemFYZ1BBZ2FMSWhOVHByTHdjanQyeEFqTnVadW44aUJqdDFnOQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4SVV6X0tWNUJGV1RjVklpV0taLThGZThsaUhNN0JYNHYwWE5uZ1UwclRRRzRfQnZaN1lYMzgwQVBMaXI3a1lTZzlVeU1YQzMzaHdibnRpQ1RoVm84bTZ6b1RYUHbSAVxBVV95cUxORHltX1lSTEs0aFZCY0ZRWVBPdmJKM2hqSXlQWmsyVDByVnJROHF4ZHNIQmhKNExLemFYZ1BBZ2FMSWhOVHByTHdjanQyeEFqTnVadW44aUJqdDFnOQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-fight-against-galamsey-naimos-arrest-40-suspected-illegal-mi",
+      "date": "2026-12-17",
+      "category": "arrest",
+      "title": "Fight Against Galamsey: NAIMOS arrest 40 suspected illegal miners, including five foreigners",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Fight Against Galamsey: NAIMOS arrest 40 suspected illegal miners, including five foreigners Modern Ghana",
+      "metrics": {
+        "arrests": 40
+      },
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ja2Rhc2hKbEdTTkpfRklNc0FEd0hXOWNnU0VaWUdyRDMtZUhyQjMyYnIyNzJIbjZfV3h1S1pEXzRFdFdQb2JCc2cxSFE0VFFyVEg5MWJIUkRscUFDMnBTMmU4ZlXSAVxBVV95cUxOSXRUaEp5WUNtaHdkNlZaYkxIaVZYTnR2V19FRndpZGJUVlRKZHZOUjhyd3Q4OVFqeDcxSXdtaW91bmYtY2Q3N2tib2V3OXBILXkxaHJQZjNQZ1Y0eA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ja2Rhc2hKbEdTTkpfRklNc0FEd0hXOWNnU0VaWUdyRDMtZUhyQjMyYnIyNzJIbjZfV3h1S1pEXzRFdFdQb2JCc2cxSFE0VFFyVEg5MWJIUkRscUFDMnBTMmU4ZlXSAVxBVV95cUxOSXRUaEp5WUNtaHdkNlZaYkxIaVZYTnR2V19FRndpZGJUVlRKZHZOUjhyd3Q4OVFqeDcxSXdtaW91bmYtY2Q3N2tib2V3OXBILXkxaHJQZjNQZ1Y0eA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-17-galamsey-allegations-joseph-yammin-challenges-attorney-gener",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Galamsey Allegations: Joseph Yammin challenges Attorney-General over delayed EOCO probe | News Desk",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey Allegations: Joseph Yammin challenges Attorney-General over delayed EOCO probe | News Desk Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Hc1Z5eTdkVk0xcEZ2azNvNDNaQzY5QTFkZnZ3Tk1udzQydFRZZjB6SnVtUGlDZURocmV3WE5rUFRYczJQVERPN0pkRDgyY3N2bmF2cUpweGVldHo4TXJfTl93X2nSAVxBVV95cUxQcjlCMGMxSE56REowS0RfdkNtdGF0T1JaWWxoUUFiM25abzJGejZXeDF6UGRaeExQVHhmYUhTa1lKR2RrZU1NZW03TnVnaXd5VVE0a0c0VElJNGt1UQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Hc1Z5eTdkVk0xcEZ2azNvNDNaQzY5QTFkZnZ3Tk1udzQydFRZZjB6SnVtUGlDZURocmV3WE5rUFRYczJQVERPN0pkRDgyY3N2bmF2cUpweGVldHo4TXJfTl93X2nSAVxBVV95cUxQcjlCMGMxSE56REowS0RfdkNtdGF0T1JaWWxoUUFiM25abzJGejZXeDF6UGRaeExQVHhmYUhTa1lKR2RrZU1NZW03TnVnaXd5VVE0a0c0VElJNGt1UQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-galamsey-allegations-no-invitation-or-charges-after-17-month",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Galamsey allegations: No invitation or charges after 17 months - Yammin on EOCO probe",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey allegations: No invitation or charges after 17 months - Yammin on EOCO probe Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84X3hoZFZBb0VWY01rUnM5aTBDd3h1dzM5bUR5QXJjdWNmbG1jeWlPUjhrdE5IYmdrRWtpTVotWTJrNXVmVzA1LUFuM3lHU2pjdzNFSG9wSVBmRWhUdmszRGJieG7SAVxBVV95cUxONDZJMV8teldYNTU3S3A0NFNCblJYWGhDVkNya2NCS0pSY3FISlZaOW1EVmJ6aTFPbjdNWWhjN0JCOHQ3RXFCcXo1QnNlbXJrOHJTX0ZIQk00V0xPRw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE84X3hoZFZBb0VWY01rUnM5aTBDd3h1dzM5bUR5QXJjdWNmbG1jeWlPUjhrdE5IYmdrRWtpTVotWTJrNXVmVzA1LUFuM3lHU2pjdzNFSG9wSVBmRWhUdmszRGJieG7SAVxBVV95cUxONDZJMV8teldYNTU3S3A0NFNCblJYWGhDVkNya2NCS0pSY3FISlZaOW1EVmJ6aTFPbjdNWWhjN0JCOHQ3RXFCcXo1QnNlbXJrOHJTX0ZIQk00V0xPRw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-chief-proposes-6-point-anti-galamsey-strategy",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Chief Proposes 6-Point Anti-Galamsey Strategy",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Chief Proposes 6-Point Anti-Galamsey Strategy DailyGuide Network",
+      "metrics": {},
+      "source": {
+        "name": "DailyGuide Network",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFduUTA1b0lTcTg1TUtqc18wTUo4eTlVRlpZV255eThmT1VXQUJ1UTZpb3Jlc041VnNzQjRUYllIWlBvS2xuWVVVbUNvNXo0Q2JqNzlnQ2dKWVRRWi1aZ1N4TEtEcXE0YlZmczN6Z2d3aXB4Q211bG5qaF90X0RVT2ln?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFduUTA1b0lTcTg1TUtqc18wTUo4eTlVRlpZV255eThmT1VXQUJ1UTZpb3Jlc041VnNzQjRUYllIWlBvS2xuWVVVbUNvNXo0Q2JqNzlnQ2dKWVRRWi1aZ1N4TEtEcXE0YlZmczN6Z2d3aXB4Q211bG5qaF90X0RVT2ln?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-18-ghana-s-gold-industry-under-scrutiny-revenue-royalties-galam"
+    },
+    {
+      "id": "auto-2026-12-17-i-will-take-my-own-ndc-govt-to-court-if-they-fail-to-clear-m",
+      "date": "2026-12-17",
+      "category": "prosecution",
+      "title": "I will take my own NDC govt to court if they fail to clear my name in stalled galamsey probe — Joseph Yamin",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "I will take my own NDC govt to court if they fail to clear my name in stalled galamsey probe — Joseph Yamin Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckozbS1TN1ZlZ2UyYVozZ1BqZVdWaEJUR3BWbGtPX0doS2dEUTdxOEY1eGRiN2dIV2tWaFlhNW9OU3hlOE9mMlhiUlpWaWhIMHRhUWNhNDhxTktkYjFCU1I1UDk3UG4xVVZndHVWalg3VkpqaWZOUWVtc1RjZUUtTE1TOFBNMEJHeGo5SGlyWkZOSUtXMEV3VU9ZZ9IBmgFBVV95cUxNTDFUM1lmYUhTbjJVV2k3QXB2ckdXS29ENUhLQkM5cy1FYkZkNlMxU1M5cGtFS1hPUGxCVU1NLUVsUmhQbjZHWnpQRWMzOVdJY3ppZFdFVGQtdnFGVk5QNDhNVnU0NGJoOUVFR1hCRmEzWHdXVng0anFqNFJHSGo5R0diejZmVy1hTHF2NDdzeDFXamt3Nk1XTjFR?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimwFBVV95cUxNckozbS1TN1ZlZ2UyYVozZ1BqZVdWaEJUR3BWbGtPX0doS2dEUTdxOEY1eGRiN2dIV2tWaFlhNW9OU3hlOE9mMlhiUlpWaWhIMHRhUWNhNDhxTktkYjFCU1I1UDk3UG4xVVZndHVWalg3VkpqaWZOUWVtc1RjZUUtTE1TOFBNMEJHeGo5SGlyWkZOSUtXMEV3VU9ZZ9IBmgFBVV95cUxNTDFUM1lmYUhTbjJVV2k3QXB2ckdXS29ENUhLQkM5cy1FYkZkNlMxU1M5cGtFS1hPUGxCVU1NLUVsUmhQbjZHWnpQRWMzOVdJY3ppZFdFVGQtdnFGVk5QNDhNVnU0NGJoOUVFR1hCRmEzWHdXVng0anFqNFJHSGo5R0diejZmVy1hTHF2NDdzeDFXamt3Nk1XTjFR?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-17-joseph-yamin-says-he-will-sue-own-government-if-galamsey-pro"
+    },
+    {
+      "id": "auto-2026-12-17-naimos-raids-40-suspected-illegal-miners-arrested-including-",
+      "date": "2026-12-17",
+      "category": "arrest",
+      "title": "NAIMOS raids: 40 suspected illegal miners arrested, including five foreign nationals.",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NAIMOS raids: 40 suspected illegal miners arrested, including five foreign nationals. Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10ZFRFNThQb1N1SHNjQlRja09jVVJIMENKbDJzbGlBTmcyOUlSSHBGS1NSaTF4ZmFRd2hGeTBNU2J6S09IV0ZWTHU2WjBCcFpZaVVvbFlzU1BGRHBrZ1FWQkdCbWTSAVxBVV95cUxOQzNBd3RPQ05uUHAtWlQzb3ZUNnk2d1dDeGhtamJqMlhEUnZabjJXaFZNb2haenY4dTF5SVE5M1NNTDM1UEoxemY3ajNqTHBMMGdEaGNTdGVTTHpYTQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE10ZFRFNThQb1N1SHNjQlRja09jVVJIMENKbDJzbGlBTmcyOUlSSHBGS1NSaTF4ZmFRd2hGeTBNU2J6S09IV0ZWTHU2WjBCcFpZaVVvbFlzU1BGRHBrZ1FWQkdCbWTSAVxBVV95cUxOQzNBd3RPQ05uUHAtWlQzb3ZUNnk2d1dDeGhtamJqMlhEUnZabjJXaFZNb2haenY4dTF5SVE5M1NNTDM1UEoxemY3ajNqTHBMMGdEaGNTdGVTTHpYTQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-17-court-to-rule-on-chairman-wontumi-s-no-case-submission-in-fo",
+      "date": "2026-12-17",
+      "category": "prosecution",
+      "title": "Court to rule on Chairman Wontumi’s no-case submission in forest reserve mining trial on January 20",
+      "place": "Tano Nimiri",
+      "region": "Western North",
+      "lat": 5.85,
+      "lon": -2.65,
+      "summary": "The Accra High Court has adjourned to January 20, 2027, to deliver its ruling in the Tano Nimiri Forest Reserve illegal mining case involving the convicted former Ashanti Regional Chairman of the New Patriotic Party, Bernard Antwi-Boasiako, popularly known as Chairman Wontumi.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/court-to-rule-on-chairman-wontumis-no-case-submission-in-forest-reserve-mining-trial-on-january-20/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/court-to-rule-on-chairman-wontumis-no-case-submission-in-forest-reserve-mining-trial-on-january-20/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-17-court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-ill",
+      "date": "2026-12-17",
+      "category": "prosecution",
+      "title": "Court to rule January 20 in Chairman Wontumi Tano Nimiri illegal mining case",
+      "place": "Tano Nimiri",
+      "region": "Western North",
+      "lat": 5.85,
+      "lon": -2.65,
+      "summary": "Read More &hellip;",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-illegal-mining-case.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-illegal-mining-case.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-17-parliament-to-summon-attorney-general-eoco-over-delay-in-yam",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Parliament to summon Attorney General, EOCO over delay in Yammin galamsey probe",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Deputy Ranking Member on Parliament’s Lands and Natural Resources Committee, Akwasi Konadu, says the committee will summon the Attorney General, Dr Dominic Ayine, and the Economic and Organised Crime Office (EOCO) to explain the delay in investigations into allegations linking NDC National Organiser aspirant Joseph Yammin and others to illegal mining. He said the […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/parliament-to-summon-attorney-general-eoco-over-delay-in-yammin-galamsey-probe/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/parliament-to-summon-attorney-general-eoco-over-delay-in-yammin-galamsey-probe/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-media-coalition-against-galamsey-demands-action-on-yammin-al",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Media Coalition Against Galamsey demands action on Yammin allegations",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Convenor of the Media Coalition Against Illegal Mining, Dr Kenneth Ashigbey, has expressed disappointment over the delay in investigations into allegations linking NDC National Organiser aspirant Joseph Yammin and other individuals to illegal mining. His comments follow Mr Yammin’s threat to sue the government over the failure of the Economic and Organised Crime Office (EOCO) […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/media-coalition-against-galamsey-demands-action-on-yammin-allegations/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/media-coalition-against-galamsey-demands-action-on-yammin-allegations/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
     },
     {
       "id": "auto-2026-12-16-security-analyst-accuses-top-officials-of-sabotaging-galamse",
@@ -811,6 +1090,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-12-mmdces-to-lead-galamsey-fight-as-cabinet-reviews-strategy"
+    },
+    {
+      "id": "auto-2026-12-15-fight-against-illegal-mining-government-tasks-mmdces-to-lead",
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "Fight Against Illegal Mining: Government tasks MMDCEs to lead the charge",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Fight Against Illegal Mining: Government tasks MMDCEs to lead the charge Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVGtGaUt6V0Y1UEdfMG1kSjVYQTFQb3J1WlgyLVQyYUNla1A3WFZkbzJLWGFfQjF2TXIteDEyVWFkSFR2cDk3YTNfckdHWkdVN3BRTGY5Q3EtYndkT0xTR0p1ZmXSAVxBVV95cUxOeG8zWmhCdzFVY2U1LWtLNF93QWhrV253eGZrdEJPaVpFd2pYNWRyRkFjQWhaZkNGcUhYYTJNQUY0RzBEVmtmSldPV0xMZ19mcGpRaGEzQlo4TnUxag?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVGtGaUt6V0Y1UEdfMG1kSjVYQTFQb3J1WlgyLVQyYUNla1A3WFZkbzJLWGFfQjF2TXIteDEyVWFkSFR2cDk3YTNfckdHWkdVN3BRTGY5Q3EtYndkT0xTR0p1ZmXSAVxBVV95cUxOeG8zWmhCdzFVY2U1LWtLNF93QWhrV253eGZrdEJPaVpFd2pYNWRyRkFjQWhaZkNGcUhYYTJNQUY0RzBEVmtmSldPV0xMZ19mcGpRaGEzQlo4TnUxag?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-12-14-naimos-arrests-44-suspected-illegal-miners-dismantles-mining",
@@ -14604,8 +14902,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZmhuZ3dSQlNYc1l4NVZwMU5kX1FXbHZfVVRDcjQwbmY2SlplZjNOVTdmNm9ZMVdDd2tidzlLZm82OTJCcFRTU3Z2NElWVGc0ZkNDRk1pRkY3dWZJWFFUWHBIMU1Vd3RQMi1HQlo3aXNwRjBDR19ON0tNX1BERWMtV2JCazFONkRCdDZPNmNhOGNkM2JpczdIYlVzMGtMdnJUV2xMZUVoNC1rQW1GS042S2xZYjNUMXBKMVJFSlBGbmZKWlhjUWFUX0h2bDg4UFF5aDVtZWZuWjVqVnplM1pTbkxxa1k1WFVacUpFY2JJVzduS3pf?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
+      "verified": false
     },
     {
       "id": "auto-2026-11-09-galamsey-polluted-rivers-could-take-100-years-to-recover-lan",
@@ -19400,8 +19697,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwJBVV95cUxOYnpHYW9UMy1qdEpwcWxjU1JTTHI5cWxhS0toM3VWN0tSRzlaWWdDTGZWcjdFcmFQcWZ1cGRaUGRuVzJqcVQwa2lJOGJKSU5paXBZRF84VEtwakVkdHJoRXZzcjJnRjM3TDNhb1VENzBjdU1abmtwQm8wYlpGNzRfekNyYkJmTldVWldubEpzdGxMU2JkNzBXREV1eU0xa0pzdHZfSGl6MmtMdkVwYWF0Nk5kZGhQcld1ZmZjdnpNbl9XWTM0SzFDTk5sRmdDMXc4a283VkxtM0tJM29BbTRtOU9JV29kUmZmNEpfZVNkaW5WTnhOMEFkbUc4WG5OMDVobTdESDdtUGZVTGFpUWlF?oc=5",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-10-30-environment-galamsey-teams-3"
+      "verified": false
     },
     {
       "id": "auto-2026-10-30-mahama-more-determined-to-fight-galamsey-than-akufo-addo-sam",
