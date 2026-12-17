@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T05:50:31.558Z",
+  "updated": "2026-12-17T13:00:47.898Z",
   "counts": {
-    "total": 2452,
+    "total": 2459,
     "verified": 28,
-    "automated": 2424,
+    "automated": 2431,
     "earliest": "2024-07-01",
     "latest": "2026-12-17"
   },
@@ -86,6 +86,146 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
+    },
+    {
+      "id": "auto-2026-12-17-otumfuo-pledges-to-print-paediatric-society-book-on-galamsey",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Otumfuo pledges to print Paediatric Society book on galamsey harm to children",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Otumfuo pledges to print Paediatric Society book on galamsey harm to children 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOU0JKX0dONXpoS1ZDNF9SYkpQcDhtU19NY2xMUDhVbnQ1ajFBUUpXQjF4OUpMT1BESVp1SVZCQUY4ajNTUk81bjNXb1dMRU5XU3BtaG5pZkc1MW9VVEJDS19jbVJScGwzRVE4ZWVKX0daSnRkVEk4SXB3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiekFVX3lxTFBOU0JKX0dONXpoS1ZDNF9SYkpQcDhtU19NY2xMUDhVbnQ1ajFBUUpXQjF4OUpMT1BESVp1SVZCQUY4ajNTUk81bjNXb1dMRU5XU3BtaG5pZkc1MW9VVEJDS19jbVJScGwzRVE4ZWVKX0daSnRkVEk4SXB3?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-21-2027-budget-statement-must-pivot-around-job-creation-greater"
+    },
+    {
+      "id": "auto-2026-12-17-galamsey-probe-against-yammin-must-be-completed-ken-ashigbey",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Galamsey probe against Yammin must be completed – Ken Ashigbey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Chief Executive Officer of the Ghana Chamber of Mines, Ing Dr Kenneth Ashigbey, has called for action on the stalled investigation into National Democratic Congress (NDC) National Organiser Joseph Yammin over alleged links to illegal mining, insisting that the truth must be established and the law allowed to take its course.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/galamsey-probe-against-yammin-must-be-completed-ken-ashigbey/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-probe-against-yammin-must-be-completed-ken-ashigbey/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-vice-president-commissions-821-police-officers",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Vice-President commissions 821 Police Officers",
+      "place": "Cape Coast",
+      "region": "Central",
+      "lat": 5.11,
+      "lon": -1.25,
+      "summary": "Eight hundred and five cadet officers and 16 officer cadets have graduated from the Ghana Police Academy after more than six months of intensive training. They are made up of 590 males and 231 females. The Vice-President, Professor Naana Jane Opoku-Agyemang, reviewed the parade at a colourful ceremony at the Ghana Police Academy in Tesano, Accra, yesterday. The Inspector-General of Police (IGP), Christian Tetteh Yohu",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-news-vice-president-commissions-821-police-officers.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-vice-president-commissions-821-police-officers.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-galamsey-otumfuo-to-invite-paediatric-society-to-brief-asant",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Galamsey: Otumfuo to invite Paediatric Society to brief Asanteman Council on health risks",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Asantehene, Otumfuo Osei Tutu II, has indicated plans to invite the Paediatric Society of Ghana to educate the Asanteman Council on the health implications of illegal mining, popularly known as galamsey. The decision follows a briefing by the Society on the effects of the practice on human health. Otumfuo believes engaging traditional leaders on […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/galamsey-otumfuo-to-invite-paediatric-society-to-brief-asanteman-council-on-health-risks/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/galamsey-otumfuo-to-invite-paediatric-society-to-brief-asanteman-council-on-health-risks/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-21-2027-budget-statement-must-pivot-around-job-creation-greater"
+    },
+    {
+      "id": "auto-2026-12-17-eoco-yet-to-invite-me-over-alleged-galamsey-after-17-months-",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "EOCO yet to invite me over alleged galamsey after 17 months – Joseph Yammin",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin says the Economic and Organised Crime Office (EOCO) has neither invited nor questioned him 17 months after the Attorney-General directed the agency to investigate his alleged involvement in illegal mining. Mr. Yammin, who is seeking reelection, has expressed frustration over the delay, insisting that the allegations […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/eoco-yet-to-invite-me-over-alleged-galamsey-after-17-months-joseph-yammin/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/eoco-yet-to-invite-me-over-alleged-galamsey-after-17-months-joseph-yammin/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-investigate-me-or-i-will-sue-you-joseph-yammin-tells-attorne",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Investigate me, or I will sue you – Joseph Yammin tells Attorney General over alleged galamsey activities",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "National Organiser aspirant of the National Democratic Congress (NDC) Joseph Yammin has threatened to sue his own government over allegations linking him to illegal mining, demanding that the Attorney General’s directive to investigate him be acted on. The former Deputy Ashanti Regional Minister says 17 months after Dr Dominic Ayine directed the Economic and Organised […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/investigate-me-or-i-will-sue-you-joseph-yammin-tells-attorney-general-over-alleged-galamsey-activities/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/investigate-me-or-i-will-sue-you-joseph-yammin-tells-attorney-general-over-alleged-galamsey-activities/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-minority-leader-calls-for-stronger-collaboration-between-chi",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Minority Leader calls for stronger collaboration between chiefs and state institutions to tackle galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "By Ashiadey Dotse Minority Leader Alexander Kwamena Afenyo-Markin has called for stronger cooperation between traditional authorities and state institutions to address land disputes and tackle illegal mining, popularly known as galamsey. He said the different institutions exercised authority in their respective areas and needed to work together to protect communities, land and natural resources. Speaking […]",
+      "metrics": {},
+      "source": {
+        "name": "GBC Ghana",
+        "url": "https://www.gbcghanaonline.com/general/minority-leader-galamsey/2026/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/minority-leader-galamsey/2026/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-24-while-goldbod-cannot-account-for-gh-22bn-mining-communities-"
     },
     {
       "id": "auto-2026-12-16-security-analyst-accuses-top-officials-of-sabotaging-galamse",
@@ -3519,7 +3659,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-12-06T07:27:40.271Z",
-      "thread": "t-arr-2026-07-09-abesewa"
+      "thread": "t-auto-2026-10-27-trading-activities-halted-communities-cut-off-as-galamsey-de"
     },
     {
       "id": "auto-2026-12-04-c-te-d-ivoire-raises-possibility-of-taking-ghana-to-internat",
