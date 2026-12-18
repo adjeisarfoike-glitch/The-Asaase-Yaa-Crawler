@@ -1,13 +1,33 @@
 {
-  "updated": "2026-12-17T22:05:02.667Z",
+  "updated": "2026-12-18T05:19:58.165Z",
   "counts": {
-    "total": 2474,
+    "total": 2478,
     "verified": 28,
-    "automated": 2446,
+    "automated": 2450,
     "earliest": "2024-07-01",
-    "latest": "2026-12-17"
+    "latest": "2026-12-18"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-18-wontumi-s-tano-nnimre-case-high-court-to-rule-on-submission-",
+      "date": "2026-12-18",
+      "category": "prosecution",
+      "title": "Wontumi’s Tano Nnimre Case: High Court to rule on submission of no case on January 20",
+      "place": "Accra",
+      "region": "Greater Accra",
+      "lat": 5.6,
+      "lon": -0.19,
+      "summary": "The Accra High Court, hearing the Tano Nnimre illegal mining case involving Bernard Antwi Boasiako, popularly known as Chairman Wontumi, has set January 20, 2027, to rule on a no-case submission.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/wontumis-tano-nnimre-case-high-court-to-rule-on-submission-of-no-case-on-january-20/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/wontumis-tano-nnimre-case-high-court-to-rule-on-submission-of-no-case-on-january-20/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
     {
       "id": "auto-2026-12-17-joseph-yamin-says-he-will-sue-own-government-if-galamsey-pro",
       "date": "2026-12-17",
@@ -507,6 +527,68 @@
       "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
     },
     {
+      "id": "auto-2026-12-17-ghana-news-roundup-galamsey-ndc-congress-cyber-threats-fatal",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Ghana News Roundup: Galamsey, NDC Congress, Cyber Threats & Fatal Accidents | Joy News Prime",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana News Roundup: Galamsey, NDC Congress, Cyber Threats & Fatal Accidents | Joy News Prime Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xaEJBdUJPdTBjY1FhUHZZQXgwUmg4VUJNakc0M3hzVWJieFBzUFpXckx3ZGowSUlfZHdXdTVDTE1VU1c3Y2tSSlhPSmc1aHZfRDRIV0JTUktCTG5HazR3WDNpZ03SAVxBVV95cUxOTzFHT0hhWHZ6MDRNSHh1ZTFMWkNjUGxZblpZelVWUHhyRk1RcDJQZ1V6a3BldHo5S0I3NVFQWWV3bC1XR1BRajlaTUdiWGkxUG0wZFZLeHk5MDFqdw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xaEJBdUJPdTBjY1FhUHZZQXgwUmg4VUJNakc0M3hzVWJieFBzUFpXckx3ZGowSUlfZHdXdTVDTE1VU1c3Y2tSSlhPSmc1aHZfRDRIV0JTUktCTG5HazR3WDNpZ03SAVxBVV95cUxOTzFHT0hhWHZ6MDRNSHh1ZTFMWkNjUGxZblpZelVWUHhyRk1RcDJQZ1V6a3BldHo5S0I3NVFQWWV3bC1XR1BRajlaTUdiWGkxUG0wZFZLeHk5MDFqdw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-28-naimos-arrests-10-illegal-miners-seizes-equipment-in-savanna"
+    },
+    {
+      "id": "auto-2026-12-17-top-story-minority-drags-ag-ayine-to-parliament-over-17-mont",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Top Story: Minority Drags AG Ayine to Parliament Over 17-Month Galamsey Probe Into Joseph Yammin",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Top Story: Minority Drags AG Ayine to Parliament Over 17-Month Galamsey Probe Into Joseph Yammin Modern Ghana",
+      "metrics": {
+        "ntu": 9
+      },
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HdS1fR3g3ZURtbjU1SDE0WFd6b1FUc1VCRWx5S0RCN2pPcVVHTDdDUFFpaXJhVldPV3lYZTRTUER4MnlTMXF0cFVzU2REbW9Zal9VdmYwbjZKck03dnQ4T2V2V3rSAVxBVV95cUxQYU9oVWxlalg5VGVIT2ZZTHJXdWROOUd0bWtIb0g4cGRnTy1zQlltMXh4TVpfbk9nTU5vUGFibHVyQWJHcEkzdUVjblk0SG5aN21ORDY0TkdycE1zbg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HdS1fR3g3ZURtbjU1SDE0WFd6b1FUc1VCRWx5S0RCN2pPcVVHTDdDUFFpaXJhVldPV3lYZTRTUER4MnlTMXF0cFVzU2REbW9Zal9VdmYwbjZKck03dnQ4T2V2V3rSAVxBVV95cUxQYU9oVWxlalg5VGVIT2ZZTHJXdWROOUd0bWtIb0g4cGRnTy1zQlltMXh4TVpfbk9nTU5vUGFibHVyQWJHcEkzdUVjblk0SG5aN21ORDY0TkdycE1zbg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-yammin-must-tread-cautiously-with-threat-to-sue-government-o",
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "Yammin must tread cautiously with threat to sue government over galamsey probe – Martin Kpebu",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Private legal practitioner Martin Kpebu has cautioned National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin to be careful with his threat to sue the government over the delay in investigations into allegations linking him to illegal mining.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/yammin-must-tread-cautiously-with-threat-to-sue-government-over-galamsey-probe-martin-kpebu/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/yammin-must-tread-cautiously-with-threat-to-sue-government-over-galamsey-probe-martin-kpebu/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
       "id": "auto-2026-12-16-security-analyst-accuses-top-officials-of-sabotaging-galamse",
       "date": "2026-12-16",
       "category": "forest",
@@ -974,7 +1056,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kdlFxc2dpbW01MEhCN0R4d0pGeEhBZ3NGMm42LWhqdXNUVU95NmJLMUJEdE96RjRqLVZUNVY4cnlLcU5FYTdMQUVaVXFsTHJUM0lZRzBRYWlkbkRLTm5BNVdGLWnSAVxBVV95cUxNa0k4T1lyYzlhRzk1VzJFQmZCODJ2bzBMQnZIZ0EzUEo2LVAwZFhnU2VxWFZocG93bG5wcjNzQ0JXMVJXVGVQTU9Oa1NVcWY1QzUwVlJ0VXoxWUN2cw?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-18-ankobeahene-of-tanoso-arrested-by-youth-over-galamsey-claims"
+      "thread": "t-auto-2026-12-14-attacked-for-exposing-galamsey-the-untold-stories-of-ghanaia"
     },
     {
       "id": "auto-2026-12-15-kwakye-ofosu-rebuts-boako-over-16bn-debt-claim-accuses-npp-o",
@@ -1265,7 +1347,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGemtqUmV3RC1rQmdqaG5Rb2J3RG9RQkhoekdERWc4MFp1OV9mOWZidjQ2WGpPMVJ1WVZQeUFFUlRJOGZmVG82U0xYSmdvMXlSM0FZeURrMnVFWDRzMUR3WDAwcU7SAVxBVV95cUxQeFNOcTNLN0VSSzl6WUlRUG5UQ0l6VVktZHdKR2hRTXp2aE9LbEgzVEl3T1ZJWHNhZ3p3LVdZNGxVU2JhVlFTZEZ2MWNoTW91WC1jZFBYTHp6LUN0bA?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-14-attacked-for-exposing-galamsey-the-untold-stories-of-ghanaia"
     },
     {
       "id": "auto-2026-12-14-community-mining-vs-galamsey-will-mahama-s-new-initiative-pr",
