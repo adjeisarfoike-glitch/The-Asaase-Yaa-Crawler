@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T05:19:58.165Z",
+  "updated": "2026-12-18T12:42:11.572Z",
   "counts": {
-    "total": 2478,
+    "total": 2482,
     "verified": 28,
-    "automated": 2450,
+    "automated": 2454,
     "earliest": "2024-07-01",
     "latest": "2026-12-18"
   },
@@ -27,6 +27,66 @@
       "via": "rss",
       "verified": false,
       "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-18-yammin-galamsey-allegations-why-is-eoco-s-probe-taking-17-mo",
+      "date": "2026-12-18",
+      "category": "forest",
+      "title": "Yammin & Galamsey Allegations: Why is EOCO's probe taking 17 months? | Matters Arising",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Yammin & Galamsey Allegations: Why is EOCO's probe taking 17 months? | Matters Arising Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mSk0xODdNVGRVN1dMVXpjQzBSM0ZnamZXeGRMS1RXdnA3Wk5pSkV3aEMyck5GNndCRG1ZNG0wc2lVcktHZmlINVEtWkp3b01XME1MXzE3SlU4cTd0Rlg0elNEWFTSAVxBVV95cUxQbmJac2hMajUzNUt0YWlVNDE5RlpQZG1aY0tsRnphSG9xYk02TFI3SVpnVmhSc1pBdVljbEYzVnJKQTBjTlNOX09wNXdCOEc3MDBRSzh4cW95V2lSSQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mSk0xODdNVGRVN1dMVXpjQzBSM0ZnamZXeGRMS1RXdnA3Wk5pSkV3aEMyck5GNndCRG1ZNG0wc2lVcktHZmlINVEtWkp3b01XME1MXzE3SlU4cTd0Rlg0elNEWFTSAVxBVV95cUxQbmJac2hMajUzNUt0YWlVNDE5RlpQZG1aY0tsRnphSG9xYk02TFI3SVpnVmhSc1pBdVljbEYzVnJKQTBjTlNOX09wNXdCOEc3MDBRSzh4cW95V2lSSQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-galamsey-fight-military-presence-in-forest-reserves-will-be-"
+    },
+    {
+      "id": "auto-2026-12-18-alleged-galamsey-eoco-can-investigate-yammin-without-invitin",
+      "date": "2026-12-18",
+      "category": "forest",
+      "title": "Alleged galamsey: EOCO can investigate Yammin without inviting him for questioning – Martin Kpebu",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Alleged galamsey: EOCO can investigate Yammin without inviting him for questioning – Martin Kpebu Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVlhPYWpBNjFjXy1oRWdaSVRWMTZRNnMxLTROZmViSi1sVlVfLWpwblktZkJaRi0wbWxacXNjdzZrNHVDWnB2SldSUGk4TzI4NVlia1MwVWU4VkU2Zk1zVUhqbWZnRnJRZ0pESlg3cktlMFZmbWoyRkxZamZveUt2MVdtMnNfTFBvTk5KN05FQW1WSFBSYVE0MW9DZTVzekhpS3RWdjVDOVFkdlJ0UUlQRkdZU2lNQUxFbGdZQnZjYw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivwFBVV95cUxQVlhPYWpBNjFjXy1oRWdaSVRWMTZRNnMxLTROZmViSi1sVlVfLWpwblktZkJaRi0wbWxacXNjdzZrNHVDWnB2SldSUGk4TzI4NVlia1MwVWU4VkU2Zk1zVUhqbWZnRnJRZ0pESlg3cktlMFZmbWoyRkxZamZveUt2MVdtMnNfTFBvTk5KN05FQW1WSFBSYVE0MW9DZTVzekhpS3RWdjVDOVFkdlJ0UUlQRkdZU2lNQUxFbGdZQnZjYw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-18-galamsey-probe-tread-cautiously-martin-kpebu-tells-yammin-ov",
+      "date": "2026-12-18",
+      "category": "policy",
+      "title": "Galamsey probe: Tread cautiously – Martin Kpebu tells Yammin over threat to sue gov’t",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Private legal practitioner Martin Kpebu has cautioned National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin to be careful with his threat to sue the government over the delay in investigations into allegations linking him to illegal mining. Mr Kpebu says while Yammin is entitled to seek legal redress, he could face significant challenges if […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/galamsey-probe-tread-cautiously-martin-kpebu-tells-yammin-over-threat-to-sue-govt/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/galamsey-probe-tread-cautiously-martin-kpebu-tells-yammin-over-threat-to-sue-govt/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
     },
     {
       "id": "auto-2026-12-17-joseph-yamin-says-he-will-sue-own-government-if-galamsey-pro",
@@ -587,6 +647,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-17-security-officials-who-fail-to-act-on-galamsey-should-be-rem",
+      "date": "2026-12-17",
+      "category": "forest",
+      "title": "Security officials who fail to act on galamsey should be removed - Afadjato South MP",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Security officials who fail to act on galamsey should be removed - Afadjato South MP GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3d0VFBrS2JNR2ZQdm02RjdaLUlndWhseFJMaHpIVFZGczE3aHVvci10dU9FY0hRSzVOWHFXVTE2NC0zX0dXSzZkMHBVeE96Sm5oUzRFa2FXSE8zWG9XbTVvNzdxYjhGUmNxLWdEZGJUQ3JFSURJWXQ5X0dJa0tiV2lXNEVQN0Q2cnFqbXhIYTlFdzEyaU9GX2ttTFQwdWdYRGlEYTAxSEthZTE2UVg1UVJuRkcwTm9RT2I2bThnQ3VHR1VydnJrOURyX2d1Y0wtY0dxWUVBM2JBaTlpS1B6YlFn?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3d0VFBrS2JNR2ZQdm02RjdaLUlndWhseFJMaHpIVFZGczE3aHVvci10dU9FY0hRSzVOWHFXVTE2NC0zX0dXSzZkMHBVeE96Sm5oUzRFa2FXSE8zWG9XbTVvNzdxYjhGUmNxLWdEZGJUQ3JFSURJWXQ5X0dJa0tiV2lXNEVQN0Q2cnFqbXhIYTlFdzEyaU9GX2ttTFQwdWdYRGlEYTAxSEthZTE2UVg1UVJuRkcwTm9RT2I2bThnQ3VHR1VydnJrOURyX2d1Y0wtY0dxWUVBM2JBaTlpS1B6YlFn?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-12-16-security-analyst-accuses-top-officials-of-sabotaging-galamse",
@@ -25557,7 +25636,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/48-forest-reserves-have-been-breached-by-illegal-miners-mahama/2026/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+      "thread": "t-auto-2026-08-19-methodist-church-ghana-calls-for-stronger-action-on-environm"
     },
     {
       "id": "auto-2026-10-19-deploy-more-military-police-to-fight-galamsey-christian-coun",
