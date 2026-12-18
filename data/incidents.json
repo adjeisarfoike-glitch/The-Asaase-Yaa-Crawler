@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T12:42:11.572Z",
+  "updated": "2026-12-18T22:01:59.478Z",
   "counts": {
-    "total": 2482,
+    "total": 2485,
     "verified": 28,
-    "automated": 2454,
+    "automated": 2457,
     "earliest": "2024-07-01",
     "latest": "2026-12-18"
   },
@@ -87,6 +87,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-18-court-to-rule-on-wontumi-s-forest-reserve-case-on-january-20",
+      "date": "2026-12-18",
+      "category": "prosecution",
+      "title": "Court to rule on Wontumi’s forest reserve case on January 20",
+      "place": "Tano Nimiri",
+      "region": "Western North",
+      "lat": 5.85,
+      "lon": -2.65,
+      "summary": "By Ashiadey Dotse The Accra High Court has adjourned the Tano Nimiri Forest Reserve case involving former Ashanti Regional NPP Chairman, Bernard Antwi-Boasiako, popularly known as Chairman Wontumi, to January 20, 2027, to deliver its ruling. The adjournment followed the absence of Mr. Antwi-Boasiako and his lawyers when the case was called on Thursday, December […]",
+      "metrics": {},
+      "source": {
+        "name": "GBC Ghana",
+        "url": "https://www.gbcghanaonline.com/news/politics/wontumi-forest-reserve/2026/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/news/politics/wontumi-forest-reserve/2026/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
     },
     {
       "id": "auto-2026-12-17-joseph-yamin-says-he-will-sue-own-government-if-galamsey-pro",
@@ -664,6 +684,25 @@
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3d0VFBrS2JNR2ZQdm02RjdaLUlndWhseFJMaHpIVFZGczE3aHVvci10dU9FY0hRSzVOWHFXVTE2NC0zX0dXSzZkMHBVeE96Sm5oUzRFa2FXSE8zWG9XbTVvNzdxYjhGUmNxLWdEZGJUQ3JFSURJWXQ5X0dJa0tiV2lXNEVQN0Q2cnFqbXhIYTlFdzEyaU9GX2ttTFQwdWdYRGlEYTAxSEthZTE2UVg1UVJuRkcwTm9RT2I2bThnQ3VHR1VydnJrOURyX2d1Y0wtY0dxWUVBM2JBaTlpS1B6YlFn?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3d0VFBrS2JNR2ZQdm02RjdaLUlndWhseFJMaHpIVFZGczE3aHVvci10dU9FY0hRSzVOWHFXVTE2NC0zX0dXSzZkMHBVeE96Sm5oUzRFa2FXSE8zWG9XbTVvNzdxYjhGUmNxLWdEZGJUQ3JFSURJWXQ5X0dJa0tiV2lXNEVQN0Q2cnFqbXhIYTlFdzEyaU9GX2ttTFQwdWdYRGlEYTAxSEthZTE2UVg1UVJuRkcwTm9RT2I2bThnQ3VHR1VydnJrOURyX2d1Y0wtY0dxWUVBM2JBaTlpS1B6YlFn?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-17-naimos-raids-49-suspected-illegal-miners-arrested-in-western",
+      "date": "2026-12-17",
+      "category": "arrest",
+      "title": "NAIMOS raids: 49 suspected illegal miners arrested in Western and Western North Region",
+      "place": "Western North Region",
+      "region": "Western North",
+      "lat": 6.21,
+      "lon": -2.48,
+      "summary": "NAIMOS raids: 49 suspected illegal miners arrested in Western and Western North Region Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42aTc0cFFNTUVza3c4NWRGd2tDNEFJUEwxYWxyeW1uNXVhNWdUODd6RnFNS0dxdWxDR1lnRnFJbzRka2lVLTVJM25WTDJJektLQWFWTHc5eDdSaG5qX3g1U210TFrSAVxBVV95cUxQT2V3cjl4YWtrMC1kbEtSclNtbWI2aVI2QkxFOFpWbE5GMnRDaHpubjY3N2NZWkFuaVZZdmRjN0JIdGNwT2JGTnRnaDZVbUVKOGVONkJwQ2xFZGU1dg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE42aTc0cFFNTUVza3c4NWRGd2tDNEFJUEwxYWxyeW1uNXVhNWdUODd6RnFNS0dxdWxDR1lnRnFJbzRka2lVLTVJM25WTDJJektLQWFWTHc5eDdSaG5qX3g1U210TFrSAVxBVV95cUxQT2V3cjl4YWtrMC1kbEtSclNtbWI2aVI2QkxFOFpWbE5GMnRDaHpubjY3N2NZWkFuaVZZdmRjN0JIdGNwT2JGTnRnaDZVbUVKOGVONkJwQ2xFZGU1dg?oc=5",
       "via": "rss",
       "verified": false
     },
@@ -1270,6 +1309,26 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVGtGaUt6V0Y1UEdfMG1kSjVYQTFQb3J1WlgyLVQyYUNla1A3WFZkbzJLWGFfQjF2TXIteDEyVWFkSFR2cDk3YTNfckdHWkdVN3BRTGY5Q3EtYndkT0xTR0p1ZmXSAVxBVV95cUxOeG8zWmhCdzFVY2U1LWtLNF93QWhrV253eGZrdEJPaVpFd2pYNWRyRkFjQWhaZkNGcUhYYTJNQUY0RzBEVmtmSldPV0xMZ19mcGpRaGEzQlo4TnUxag?oc=5",
       "via": "rss",
       "verified": false
+    },
+    {
+      "id": "auto-2026-12-15-illegal-mining-pollutes-tano-river-threatens-vegetable-farmi",
+      "date": "2026-12-15",
+      "category": "water",
+      "title": "Illegal Mining Pollutes Tano River, Threatens Vegetable Farming at Adengo | Ghana News",
+      "place": "Tano River",
+      "region": "Western North",
+      "lat": 6.3,
+      "lon": -2.6,
+      "summary": "Illegal Mining Pollutes Tano River, Threatens Vegetable Farming at Adengo | Ghana News Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MU0dXdTdSZXZmelk4X3JaN3VFY0ZVX3pka1RfN2hkZjJiMlA5OTU1V05YWXE4ajc3ckN3ZG5QX1VtbzlwT2RVTW42bE5Gb2drUVFJeFNlQWE5Yk41MVc0aFZXb9IBXEFVX3lxTE1hcWlsWndkWXVEeENrcFg1dkRSVENPZGgxQzFsV0RqT1lETkV1T3BhQ3NwNHYtaDJyeXZYcG9jLXc0djdDSDVlXzdhQ25ma2tBSTIyVkRTUTIzMWxL?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MU0dXdTdSZXZmelk4X3JaN3VFY0ZVX3pka1RfN2hkZjJiMlA5OTU1V05YWXE4ajc3ckN3ZG5QX1VtbzlwT2RVTW42bE5Gb2drUVFJeFNlQWE5Yk41MVc0aFZXb9IBXEFVX3lxTE1hcWlsWndkWXVEeENrcFg1dkRSVENPZGgxQzFsV0RqT1lETkV1T3BhQ3NwNHYtaDJyeXZYcG9jLXc0djdDSDVlXzdhQ25ma2tBSTIyVkRTUTIzMWxL?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-10-galamsey-atronie-residents-block-sunyani-ntrotroso-route-in-"
     },
     {
       "id": "auto-2026-12-14-naimos-arrests-44-suspected-illegal-miners-dismantles-mining",
@@ -10430,7 +10489,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/wontumis-lawyer-to-appeal-high-courts-refusal-to-release-prosecution-deal-with-key-witness/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-11-18-wontumi-loses-application-seeking-details-of-former-manager-",
@@ -12908,7 +12967,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-13T06:38:56.913Z",
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-11-13-us-officials-and-experts-demand-galamsey-crackdown-as-ghana-",
@@ -15167,7 +15226,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-08T21:59:55.615Z",
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-11-08-what-kofi-wayo-said-about-galamsey-years-ago",
@@ -25636,7 +25695,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/48-forest-reserves-have-been-breached-by-illegal-miners-mahama/2026/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-19-methodist-church-ghana-calls-for-stronger-action-on-environm"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-10-19-deploy-more-military-police-to-fight-galamsey-christian-coun",
@@ -25796,7 +25855,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/bekwai-two-armed-robbers-jailed-40-years-with-hard-labour/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-10-18-two-dead-after-galamsey-pit-collapses-at-sefwi-datano",
@@ -26523,7 +26582,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/galamsey-operator-jailed-14-years-for-defiling-8-year-old-girl-at-manso-mpese/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-10-16-fight-against-galamsey-ayariga-warns-mmdces-against-ignoring",
@@ -27848,7 +27907,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/atta-akyea-denies-seeking-presidential-pardon-for-chairman-wontumi/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-10-13-the-gold-behind-ghana-s-economic-reset-galamsey-unpaid-bills",
