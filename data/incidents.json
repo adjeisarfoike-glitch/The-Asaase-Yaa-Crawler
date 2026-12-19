@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T12:02:32.257Z",
+  "updated": "2026-12-19T17:03:46.558Z",
   "counts": {
-    "total": 2490,
+    "total": 2493,
     "verified": 28,
-    "automated": 2462,
+    "automated": 2465,
     "earliest": "2024-07-01",
     "latest": "2026-12-19"
   },
@@ -46,6 +46,64 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-19-galamsey-devastates-farms-livelihoods-and-water-sources-in-o",
+      "date": "2026-12-19",
+      "category": "forest",
+      "title": "Galamsey devastates farms, livelihoods and water sources in Okroase",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey devastates farms, livelihoods and water sources in Okroase Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdktTOU8weTJGYVByUGdnd2hzVmJpZGhzTTNnY2ltZDZnSTA1bk1jMkZ0aEpiQWxnLUhzVHBrbUlOaUY5RktjbkhqZzdkdnJNZVZOSHdGNzlWWGQ0ck95Vmw5cTJSMXhyZGJ6MEJSNWhsVjZhYjZOX1pPZ3dqQTdhNDVMMUxURFgtSnZsVGlna3JWQ1BtbTFkdtIBlwFBVV95cUxQdldYaC1McExNeWM2aEsyeUt2SXNncHhKY2lxYzY3T1BLczliV0xQdWVuOWJuUU5LYVRuQnMzSVJseXZfWTA4VmtyNS1ucEc0dTI1emVuMHd0THYtbjJYd0hKNlZpNk1kS25YVWtzMWE0S0tnSjgyc013R1BVUTY5VWp3OHVtdDNsN3ZZSjNILUU4Wl9ndXQ4?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxNdktTOU8weTJGYVByUGdnd2hzVmJpZGhzTTNnY2ltZDZnSTA1bk1jMkZ0aEpiQWxnLUhzVHBrbUlOaUY5RktjbkhqZzdkdnJNZVZOSHdGNzlWWGQ0ck95Vmw5cTJSMXhyZGJ6MEJSNWhsVjZhYjZOX1pPZ3dqQTdhNDVMMUxURFgtSnZsVGlna3JWQ1BtbTFkdtIBlwFBVV95cUxQdldYaC1McExNeWM2aEsyeUt2SXNncHhKY2lxYzY3T1BLczliV0xQdWVuOWJuUU5LYVRuQnMzSVJseXZfWTA4VmtyNS1ucEc0dTI1emVuMHd0THYtbjJYd0hKNlZpNk1kS25YVWtzMWE0S0tnSjgyc013R1BVUTY5VWp3OHVtdDNsN3ZZSjNILUU4Wl9ndXQ4?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-19-galamsey-wreaks-havoc-in-okroase-livelihoods-in-limbo",
+      "date": "2026-12-19",
+      "category": "forest",
+      "title": "Galamsey wreaks havoc in Okroase - Livelihoods in limbo",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey wreaks havoc in Okroase - Livelihoods in limbo Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDRRV1htMlVJOXNtYmFIcUJaU0NRTTZfUEpycmM0TGdzbFlQeXZJOV93RnhGTzNFU0RHaFJNUVQtemNTa0hFYkFTbGdqNlN2eW9aS3VKaDhxTGk1c1NMRjV1THBlWGdCbTYyRWtTNDh6M3NNdjhWalRxeGVTM0NoaURzU01zZ2Y4bUl0WDNmcW9VQUJFejE1QmZCNGU0Nm1pT0IyaUxWZFlWRGxCdnNOZnZGSWg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDRRV1htMlVJOXNtYmFIcUJaU0NRTTZfUEpycmM0TGdzbFlQeXZJOV93RnhGTzNFU0RHaFJNUVQtemNTa0hFYkFTbGdqNlN2eW9aS3VKaDhxTGk1c1NMRjV1THBlWGdCbTYyRWtTNDh6M3NNdjhWalRxeGVTM0NoaURzU01zZ2Y4bUl0WDNmcW9VQUJFejE1QmZCNGU0Nm1pT0IyaUxWZFlWRGxCdnNOZnZGSWg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-14-a-son-gone-livelihood-lost-women-bearing-cost-of-galamsey-in"
+    },
+    {
+      "id": "auto-2026-12-19-galamsey-wreaks-havoc-in-okroase",
+      "date": "2026-12-19",
+      "category": "forest",
+      "title": "Galamsey wreaks havoc in Okroase",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Read More &hellip;",
+      "metrics": {},
+      "source": {
+        "name": "Livelihoods in limbo",
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-news-galamsey-wreaks-havoc-in-okroase-livelihoods-in-limbo.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-galamsey-wreaks-havoc-in-okroase-livelihoods-in-limbo.html",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-12-18-wontumi-s-tano-nnimre-case-high-court-to-rule-on-submission-",
@@ -1545,7 +1603,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitgFBVV95cUxON2R6N1RuMi1zNDhLTHNudmV2MXNvNXh4MUpxU0prVEFJTlROMS1FRHdMVXdaaE1JVlJzT1Z4Y3RMNnViQ0dqS3MzY0dOWVlacWlMYTlzYmFpam5hb25uZmdTTm1sZ2ZMVDFiaVN6Vm9IT0g4ODh0TmZCNjNXYi1OWXdOdnRJb3BqT0ZFVXJ1MWdnWENKUHRvcVV6RUVQOUx0V3BpYkNHQWVFT09WVU5DMk1qM05BUQ?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-14-a-son-gone-livelihood-lost-women-bearing-cost-of-galamsey-in"
     },
     {
       "id": "auto-2026-12-14-attacked-for-exposing-galamsey-the-untold-stories-of-ghanaia",
