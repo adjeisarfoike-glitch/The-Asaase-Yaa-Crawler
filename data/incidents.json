@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T17:03:46.558Z",
+  "updated": "2026-12-19T21:16:45.808Z",
   "counts": {
-    "total": 2493,
+    "total": 2495,
     "verified": 28,
-    "automated": 2465,
+    "automated": 2467,
     "earliest": "2024-07-01",
     "latest": "2026-12-19"
   },
@@ -102,6 +102,45 @@
         "url": "https://www.graphic.com.gh/news/general-news/ghana-news-galamsey-wreaks-havoc-in-okroase-livelihoods-in-limbo.html"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-galamsey-wreaks-havoc-in-okroase-livelihoods-in-limbo.html",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-19-erastus-asare-donkor-sues-manso-adubia-ndc-chairman-4-others",
+      "date": "2026-12-19",
+      "category": "forest",
+      "title": "Erastus Asare Donkor sues Manso Adubia NDC chairman, 4 others over galamsey bribery claims",
+      "place": "Manso Adubia",
+      "region": "Ashanti",
+      "lat": 6.15,
+      "lon": -1.98,
+      "summary": "Luv FM journalist Erastus Asare Donkor has sued the NDC Constituency Chairman for Manso Adubia, Kwadwo Addo, and four others over allegations that he takes bribes to suppress or prevent the publication of stories on illegal mining, commonly known as galamsey.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/erastus-asare-donkor-sues-manso-adubia-ndc-chairman-4-others-over-galamsey-bribery-claims/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/erastus-asare-donkor-sues-manso-adubia-ndc-chairman-4-others-over-galamsey-bribery-claims/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-12-the-galamsey-fight-the-galamsey-fight-is-regressing-erastus-"
+    },
+    {
+      "id": "auto-2026-12-19-haruna-iddrisu-says-ndc-must-deal-with-money-politics-i-had-",
+      "date": "2026-12-19",
+      "category": "policy",
+      "title": "Haruna Iddrisu says NDC must deal with money politics: 'I had to run riding a motorbike'",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Iddrisu also said the government must up its game on galamsey, and called a referendum on the constitutional review 'constitutionally unavoidable'.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/haruna-iddrisu-ndc-money-politics"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/haruna-iddrisu-ndc-money-politics",
       "via": "rss",
       "verified": false
     },
