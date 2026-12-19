@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T22:01:59.478Z",
+  "updated": "2026-12-19T05:06:19.066Z",
   "counts": {
-    "total": 2485,
+    "total": 2486,
     "verified": 28,
-    "automated": 2457,
+    "automated": 2458,
     "earliest": "2024-07-01",
     "latest": "2026-12-18"
   },
@@ -107,6 +107,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-18-from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-",
+      "date": "2026-12-18",
+      "category": "forest",
+      "title": "From rejecting galamsey bribe to giving back: Lance Corporal Asare donates peacekeeping earnings to GAF charity",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Lance Corporal Teye-Tsu Solomon Asare, the young soldier promoted by the Ghana Armed Forces (GAF) and rewarded with an international peacekeeping deployment in July 2025 for rejecting a bribe from illegal miners, has donated GH¢10,000 from his peacekeeping earnings toward the construction of the GAF Special Needs Centre. He made the donation on Wednesday, December […]",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-asare-donates-peacekeeping-earnings-to-gaf-charity/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-asare-donates-peacekeeping-earnings-to-gaf-charity/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
     },
     {
       "id": "auto-2026-12-17-joseph-yamin-says-he-will-sue-own-government-if-galamsey-pro",
@@ -16133,7 +16153,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-04T23:38:38.635Z",
-      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
     },
     {
       "id": "auto-2026-11-04-sand-and-stone-truck-operators-accuse-security-personnel-of-",
@@ -16763,7 +16783,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/naimos-arrests-illegal-miners-after-armed-obstruction-at-subin-akwaaboso.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
     },
     {
       "id": "auto-2026-11-03-prosecute-people-who-attack-journalists-gja",
@@ -17505,7 +17525,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-02T15:48:09.373Z",
-      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
     },
     {
       "id": "auto-2026-11-02-naimos-arrests-suspected-illegal-miners-after-resistance-at-",
@@ -17525,7 +17545,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/naimos-arrests-suspected-illegal-miners-after-resistance-at-subin-akwaaboso/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
     },
     {
       "id": "auto-2026-11-02-goldbod-generates-1-011bn-from-gold-trade-in-october-project",
@@ -17865,7 +17885,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxPcG1pbkJCY0R0VW9xMlRvc3BBRmRyRExpMms2OWNnbkdmaUpFeTUzb0VGY1ZXQWl1cTU0aTNJa3JQY0ttS1FmT3VRLUxSSnBpN2tQa1RtZ2tCUGxRWFZUZXZseDM1SnRqOHNmbkp4SXN4clFHZ2p5TEtvM3hKVzJiMWxnQms?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
     },
     {
       "id": "auto-2026-11-02-how-come-galamsey-is-getting-worst-despite-wontumi-s-arrest-",
