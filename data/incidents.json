@@ -1,13 +1,52 @@
 {
-  "updated": "2026-12-19T05:06:19.066Z",
+  "updated": "2026-12-19T12:02:32.257Z",
   "counts": {
-    "total": 2486,
+    "total": 2490,
     "verified": 28,
-    "automated": 2458,
+    "automated": 2462,
     "earliest": "2024-07-01",
-    "latest": "2026-12-18"
+    "latest": "2026-12-19"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-19-soldier-who-rejected-galamsey-bribe-supports-gaf-project-wit",
+      "date": "2026-12-19",
+      "category": "forest",
+      "title": "Soldier who rejected galamsey bribe supports GAF project with GH¢10K from peacekeeping earnings",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Soldier who rejected galamsey bribe supports GAF project with GH¢10K from peacekeeping earnings Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVG43clBta3NrQUl0Q0ZkWGtkUERRUmEtZ3R3bGxLTmpZbUt1VVlVWjFPY2dNLWE3ZXRsMVl3S1M4d2hOWVRkYVdoekI0RWZ6cUNBejY1N3hHczhzM1RHd3RVSE5WWFdpVF9GSHctZ1U0a2NxcERweW9zWGVQYXhjb1hWa0paaWFQTEpzenV1U3ZuV3QwS1hPVmhDbXJ5azlWR2JPdTlaXzJuX2w0Mmp1cjFTaEtQQkxRUW5fUklHUU1OdGN5bDZZ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMixwFBVV95cUxOVG43clBta3NrQUl0Q0ZkWGtkUERRUmEtZ3R3bGxLTmpZbUt1VVlVWjFPY2dNLWE3ZXRsMVl3S1M4d2hOWVRkYVdoekI0RWZ6cUNBejY1N3hHczhzM1RHd3RVSE5WWFdpVF9GSHctZ1U0a2NxcERweW9zWGVQYXhjb1hWa0paaWFQTEpzenV1U3ZuV3QwS1hPVmhDbXJ5azlWR2JPdTlaXzJuX2w0Mmp1cjFTaEtQQkxRUW5fUklHUU1OdGN5bDZZ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-19-national-house-of-chiefs-cautions-citizens-against-bushfires",
+      "date": "2026-12-19",
+      "category": "policy",
+      "title": "National House of Chiefs cautions citizens against bushfires",
+      "place": "Kumasi",
+      "region": "Ashanti",
+      "lat": 6.69,
+      "lon": -1.62,
+      "summary": "The President of the National House of Chiefs, Ogyeahoho Yaw Gyebi II, has cautioned farmers, hunters, woodcutters, palm wine tappers and charcoal burners against the indiscriminate use of fire during the harmattan season to prevent bushfires. He also advised the public against approaching burning fuel tankers to take photographs or videos, saying the practice was dangerous. The president gave the caution at a meetin",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-news-national-house-of-chiefs-cautions-citizens-against-bushfires.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-national-house-of-chiefs-cautions-citizens-against-bushfires.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
     {
       "id": "auto-2026-12-18-wontumi-s-tano-nnimre-case-high-court-to-rule-on-submission-",
       "date": "2026-12-18",
@@ -124,6 +163,26 @@
         "url": "https://www.myjoyonline.com/from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-asare-donates-peacekeeping-earnings-to-gaf-charity/"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-asare-donates-peacekeeping-earnings-to-gaf-charity/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+    },
+    {
+      "id": "auto-2026-12-18-soldier-rewarded-for-rejecting-galamsey-bribe-donates-part-o",
+      "date": "2026-12-18",
+      "category": "forest",
+      "title": "Soldier rewarded for rejecting ‘galamsey bribe’ donates part of peacekeeping earnings to GAF project",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Lance Corporal Teye-Tsu Solomon Asare, the young soldier promoted by the Ghana Armed Forces (GAF) and rewarded with an international peacekeeping deployment in July 2025 for rejecting a bribe from illegal miners, has donated GH¢10,000 from his peacekeeping earnings toward the construction of the GAF Special Needs Centre. He made the donation on Wednesday, December […]",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/soldier-rewarded-for-rejecting-galamsey-bribe-donates-part-of-peacekeeping-earnings-to-gaf-project/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/soldier-rewarded-for-rejecting-galamsey-bribe-donates-part-of-peacekeeping-earnings-to-gaf-project/",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
@@ -3225,7 +3284,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-12-08T18:16:30.594Z",
-      "thread": "t-auto-2026-12-08-ghana-arrests-8-for-galamsey-in-pra-anum-forest-reserve"
+      "thread": "t-auto-2026-08-28-naimos-security-agencies-raid-illegal-mining-camps-threateni"
     },
     {
       "id": "auto-2026-12-08-eight-held-over-illegal-mining-in-pra-anum-reserve",
@@ -3365,7 +3424,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY0tDei1HOEEwN0M4Z0w5RlBReGtQcmNUamNZZVpEelZMUTYxQzFyWGpoYWdsOXJkOXdGNlJ2eHZhMnk1TTZsb25qZDhUZ08wWmxZWTlxODhRMXJFMk9aYXAxRlFsUENLNE84OW1wVjZoNVlPY0FSZ21wZ3NORXd0VDVabXZidnlFb0FZcWtIX1h1SFhGTUNKZ3VDTzZ1cmFNbkI5eGhlaFVSREVtQ01CQWRGS3FteEJyV2xoZkNSb1B4RjNDU1FPYlVTa0RwODIweFVJ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-08-ghana-arrests-8-for-galamsey-in-pra-anum-forest-reserve"
+      "thread": "t-auto-2026-08-28-naimos-security-agencies-raid-illegal-mining-camps-threateni"
     },
     {
       "id": "auto-2026-12-08-epa-warns-of-toxic-chemicals-in-lands-destroyed-by-galamsey",
@@ -3705,6 +3764,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-pol-2026-07-16-half-year"
+    },
+    {
+      "id": "auto-2026-12-07-ghana-8-galamsey-arrests-in-pra-anum-forest-get-gh-500k-bail",
+      "date": "2026-12-07",
+      "category": "arrest",
+      "title": "Ghana: 8 Galamsey Arrests in Pra Anum Forest Get GH¢500K Bail",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana: 8 Galamsey Arrests in Pra Anum Forest Get GH¢500K Bail Wansom AI",
+      "metrics": {},
+      "source": {
+        "name": "Wansom AI",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNjhyekFJaDV5ajlibmRNNHlUVWxvdGhaZFdxbnBTS2NUTDdfcnR6R2l6cmRvRGQyeGNpMFZ4YTRwTldpSmNlWUFSNGlkVTR3bHdrSGJpQ0h2Uml2UXVHeEhmMWRJMmxEb05ycEo3Nkx5V1luNnRUMzBvenUzdVNxR0luVTlZRjFXWDNCTkJTVnZJY1lhX1plUjNjLWFoZEl2NW9BLVJhUFZUajJuNUQyRHpGM0lidw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitgFBVV95cUxNNjhyekFJaDV5ajlibmRNNHlUVWxvdGhaZFdxbnBTS2NUTDdfcnR6R2l6cmRvRGQyeGNpMFZ4YTRwTldpSmNlWUFSNGlkVTR3bHdrSGJpQ0h2Uml2UXVHeEhmMWRJMmxEb05ycEo3Nkx5V1luNnRUMzBvenUzdVNxR0luVTlZRjFXWDNCTkJTVnZJY1lhX1plUjNjLWFoZEl2NW9BLVJhUFZUajJuNUQyRHpGM0lidw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-28-naimos-security-agencies-raid-illegal-mining-camps-threateni"
     },
     {
       "id": "auto-2026-12-06-galamsey-luring-farm-workers-away-threatening-food-productio",
@@ -35784,7 +35863,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2p2T0UzNWE1Y01DcW0yZ2ZwX3lGVDlMdjMyM0lLc0VTWVdmZDFQa1dXZ3RVcmpHOEZvYnVpNld5V3F0WTlwQTl4Y1J6UWFBa0p3VzNtOWJVWGxycnpPMndkQU5HbUl2ZWRtZk80WklxclRfd3FVeW04cFVjekk0VFM2ajZILXJXTjFmSG42X3hna3htUElsa0NqN082eHI1SHdQajRoYUo?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-09-06T15:27:32.578Z"
+      "archivedAt": "2026-09-06T15:27:32.578Z",
+      "thread": "t-auto-2026-08-19-methodist-church-ghana-calls-for-stronger-action-on-environm"
     },
     {
       "id": "auto-2026-09-06-forestry-commission-arrests-12-illegal-miners-in-atewa-fores",
