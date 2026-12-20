@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-20T17:21:56.914Z",
+  "updated": "2026-12-20T21:35:26.238Z",
   "counts": {
-    "total": 2499,
+    "total": 2500,
     "verified": 28,
-    "automated": 2471,
+    "automated": 2472,
     "earliest": "2024-07-01",
     "latest": "2026-12-20"
   },
@@ -84,6 +84,26 @@
         "url": "https://www.graphic.com.gh/news/general-news/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison.html"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-20-wontumi-camp-says-illegal-mining-continues-on-samreboi-site",
+      "date": "2026-12-20",
+      "category": "forest",
+      "title": "Wontumi camp says illegal mining continues on Samreboi site",
+      "place": "Samreboi",
+      "region": "Western North",
+      "lat": 5.65,
+      "lon": -2.55,
+      "summary": "Wontumi camp says illegal mining continues on Samreboi site NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RU5KNWpvb3F4Y0JtN3gtb1Fwbi1IeDl2NFhSU2VxTzVGemJhOGR2NXRZeE5YTUFNWHJ2a1RXQUFjd0lrQnVYckd3MHM5RTgwTXMxQ29RZG11SUozTm13cjdMQUQzdmNQSl9YYQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RU5KNWpvb3F4Y0JtN3gtb1Fwbi1IeDl2NFhSU2VxTzVGemJhOGR2NXRZeE5YTUFNWHJ2a1RXQUFjd0lrQnVYckd3MHM5RTgwTXMxQ29RZG11SUozTm13cjdMQUQzdmNQSl9YYQ?oc=5",
       "via": "rss",
       "verified": false,
       "thread": "t-arr-2025-04-18-samreboi"
