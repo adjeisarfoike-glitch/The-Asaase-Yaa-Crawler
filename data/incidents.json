@@ -1,13 +1,33 @@
 {
-  "updated": "2026-12-20T04:59:17.229Z",
+  "updated": "2026-12-20T12:13:52.299Z",
   "counts": {
-    "total": 2495,
+    "total": 2496,
     "verified": 28,
-    "automated": 2467,
+    "automated": 2468,
     "earliest": "2024-07-01",
-    "latest": "2026-12-19"
+    "latest": "2026-12-20"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-20-palgrave-boakye-danquah-questions-alleged-galamsey-at-wontum",
+      "date": "2026-12-20",
+      "category": "policy",
+      "title": "Palgrave Boakye-Danquah questions alleged galamsey at Wontumi’s Samreboi concession",
+      "place": "Samreboi",
+      "region": "Western North",
+      "lat": 5.65,
+      "lon": -2.55,
+      "summary": "The spokesperson for former New Patriotic Party (NPP) Ashanti Regional Chairman Bernard Antwi Boasiako, popularly known as Chairman Wontumi, has challenged the government to explain why illegal mining activities are allegedly continuing at his Samabour concession while he remains in Nsawam Prison.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/palgrave-boakye-danquah-questions-alleged-galamsey-at-wontumis-samreboi-concession/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/palgrave-boakye-danquah-questions-alleged-galamsey-at-wontumis-samreboi-concession/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
     {
       "id": "auto-2026-12-19-soldier-who-rejected-galamsey-bribe-supports-gaf-project-wit",
       "date": "2026-12-19",
