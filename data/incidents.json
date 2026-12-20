@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-20T12:13:52.299Z",
+  "updated": "2026-12-20T17:21:56.914Z",
   "counts": {
-    "total": 2496,
+    "total": 2499,
     "verified": 28,
-    "automated": 2468,
+    "automated": 2471,
     "earliest": "2024-07-01",
     "latest": "2026-12-20"
   },
@@ -24,6 +24,66 @@
         "url": "https://www.myjoyonline.com/palgrave-boakye-danquah-questions-alleged-galamsey-at-wontumis-samreboi-concession/"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/palgrave-boakye-danquah-questions-alleged-galamsey-at-wontumis-samreboi-concession/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-20-soldier-rewarded-for-rejecting-galamsey-bribe-donates-gh-10-",
+      "date": "2026-12-20",
+      "category": "forest",
+      "title": "Soldier rewarded for rejecting galamsey bribe donates GH¢10,000 from peacekeeping earnings to GAF Special Needs Centre",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Soldier rewarded for rejecting galamsey bribe donates GH¢10,000 from peacekeeping earnings to GAF Special Needs Centre Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjR4bXlGSHdHWEp2bDZDRDkxMVptS0J6Tmd5OHRxOENEeU5Md2hwSlJuLS1mZVVyTUxLSDdRaTZjaU9YMXdhVzFzWTVEcXE0dTN2a01JbjhZYm1iOGZiRmllTEtzeUZXbzNlMllkMXhmX01UU0lrQ050X3ZFQzhiVzJtdjA3YTFZc2hHdXd3WjhTQ0VITlB6d3c4bnLSAZsBQVVfeXFMTkthdUdXOVd1MkFNbXBhNTBUaV9nZUQzd1Z4NmE4bWpkR3ZmZmVFSDVoZ3EwUENveDc3azB3VGY1bkhITGRRRFF6ZlhlZ1lOUHVuSTU2RVdxblE2YlZJVHA0eTlkbEgtT0FjV2g1UXhqQ2UxVURCV3hWVEs5NEpfaVhoZmt6d1JOa2xrMUNoLW1xZTYxV2lIblBqU0k?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjR4bXlGSHdHWEp2bDZDRDkxMVptS0J6Tmd5OHRxOENEeU5Md2hwSlJuLS1mZVVyTUxLSDdRaTZjaU9YMXdhVzFzWTVEcXE0dTN2a01JbjhZYm1iOGZiRmllTEtzeUZXbzNlMllkMXhmX01UU0lrQ050X3ZFQzhiVzJtdjA3YTFZc2hHdXd3WjhTQ0VITlB6d3c4bnLSAZsBQVVfeXFMTkthdUdXOVd1MkFNbXBhNTBUaV9nZUQzd1Z4NmE4bWpkR3ZmZmVFSDVoZ3EwUENveDc3azB3VGY1bkhITGRRRFF6ZlhlZ1lOUHVuSTU2RVdxblE2YlZJVHA0eTlkbEgtT0FjV2g1UXhqQ2UxVURCV3hWVEs5NEpfaVhoZmt6d1JOa2xrMUNoLW1xZTYxV2lIblBqU0k?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+    },
+    {
+      "id": "auto-2026-12-20-soldier-promoted-over-galamsey-bribe-gives-gh-10-000-to-gaf-",
+      "date": "2026-12-20",
+      "category": "forest",
+      "title": "Soldier promoted over galamsey bribe gives GH¢10,000 to GAF Special Needs Centre",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Soldier promoted over galamsey bribe gives GH¢10,000 to GAF Special Needs Centre 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HbG9xYUY0RVhRQXNWNFRrbnN3X1hLMFF6UEZkRndEMVBmaDk3ZElZMGRhRGo1ekd3R0RQTXdhS2VKYWl3cmFyWUFldmVWbkhnam5VREE3dlhaaFliaFpzdXZKQmY0ckE0Ml9KV0JsMnNvMktqVlhiclBmMGxWZw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMifkFVX3lxTE9HbG9xYUY0RVhRQXNWNFRrbnN3X1hLMFF6UEZkRndEMVBmaDk3ZElZMGRhRGo1ekd3R0RQTXdhS2VKYWl3cmFyWUFldmVWbkhnam5VREE3dlhaaFliaFpzdXZKQmY0ckE0Ml9KV0JsMnNvMktqVlhiclBmMGxWZw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+    },
+    {
+      "id": "auto-2026-12-20-chairman-wontumi-npp-executives-donate-food-and-medical-supp",
+      "date": "2026-12-20",
+      "category": "prosecution",
+      "title": "Chairman Wontumi, NPP executives donate food and medical supplies to Sekondi Central Prison",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Former Ashanti Regional Chairman of the New Patriotic Party Bernard Antwi Boasiako, popularly known as Chairman Wontumi, together with the Western Regional Chairman of the party, Ignatius Kwasi Afrifa, and other party executives, has donated food items and medical supplies to Sekondi Central Prison to support the welfare and healthcare needs of inmates. The donation announced by the Ghana Prisons Service on Facebook ",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/chairman-wontumi-npp-executives-donate-food-and-medical-supplies-to-sekondi-central-prison.html",
       "via": "rss",
       "verified": false,
       "thread": "t-arr-2025-04-18-samreboi"
@@ -262,7 +322,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/news/politics/wontumi-forest-reserve/2026/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-12-18-from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-",
@@ -740,7 +800,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/court-to-rule-on-chairman-wontumis-no-case-submission-in-forest-reserve-mining-trial-on-january-20/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-12-17-court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-ill",
@@ -760,7 +820,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-illegal-mining-case.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-12-17-parliament-to-summon-attorney-general-eoco-over-delay-in-yam",
@@ -3443,7 +3503,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/kade-npp-urges-nana-boadi-to-advise-mahama-on-galamsey-unemployment-instead-of-attacking-bawumia/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-12-08-naimos-officers-to-wear-id-badges-body-cameras-over-imperson",
@@ -3522,7 +3582,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2NFYkduSmxLMEYtS2JfNzVMUmVpcFhZLXZfdjFGbm04aWxzUTZuQkg3VzdQZGtvdFZCWEpFeF9lc1AyejR4RnZWLW95Wm5HQXExOTMwaXlZWmpYLVRvdEk2YV84bjJiNkVnMVBoU21YMG0zcVR0ZDE3ZHVlWkdSeWRSNWV1RXZmVUd5UmlRaXc1ejJnTzRPWm9mazBmMWRhLTZMbzZ1aHFXZmhUNWhNWmprWHBYR1pVSnh4bUxRMUtnbGdRVUpxWFJnaXFkQ0tvd0E?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-12-08-ghana-arrests-eight-for-illegal-gold-mining-in-a-research-pl",
@@ -10686,7 +10746,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/prosecution-closes-case-against-wontumi-court-sets-december-17-deadline-for-defence/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-11-18-wontumi-s-lawyer-to-appeal-high-court-s-refusal-to-release-p",
@@ -10726,7 +10786,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/wontumi-loses-application-seeking-details-of-former-managers-deal-with-prosecution/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-11-18-forestry-commission-grants-gomoa-eco-park-permit-to-begin-pr",
@@ -11268,7 +11328,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-court-dismisses-wontumis-bail-application-pending-appeal.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-11-17-galamsey-fight-by-naimos-will-not-be-sacrificed-on-the-altar",
@@ -16554,7 +16614,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/mahamas-silence-on-obuasi-shts-other-national-matters-very-loud-nana-b/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-11-04-galamsey-fight-naimos-to-receive-gh-200-million-in-2027-budg",
@@ -19618,7 +19678,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/akufo-addo-government-fought-anti-galamsey-campaigners-not-illegal-mining-sammy-gyamfi/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-10-30-galamsey-fight-will-fail-without-mindset-change-young-dee-gr",
@@ -19679,7 +19739,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/there-was-no-fight-against-galamsey-under-akufo-addo-govt-sammy-gyamfi/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-10-30-galamsey-dadieso-chiefs-call-for-permanent-naimos-presence-o",
@@ -19781,7 +19841,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipwFBVV95cUxPQnFFUUZrXzJQSE83YUQ2bHBYRmdEMmFsUlJERGZtTnd3bUdGTGdUYW1ObGVqRThudmcwZnBjSXRMdFhncVVLN2lVZHRLVVhrRWdTRGJzUTIxeU10TEp4SE9PWk90d2tTNXd5aWxpb1c4QU5sSFlYTHJ5c01aZU9xTG9CYmxHNVZnTkFoVXdneUFoTHR2Rm9fT01qUG02a2UxUkhSdGxLMA?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-10-30-ghana-launches-pig-farming-initiative-to-help-galamsey-find-",
@@ -20155,7 +20215,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWpHWXFnT2hvRWJRR0JybWlGb2h3aDBUclRMOTEzeGdKbm5xRnE0ZW9LNXQweXpNT1A2MG4ta0pTZ2NYZjRmZU5vQlRBS2NTb2Q1YXZLOUJuUEg4SWFyRFZFRzRSQ1NIRmFXVDhWVnJha3pTTnhrY3Z5ZDMteGNFZ0x1c0hKWXM5SktGM1RPMlA3ZTRKN3ZzamJ5VEFad2ZvNWI1V1hTcEx1X2dQeGNndGVpNGxvc1Z5X1dpd2Rn?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-10-30-ghana-4-arrested-in-abesua-bridge-galamsey-collapse-probe",
@@ -21469,7 +21529,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxb1BDVUFCZUV2SjNqSVhhbklFMlV5TG5VcmliTE9wazJDWm0wQ29kUnB0czhXWFJaNjZza0hfRlBvalBTUUdOMHFjSlJ4RVJMWEU2OVl4WUtzSWNoR3JN0gFcQVVfeXFMTzFoZ0tEbnp1Z291UUxUcHFNdjJ6bGVJTGExeW5GbnVtbTBqa2FXVUpuWmhGWTZkdHRXSnVCTzRLQWloNlpCQVFiS3VES29Wb1k4NkNWUmlmald2c1Q?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-27-galamsey-will-persist-if-financiers-go-untouched-security-an",
@@ -21587,7 +21647,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/state-closes-case-against-wontumi-two-others-over-alleged-illegal-mining-in-tano-nimire-forest/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-27-prosecution-closes-case-against-wontumi-two-others-in-tano-n",
@@ -21607,7 +21667,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/prosecution-closes-case-against-wontumi-two-others-in-tano-nimire-illegal-mining-trial/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-27-armah-kofi-buah-government-will-not-back-down-on-galamsey-fi",
@@ -21807,7 +21867,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/news/state-closes-case-against-akonta-mining-in-illegal-mining-trial/2026/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-27-galamsey-fight-must-address-unemployment-opong-fosu",
@@ -22361,7 +22421,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/wontumi-is-a-critical-culprit-in-tano-nimiri-illegal-mining-case-police-investigator/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-26-miif-forestry-commission-partner-to-reafforest-subri-forest-",
@@ -26455,7 +26515,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-10-16T11:18:47.062Z",
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-16-shs-students-involved-in-galamsey-president-mahama-worried-r",
@@ -27221,7 +27281,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-10-15T21:25:14.203Z",
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-15-gov-t-launches-rcomsdep-in-ahanta-west-and-mpohor-fiase",
@@ -38636,8 +38696,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/supporting-small-scale-miners-to-become-medium-scale-miners-key-to-tackling-galamsey-menace-bawumia/",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "verified": false
     },
     {
       "id": "auto-2026-08-28-bawumia-discusses-reforms-to-promote-responsible-mining-with",
@@ -39199,7 +39258,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/no-plea-deal-for-wontumi-exim-bank-trial-to-proceed.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-08-27-zanetor-agyeman-rawlings-pledges-inter-ministerial-coordinat",
@@ -40250,8 +40309,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/npp-alleges-goldbod-gold-purchases-could-be-fuelling-galamsey/",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "verified": false
     },
     {
       "id": "auto-2026-08-25-land-surveyors-tasked-to-imbibe-technology-for-effective-lan",
@@ -44150,8 +44208,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-will-be-a-key-issue-for-npps-2028-campaign-annoh-dompreh/",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "verified": false
     },
     {
       "id": "auto-2026-08-15-0ur-water-bodies-in-eastern-region-are-gone-annoh-dompreh-na",
