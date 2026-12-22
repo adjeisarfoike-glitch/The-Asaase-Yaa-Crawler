@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T13:59:01.774Z",
+  "updated": "2026-12-22T23:03:51.402Z",
   "counts": {
-    "total": 2536,
+    "total": 2546,
     "verified": 28,
-    "automated": 2508,
+    "automated": 2518,
     "earliest": "2024-07-01",
     "latest": "2026-12-22"
   },
@@ -349,6 +349,184 @@
       "thread": "t-fc-2026-03-04-military-withdrawal"
     },
     {
+      "id": "auto-2026-12-22-only-28-out-of-722-galamsey-suspects-prosecuted-in-2026-fore",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "Only 28 out of 722 galamsey suspects prosecuted in 2026 – Forestry Commission",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Only 28 out of 722 galamsey suspects prosecuted in 2026 – Forestry Commission Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVAwQnU0cW1lXzh5WDN1eDVJRC14QmJXcGxTdHpiTllLandHMDhoSkdxVElRLTBxdG5pS2x0NHNPWTRFZ1U2NnNodjIxZFJ1NFZ3MGxTY3h0MFR0M0o0UjN1bGJ2bHVaUTBQOHdMUFcwak1QUmItYjZvNVlxR04zdG1nQ3NIdEVvNkJuWnFHc0V1NDlNV1gzc9IBlwFBVV95cUxOOHFteDBwekFSUHBpNkVzcTJ6d3lrc1pXUUlfSEExTDNwZVJIREJOVG9SUTdsWUMzTktacTU5anNkRjJNbHdIWTNzWTZJWUJaYWJrd1NHeW5zMEl5cXM1djhOc3ZCWmFVUnd0VXkta3ljUjF5RWNOSU5nNzg5V1J2V1NoZER5WEhGSmZreTFQdXBSck0yRlVj?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVAwQnU0cW1lXzh5WDN1eDVJRC14QmJXcGxTdHpiTllLandHMDhoSkdxVElRLTBxdG5pS2x0NHNPWTRFZ1U2NnNodjIxZFJ1NFZ3MGxTY3h0MFR0M0o0UjN1bGJ2bHVaUTBQOHdMUFcwak1QUmItYjZvNVlxR04zdG1nQ3NIdEVvNkJuWnFHc0V1NDlNV1gzc9IBlwFBVV95cUxOOHFteDBwekFSUHBpNkVzcTJ6d3lrc1pXUUlfSEExTDNwZVJIREJOVG9SUTdsWUMzTktacTU5anNkRjJNbHdIWTNzWTZJWUJaYWJrd1NHeW5zMEl5cXM1djhOc3ZCWmFVUnd0VXkta3ljUjF5RWNOSU5nNzg5V1J2V1NoZER5WEhGSmZreTFQdXBSck0yRlVj?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-13-galamsey-crackdown-26-suspects-arrested-across-10-sites-in-m"
+    },
+    {
+      "id": "auto-2026-12-22-james-agalga-warns-politicians-involved-in-galamsey-after-wo",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "James Agalga Warns Politicians Involved in Galamsey After Wontumi Conviction",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "James Agalga Warns Politicians Involved in Galamsey After Wontumi Conviction Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hX3A2anV1MGFpVXBWa05CZ0dXM2RkNkpUZEZUcHItc0tyYW1DaWdTc0ZoTWtNQWNad0Fud3REeE9CcWFkQVJzYjBQWVBiR2ptcXRTUThqeFRMTDc5MkdnUW13Z9IBXEFVX3lxTE05VWx5cS1wQmxGMDVzQm00cGNPaWRxMElEVUNIa2hFZWxqN2gtYWlrU2Y4OFBiXy1EbjZMUXZ6N1MtTHhQVWpleXI0ZGRKLWJRSzlfWmdscUdWRWxz?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hX3A2anV1MGFpVXBWa05CZ0dXM2RkNkpUZEZUcHItc0tyYW1DaWdTc0ZoTWtNQWNad0Fud3REeE9CcWFkQVJzYjBQWVBiR2ptcXRTUThqeFRMTDc5MkdnUW13Z9IBXEFVX3lxTE05VWx5cS1wQmxGMDVzQm00cGNPaWRxMElEVUNIa2hFZWxqN2gtYWlrU2Y4OFBiXy1EbjZMUXZ6N1MtTHhQVWpleXI0ZGRKLWJRSzlfWmdscUdWRWxz?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-23-ghana-should-regulate-galamsey-not-fight-it-campaigner-says"
+    },
+    {
+      "id": "auto-2026-12-22-npp-issues-seven-demands-to-mahama-government-on-cocoa-galam",
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "NPP Issues Seven Demands to Mahama Government on Cocoa, Galamsey, Economy and Jobs",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NPP Issues Seven Demands to Mahama Government on Cocoa, Galamsey, Economy and Jobs Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5adENHMzFDallfbEdmaTFUWmV3Q2ZJM3Z2SkZpWTkyMDVZT0lYalhRbEtwQ2MtMWtWWDRBcDIzUGVxQlU3TVRXTmhlRi1FNU5FLUdKTkJVclBDUGVCRGMw0gFcQVVfeXFMTjVLN0JVTVZIalk5YlI4cDIwa3ZJMTl2a3VWYlZGNlB6TGkwZ3BMeFlGVDl2SmNQTlJLNmh0NHFfRWZMSWxQVlpfLUl1TElfWHBFVW1WZjZ5bkZaX3g?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTE5adENHMzFDallfbEdmaTFUWmV3Q2ZJM3Z2SkZpWTkyMDVZT0lYalhRbEtwQ2MtMWtWWDRBcDIzUGVxQlU3TVRXTmhlRi1FNU5FLUdKTkJVclBDUGVCRGMw0gFcQVVfeXFMTjVLN0JVTVZIalk5YlI4cDIwa3ZJMTl2a3VWYlZGNlB6TGkwZ3BMeFlGVDl2SmNQTlJLNmh0NHFfRWZMSWxQVlpfLUl1TElfWHBFVW1WZjZ5bkZaX3g?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-30-the-oda-mce-is-taxing-galamsey-aaron-asiedu-antwi"
+    },
+    {
+      "id": "auto-2026-12-22-npp-demand-accountability-over-galamsey-cocoa-arrears-goldbo",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "NPP demand accountability over galamsey, cocoa arrears & GoldBod operations",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NPP demand accountability over galamsey, cocoa arrears & GoldBod operations Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UUldVdUdJV0ZlQWh1cjl1T0VydFNEMkJUR2Uzd1FCaFppYVVjaG5hVHRRcDZUZ0FlUDFCa0toYXV1OW9VTG5lVWtlMlNMZmpFbjhJV2plbEVkc3NxN09YdXIyNHbSAVxBVV95cUxQdEFMS1hwLWdvT2RlOGZMYmZya2VPa3FiR09saFE0cnVabzRXcEp2RnFlVjlpeC1kYzBYQ2VSdXFlQ05hMkhLWF9FNTBBX3AzakNoYTdKMlB1VTBYcQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UUldVdUdJV0ZlQWh1cjl1T0VydFNEMkJUR2Uzd1FCaFppYVVjaG5hVHRRcDZUZ0FlUDFCa0toYXV1OW9VTG5lVWtlMlNMZmpFbjhJV2plbEVkc3NxN09YdXIyNHbSAVxBVV95cUxQdEFMS1hwLWdvT2RlOGZMYmZya2VPa3FiR09saFE0cnVabzRXcEp2RnFlVjlpeC1kYzBYQ2VSdXFlQ05hMkhLWF9FNTBBX3AzakNoYTdKMlB1VTBYcQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-galamsey-fight-forestry-commission-calls-for-more-personnel-",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "Galamsey Fight: Forestry Commission Calls for More Personnel to Protect Forests | Ghana News",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey Fight: Forestry Commission Calls for More Personnel to Protect Forests | Ghana News Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12V0ppakxuMEplS3JoU3JVbF9qbHh3T0UzYXBNNVNIY3E1dHZjVmVQXzRGYmcwSW43R2c1VzdnVlBQd01rVU1EbzhyWHNzZkVGS1hiNnJDSnZtSFlVM05nTGxSONIBXEFVX3lxTE0xTF82Nk8tSmlTLWlGNzZhSksyQ3lCWHpoQmxtdkFsd05UYjRKeElRVGtlUVVlWFhmdU9RUDNQMjctalV4akk5SHgxcVdqWjNvRi1EYk5WNG9lYmpp?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE12V0ppakxuMEplS3JoU3JVbF9qbHh3T0UzYXBNNVNIY3E1dHZjVmVQXzRGYmcwSW43R2c1VzdnVlBQd01rVU1EbzhyWHNzZkVGS1hiNnJDSnZtSFlVM05nTGxSONIBXEFVX3lxTE0xTF82Nk8tSmlTLWlGNzZhSksyQ3lCWHpoQmxtdkFsd05UYjRKeElRVGtlUVVlWFhmdU9RUDNQMjctalV4akk5SHgxcVdqWjNvRi1EYk5WNG9lYmpp?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2026-03-25-naimos-quarterly"
+    },
+    {
+      "id": "auto-2026-12-22-forestry-commission-highlights-forest-protection-efforts-gal",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "Forestry Commission Highlights Forest Protection Efforts, Galamsey Prosecution Delays | Ghana News",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Forestry Commission Highlights Forest Protection Efforts, Galamsey Prosecution Delays | Ghana News Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sR2dGVlo4Y3c0Z2VqdDFNZ1hlMXQzOWxWRlA1MVhsRHRfZVZZcUFmcHFxdXpGSnlianU3V2IzaDUxS2tvOW94UFJDaEYxc3ZBU1dsbWdMdW15OTRLYmJ4WnRrMNIBXEFVX3lxTE5QUkJseDc0QkRiV1FDNjBKaFZUUlkxWU5PcWVLbFpERmNhNHZuQ1lreUdKZnNia2FMYjk5ckcydXdTN3F0SUt6X3FTRWFMY2ZJMWlOcjZCSDRKVGdz?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sR2dGVlo4Y3c0Z2VqdDFNZ1hlMXQzOWxWRlA1MVhsRHRfZVZZcUFmcHFxdXpGSnlianU3V2IzaDUxS2tvOW94UFJDaEYxc3ZBU1dsbWdMdW15OTRLYmJ4WnRrMNIBXEFVX3lxTE5QUkJseDc0QkRiV1FDNjBKaFZUUlkxWU5PcWVLbFpERmNhNHZuQ1lreUdKZnNia2FMYjk5ckcydXdTN3F0SUt6X3FTRWFMY2ZJMWlOcjZCSDRKVGdz?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+    },
+    {
+      "id": "auto-2026-12-22-mahama-s-galamsey-measures-are-not-working-john-boadu",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "Mahama's Galamsey Measures Are Not Working - John Boadu",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Mahama's Galamsey Measures Are Not Working - John Boadu MyNewsGh",
+      "metrics": {},
+      "source": {
+        "name": "MyNewsGh",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUndqSjhlbm81WXVOMWtaNzU2UlU3dk5aTUF6ekEwU09Za1Y0NUQ1SUF5NEp2eElleFJSeEo2blRQMVVnWmFOU0w1MXFDc05LdFNZZVJIQ2dNUGdQT1E3ZU80UEotX1BJRWx0UlZfZ3BlcTdhaDktQTRkSGNoU0pFNWk3Ulk?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxOUndqSjhlbm81WXVOMWtaNzU2UlU3dk5aTUF6ekEwU09Za1Y0NUQ1SUF5NEp2eElleFJSeEo2blRQMVVnWmFOU0w1MXFDc05LdFNZZVJIQ2dNUGdQT1E3ZU80UEotX1BJRWx0UlZfZ3BlcTdhaDktQTRkSGNoU0pFNWk3Ulk?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+    },
+    {
+      "id": "auto-2026-12-22-npp-presents-seven-demands-to-mahama-vows-to-track-governmen",
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "NPP presents seven demands to Mahama, vows to track government’s response",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The New Patriotic Party (NPP) has presented seven demands to President John Mahama, covering cocoa payments, illegal mining, the cocaine trade, job creation and the cost of living, among other issues.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/npp-presents-seven-demands-to-mahama-vows-to-track-governments-response/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/npp-presents-seven-demands-to-mahama-vows-to-track-governments-response/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-high-court-dismisses-minerals-commission-a-g-s-objection-in-",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "High Court dismisses Minerals Commission, A-G’s objection in Northern Ashanti Mines case",
+      "place": "Ashanti Region",
+      "region": "Ashanti",
+      "lat": 6.69,
+      "lon": -1.62,
+      "summary": "The High Court in Accra has dismissed a preliminary legal objection raised by the Attorney-General and the Minerals Commission in the Northern Ashanti Mines Limited case. The court on Tuesday (December 22, 2026) ordered the Minerals Commission and the Attorney to file their substantive defences in the case which is related to the takeover of the mine in Konongo in the Ashanti Region. At the previous sitting on Decemb",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/high-court-dismisses-minerals-commission-a-gs-objection-in-northern-ashanti-mines-case.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/high-court-dismisses-minerals-commission-a-gs-objection-in-northern-ashanti-mines-case.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
+    },
+    {
       "id": "auto-2026-12-21-mahama-s-catastrophic-failure-on-galamsey",
       "date": "2026-12-21",
       "category": "forest",
@@ -579,7 +757,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkphTlAydEhaYldTZDVHSTJmM0tlYnkzLVpTeWZYLXI5T2pOLXZhcUFaZE9fMmY5TEZGV1hnbG1NVUhwUzZxZUt5S09veUE4VlJ2c2lOWHVzZlFUTk43cHctQ2FfOU1nZWRPZlRFOHNUTHd6a2RWUWQweU5rbzYyUmZIeF90UkFGRGE0SlE0VW5senp3QXVYbGlta1JHaUQ1TlRZSXZTeXliTDQ4bmpQRmN4Yng1QXZRb1k5UjY4Z2lWNTFXdEgzV2luN21xVjZWWlNzX0hoWnZsekhPdG5fR2VrNXQ?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-21-galamsey-persists-because-of-political-entanglements-and-gov"
     },
     {
       "id": "auto-2026-12-21-zongo-communities-urged-to-join-fight-against-galamsey",
@@ -642,6 +821,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-21-wontumi-s-conviction-a-warning-to-politicians-involved-in-ga"
+    },
+    {
+      "id": "auto-2026-12-21-dr-anthony-aubynn-blames-political-entanglements-for-persist",
+      "date": "2026-12-21",
+      "category": "policy",
+      "title": "Dr Anthony Aubynn blames political entanglements for persistent galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Dr Anthony Aubynn blames political entanglements for persistent galamsey GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcWduMFdBVWRESDVqZmdJVnFRY1lERXRZdDNJclNwRzdHT1kzTG80VkVYVVRxaDctZGdwcWJTeVdVVlczN2JhLU9Vd245eGtncnBqSVM0cDJ3NlhnVmNqdU81dk14SVNxN0kycGI5XzFuZlcxNDFpenRXWkNvblZZZmNTTXQ4OHJkeVNyQkQtSUdvNTdkRVpsa0RWVU5XMy1jR0NNeHhrTTFwYi05OTVmUjUwc0ppeXJRc0tPaFUxTGd6V3duZkdrV1dTWQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiywFBVV95cUxQcWduMFdBVWRESDVqZmdJVnFRY1lERXRZdDNJclNwRzdHT1kzTG80VkVYVVRxaDctZGdwcWJTeVdVVlczN2JhLU9Vd245eGtncnBqSVM0cDJ3NlhnVmNqdU81dk14SVNxN0kycGI5XzFuZlcxNDFpenRXWkNvblZZZmNTTXQ4OHJkeVNyQkQtSUdvNTdkRVpsa0RWVU5XMy1jR0NNeHhrTTFwYi05OTVmUjUwc0ppeXJRc0tPaFUxTGd6V3duZkdrV1dTWQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-21-galamsey-persists-because-of-political-entanglements-and-gov"
     },
     {
       "id": "auto-2026-12-20-palgrave-boakye-danquah-questions-alleged-galamsey-at-wontum",
@@ -9663,8 +9862,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiywFBVV95cUxNYi1WZW96b3NvSUNtelJ0blNTaXdGdWFLemxGZTJhOFJidFFnaXVZMmZldkxod3dYUHphTkEzSHhFbTNzMDl4bFp2MWl4QWVxUnFrZy1CNy1jRUY4WjZkZmhMRzlMNkRDX1VPQjM0QzYxVUdZVHBuZW4zT2UxN0puajM3Y044cHM3c1NENXFIblFfVmpNTlJfSTRiR3o4cTRYQkwwQmRDNGJLODlvLTV1cEVBTUtXZmttVkVGbk5FY2oyMi1fYjFtZTJ0VQ?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-24T22:24:24.224Z",
-      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
+      "archivedAt": "2026-11-24T22:24:24.224Z"
     },
     {
       "id": "auto-2026-11-24-water-safety-protect-tano-river-from-galamsey-now-to-safegua",
@@ -11757,7 +11955,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTVzSmd6NGdPZkZyOHpFVjhabFRXa3dPZ056NVlLLWZEYkR6T3BIMFF4Q3hSQVpUWnBPaXQ5czRwTVA4NGhCSWI0NEVtbW1HUEc2YlB1eDRENS1aQXllbzcycGFCd09jQ0VCUUtKamxvTzdkdzBQM3V4c2pVQk9NOHJXVzRGVUFxSWVFUUswVWF2T3VF0gGTAUFVX3lxTE5qNGpUU3Nzd1ZBZnhrMldOdjl3RElVQXo5Y0kyZkk4R08wSU5tbW1IeHRqX25yampKby1VMlRDZlFHSkwxV3dhM002UDg3cHhyazVjRmxqRXdvYWYxcDhkYXM0Zkl5cTlZUEwwUDd1b0tkbWdWa014cXUwNDVJOFlvUmcxNGVGNWJYWDlvcGxpbmhtSQ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-18-galamsey-fight-cannot-be-won-in-two-years-sukparu"
+      "thread": "t-auto-2026-08-22-why-has-government-not-declared-a-state-of-emergency-on-gala"
     },
     {
       "id": "auto-2026-11-17-erastus-asare-donkor-denies-taking-bribes-to-kill-galamsey-s",
@@ -32286,7 +32484,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-09-26T11:21:44.536Z",
-      "thread": "t-auto-2026-08-18-galamsey-fight-cannot-be-won-in-two-years-sukparu"
+      "thread": "t-auto-2026-08-22-why-has-government-not-declared-a-state-of-emergency-on-gala"
     },
     {
       "id": "auto-2026-09-26-i-never-said-i-will-declare-a-state-of-emergency-mahama-on-g",
@@ -38381,7 +38579,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE01b016M21Hc0ZvS0NncXJrQzJjVG9saHpTVS1VdEVwazRYR2FJSGJ5Ukp5bS1DY0RGcVYyZFNpX0NWZTVCb1ZBREVLSXd3blBZeURyYXNyYlhUTmhTRGJWbzF3Z9IBXEFVX3lxTE1xZFFmbXE5RVhzR3JJZWRId0J2N3I0OWxkN2RCTXlNNVk1R0dXTm5oNTdjel9jWHBqNnB0cnhtWC1rRFVfVE5rZkFMSGhnUmJLOEtzcFBLTjFoVzZz?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-18-galamsey-fight-cannot-be-won-in-two-years-sukparu"
+      "thread": "t-auto-2026-08-22-why-has-government-not-declared-a-state-of-emergency-on-gala"
     },
     {
       "id": "auto-2026-09-01-galamsey-fight-failing-due-to-politics-official-warns",
