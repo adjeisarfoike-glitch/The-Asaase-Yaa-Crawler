@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T15:10:35.355Z",
+  "updated": "2026-12-22T00:34:05.702Z",
   "counts": {
-    "total": 2507,
+    "total": 2517,
     "verified": 28,
-    "automated": 2479,
+    "automated": 2489,
     "earliest": "2024-07-01",
     "latest": "2026-12-21"
   },
@@ -86,6 +86,202 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-13-govt-urged-to-protect-white-volta-for-water-security-livelih"
+    },
+    {
+      "id": "auto-2026-12-21-our-chiefs-galamsey",
+      "date": "2026-12-21",
+      "category": "forest",
+      "title": "Our Chiefs, Galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Our Chiefs, Galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yU2dpMGFVdmR4QjBZaXdlYTdDQ2hJRVlBRUpvM3ZzeWx0b2lTcWd4aExtZHlQWUx3aVRHRnM3N1Z2TWlDTlFOMkdiMkRhbjJseGxyWEQzZnhJbFJGUWtKOFVYT3d3bng0Sk5ncHpaUXhXdzDSAXJBVV95cUxOd1J4bU9TNGVPS3FxNDZUWUR1a1pzaEphMDRlemxUd3ZibkN2MlRHdEFvNFRaQ0NHdlhRWnFSU0c4dnRvR3ZsUHcwcmdEeGY2MlJnZjhpQ0xPSS0zdjBxLUJHU1hGNmhuRUFxaFc2eHBtNlE?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMic0FVX3lxTE5yU2dpMGFVdmR4QjBZaXdlYTdDQ2hJRVlBRUpvM3ZzeWx0b2lTcWd4aExtZHlQWUx3aVRHRnM3N1Z2TWlDTlFOMkdiMkRhbjJseGxyWEQzZnhJbFJGUWtKOFVYT3d3bng0Sk5ncHpaUXhXdzDSAXJBVV95cUxOd1J4bU9TNGVPS3FxNDZUWUR1a1pzaEphMDRlemxUd3ZibkN2MlRHdEFvNFRaQ0NHdlhRWnFSU0c4dnRvR3ZsUHcwcmdEeGY2MlJnZjhpQ0xPSS0zdjBxLUJHU1hGNmhuRUFxaFc2eHBtNlE?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-21-mahama-s-catastrophic-failure-on-galamsey-musah-superior-wri",
+      "date": "2026-12-21",
+      "category": "forest",
+      "title": "Mahama’s catastrophic failure on galamsey – Musah Superior writes",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Mahama’s catastrophic failure on galamsey – Musah Superior writes CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSERaS3ZnQ1pDcElWeElnZktqYzh3Qy1lOUpUSExyZ3pFLW9CQmxWVGpLSFEyNmdMR1pwb0lSMUZlTEQyam9PVndVOEVobU1raTZMY29iQ1h5dFg5NGRJbFc4NlREdXVYbm5qN2I2RC1QM3E1NGszVlc2bUlPazg1Xy0zaEQ5cVRiRmRITTJYbzdHZEoyMTBzaU1yeEVmSFpmcEE?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiogFBVV95cUxNSERaS3ZnQ1pDcElWeElnZktqYzh3Qy1lOUpUSExyZ3pFLW9CQmxWVGpLSFEyNmdMR1pwb0lSMUZlTEQyam9PVndVOEVobU1raTZMY29iQ1h5dFg5NGRJbFc4NlREdXVYbm5qN2I2RC1QM3E1NGszVlc2bUlPazg1Xy0zaEQ5cVRiRmRITTJYbzdHZEoyMTBzaU1yeEVmSFpmcEE?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-21-pupils-in-assin-north-vow-to-end-galamsey-through-house-to-h",
+      "date": "2026-12-21",
+      "category": "forest",
+      "title": "Pupils in Assin North vow to end galamsey through house-to-house drive",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Pupils in Assin North vow to end galamsey through house-to-house drive Ghana News Agency",
+      "metrics": {},
+      "source": {
+        "name": "Ghana News Agency",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0lfeEdiY2MwTzRNVHRReVlSZ21KVnNrTEpGbElqTTJKRUtjMFR2MGlNRGhSYVJHamdYNlNCZFE4OWpTQkJFODdLbVZ5V19zTnZJRVEwU2ktcG5ldU13S0YwV2NLVUhjMVAxN0pXZnRMcHVvNVdjcjBqR25LVW9hc3BLWkMyNFlkT1oxWUEyNWwwMjVfU0pJLTFsaWxSR28?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0lfeEdiY2MwTzRNVHRReVlSZ21KVnNrTEpGbElqTTJKRUtjMFR2MGlNRGhSYVJHamdYNlNCZFE4OWpTQkJFODdLbVZ5V19zTnZJRVEwU2ktcG5ldU13S0YwV2NLVUhjMVAxN0pXZnRMcHVvNVdjcjBqR25LVW9hc3BLWkMyNFlkT1oxWUEyNWwwMjVfU0pJLTFsaWxSR28?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-21-korle-bu-lab-services-shut-down-amid-dispute-galamsey-threat",
+      "date": "2026-12-21",
+      "category": "water",
+      "title": "Korle Bu Lab Services Shut Down Amid Dispute; Galamsey Threaten Sekyere Hemang Water Treatment Plant",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Korle Bu Lab Services Shut Down Amid Dispute; Galamsey Threaten Sekyere Hemang Water Treatment Plant Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oQjlnWmtfcTFTWmxoMmxINFNnanVpaksxOFMtVTY0N1pSZ1YxbDZQWTk2VU9KaElzNWprdTVIWUJtVUVQSjNqbHhOUVhFdzVweU9sUnZFUHhyWTJWeVU5dGN3clDSAVxBVV95cUxOazdUTTF4SGNybG9WcG1uaUxGczN3NWYtSVBzeDhCZXBhdkp6dmdWcTR3Rk5Ea0hIODRyUEVMclFjSHlyN2VaQXptaGlqZzV6TlhDYVU5WXdueEtrUQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oQjlnWmtfcTFTWmxoMmxINFNnanVpaksxOFMtVTY0N1pSZ1YxbDZQWTk2VU9KaElzNWprdTVIWUJtVUVQSjNqbHhOUVhFdzVweU9sUnZFUHhyWTJWeVU5dGN3clDSAVxBVV95cUxOazdUTTF4SGNybG9WcG1uaUxGczN3NWYtSVBzeDhCZXBhdkp6dmdWcTR3Rk5Ea0hIODRyUEVMclFjSHlyN2VaQXptaGlqZzV6TlhDYVU5WXdueEtrUQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-13-govt-urged-to-protect-white-volta-for-water-security-livelih"
+    },
+    {
+      "id": "auto-2026-12-21-zongo-against-galamsey-lands-ministry-engages-zongo-chiefs-i",
+      "date": "2026-12-21",
+      "category": "policy",
+      "title": "Zongo against galamsey: Lands Ministry engages Zongo chiefs in fight against illegal mining menace",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Zongo against galamsey: Lands Ministry engages Zongo chiefs in fight against illegal mining menace Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84VzdreUxqbTQ1SnVvOUljaEh2clpxYldXRWdMdEE0WVJXNk4tb2xMNXpZVU9KeGkzb0RGRE1GWjhqTy03VVRkMzFTYnluVGlialRMLUpySlBZTW0tY3FCUW5QSFLSAVxBVV95cUxPRmdKNExiVmtSQ1Z2RzRjajlqaGNRN0dnMU5ObGpCbWxSWVB3R2xoTU5NYjhvdlN2bC1xM1FSWUtKT2czUlpaa0kzcG5Xdlp3V2g5WWFpMl9LVmFiUw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE84VzdreUxqbTQ1SnVvOUljaEh2clpxYldXRWdMdEE0WVJXNk4tb2xMNXpZVU9KeGkzb0RGRE1GWjhqTy03VVRkMzFTYnluVGlialRMLUpySlBZTW0tY3FCUW5QSFLSAVxBVV95cUxPRmdKNExiVmtSQ1Z2RzRjajlqaGNRN0dnMU5ObGpCbWxSWVB3R2xoTU5NYjhvdlN2bC1xM1FSWUtKT2czUlpaa0kzcG5Xdlp3V2g5WWFpMl9LVmFiUw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-21-the-wounds-of-galamsey-the-crisis-origins-consequences-and-t",
+      "date": "2026-12-21",
+      "category": "forest",
+      "title": "The wounds of Galamsey: The crisis, origins, consequences and the fight for a sustainable future.",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The wounds of Galamsey: The crisis, origins, consequences and the fight for a sustainable future. Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44VlRZZDVnQmZ0QUJiakNmS2xGQzRnckp5bTBJUEk4WXNvbW8xdHBuRW53NXFUaTh0aFF4ZE9fS1plTVp0QlZvOUNuV2pINUtUS2s5NnJucU40bDBYdTFOel9jR2vSAVxBVV95cUxOWVA4Zm9Ia2UwNnpDXzNHcWdOenhJdk9NRUZodWhJbGNlbG1TTmxGdnFfUk8ycW5CQ2k4WVVueXRXcFhjWDVlYTJpNHFJaDQ2QWVYSXZGMzlYNFM0eg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE44VlRZZDVnQmZ0QUJiakNmS2xGQzRnckp5bTBJUEk4WXNvbW8xdHBuRW53NXFUaTh0aFF4ZE9fS1plTVp0QlZvOUNuV2pINUtUS2s5NnJucU40bDBYdTFOel9jR2vSAVxBVV95cUxOWVA4Zm9Ia2UwNnpDXzNHcWdOenhJdk9NRUZodWhJbGNlbG1TTmxGdnFfUk8ycW5CQ2k4WVVueXRXcFhjWDVlYTJpNHFJaDQ2QWVYSXZGMzlYNFM0eg?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-21-news-night-jema-explosion-death-toll-rises-to-four-galamsey-",
+      "date": "2026-12-21",
+      "category": "forest",
+      "title": "News Night: Jema Explosion Death Toll Rises to Four, Galamsey Threatens Central Region Water Supply",
+      "place": "Central Region",
+      "region": "Central",
+      "lat": 5.11,
+      "lon": -1.25,
+      "summary": "News Night: Jema Explosion Death Toll Rises to Four, Galamsey Threatens Central Region Water Supply Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Jd25YNERmcXJRNURBMzFsai01YlRoWXk4WEtGM2tJZk82U3AwNEJ0OEx3Rmd2ZjhoQnNxaVVxakdRU08xV0d5UlJzQVRneS1CUlJKS1ZCU09tSlpFNjNJVERvM3jSAVxBVV95cUxOZFJFeEFoak5MTGdlS1ZKN00zbkF4aVNLQ0p0N2haQjRFRUdkTWpiYTd1dWx5dm5GVnpnWnVZc1hSTWg5dHVVS0FKQVptcXBmTWtHRDNRcHVZMjY2Nw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Jd25YNERmcXJRNURBMzFsai01YlRoWXk4WEtGM2tJZk82U3AwNEJ0OEx3Rmd2ZjhoQnNxaVVxakdRU08xV0d5UlJzQVRneS1CUlJKS1ZCU09tSlpFNjNJVERvM3jSAVxBVV95cUxOZFJFeEFoak5MTGdlS1ZKN00zbkF4aVNLQ0p0N2haQjRFRUdkTWpiYTd1dWx5dm5GVnpnWnVZc1hSTWg5dHVVS0FKQVptcXBmTWtHRDNRcHVZMjY2Nw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-10-galamsey-atronie-residents-block-sunyani-ntrotroso-route-in-"
+    },
+    {
+      "id": "auto-2026-12-21-galamsey-persists-because-of-political-entanglements-and-gov",
+      "date": "2026-12-21",
+      "category": "policy",
+      "title": "Galamsey persists because of political entanglements and governance failures – Dr Anthony Aubynn",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey persists because of political entanglements and governance failures – Dr Anthony Aubynn GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkphTlAydEhaYldTZDVHSTJmM0tlYnkzLVpTeWZYLXI5T2pOLXZhcUFaZE9fMmY5TEZGV1hnbG1NVUhwUzZxZUt5S09veUE4VlJ2c2lOWHVzZlFUTk43cHctQ2FfOU1nZWRPZlRFOHNUTHd6a2RWUWQweU5rbzYyUmZIeF90UkFGRGE0SlE0VW5senp3QXVYbGlta1JHaUQ1TlRZSXZTeXliTDQ4bmpQRmN4Yng1QXZRb1k5UjY4Z2lWNTFXdEgzV2luN21xVjZWWlNzX0hoWnZsekhPdG5fR2VrNXQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkphTlAydEhaYldTZDVHSTJmM0tlYnkzLVpTeWZYLXI5T2pOLXZhcUFaZE9fMmY5TEZGV1hnbG1NVUhwUzZxZUt5S09veUE4VlJ2c2lOWHVzZlFUTk43cHctQ2FfOU1nZWRPZlRFOHNUTHd6a2RWUWQweU5rbzYyUmZIeF90UkFGRGE0SlE0VW5senp3QXVYbGlta1JHaUQ1TlRZSXZTeXliTDQ4bmpQRmN4Yng1QXZRb1k5UjY4Z2lWNTFXdEgzV2luN21xVjZWWlNzX0hoWnZsekhPdG5fR2VrNXQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-21-zongo-communities-urged-to-join-fight-against-galamsey",
+      "date": "2026-12-21",
+      "category": "policy",
+      "title": "Zongo communities urged to join fight against galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has called on traditional authorities, religious leaders, youth groups and opinion leaders in Zongo communities to support the fight against illegal mining. He said the protection of Ghana’s natural resources required collective efforts, stressing that community leaders had an important role to play in discouraging […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/zongo-communities-urged-to-join-fight-against-galamsey/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/zongo-communities-urged-to-join-fight-against-galamsey/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-pol-2026-07-16-half-year"
+    },
+    {
+      "id": "auto-2026-12-21-illegal-mining-destroys-8-900-hectares-of-forest-land-lands-",
+      "date": "2026-12-21",
+      "category": "forest",
+      "title": "Illegal mining destroys 8,900 hectares of forest land – Lands Minister",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Government has removed illegal miners from forest reserves across the country, but an estimated 8,900 hectares of forest land have already been lost to mining activities, Minister for Lands and Natural Resources Emmanuel Armah-Kofi Buah has disclosed. He said the scale of destruction was a major setback for Ghana’s environmental conservation efforts, warning that illegal […]",
+      "metrics": {
+        "hectares": 8900
+      },
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/illegal-mining-destroys-8900-hectares-of-forest-land-lands-minister/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/illegal-mining-destroys-8900-hectares-of-forest-land-lands-minister/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-pol-2026-07-16-half-year"
     },
     {
       "id": "auto-2026-12-20-palgrave-boakye-danquah-questions-alleged-galamsey-at-wontum",
