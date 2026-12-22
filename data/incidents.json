@@ -1,13 +1,353 @@
 {
-  "updated": "2026-12-22T00:34:05.702Z",
+  "updated": "2026-12-22T13:59:01.774Z",
   "counts": {
-    "total": 2517,
+    "total": 2536,
     "verified": 28,
-    "automated": 2489,
+    "automated": 2508,
     "earliest": "2024-07-01",
-    "latest": "2026-12-21"
+    "latest": "2026-12-22"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-22-education-pupils-galamsey-2",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "Education Pupils Galamsey 2",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Education Pupils Galamsey 2 Ghana Business News",
+      "metrics": {},
+      "source": {
+        "name": "Ghana Business News",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNGpqWXZkNUJrQTRKeHVBUEhfV0NORUZ6ZkhrbnBqbG14REpxQnJDWC1KTEtUUXU4blZqUVB3d2lYYjd0MnoxUUZJQmd3WFdWR0w2dkdVYXFNdjRJSWwzdDgyc092b1FYalp1aVY0cGpUMmNjMWVPYU1BYUx5NlZvOHZtSThDTTV6WkF4UG5uZzlpQTJCbjUwZWZKcGJ5M2pTeFc2VEp5V2Y0YUI1Smd5b21wekZ1QlpyWHJGdmM5b0ZadDRCZEtvXzE4V0RLZ1M1WjVkZmpkeFE2X2hi?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNGpqWXZkNUJrQTRKeHVBUEhfV0NORUZ6ZkhrbnBqbG14REpxQnJDWC1KTEtUUXU4blZqUVB3d2lYYjd0MnoxUUZJQmd3WFdWR0w2dkdVYXFNdjRJSWwzdDgyc092b1FYalp1aVY0cGpUMmNjMWVPYU1BYUx5NlZvOHZtSThDTTV6WkF4UG5uZzlpQTJCbjUwZWZKcGJ5M2pTeFc2VEp5V2Y0YUI1Smd5b21wekZ1QlpyWHJGdmM5b0ZadDRCZEtvXzE4V0RLZ1M1WjVkZmpkeFE2X2hi?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-james-agalga-urges-politically-connected-galamsey-operators-",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "James Agalga urges politically connected galamsey operators to use Wontumi conviction as warning",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "James Agalga urges politically connected galamsey operators to use Wontumi conviction as warning Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYjV1MHRTblJLT2tfdzZKUjgwQW9kaVR6Yld6cXNDTklyempuR3loeGxrZnRacjBaRzZTMXdsZ2ZjN3hGTHE0TC0xX3VtQUt2SXQxZXRMakpqMzItSWNmUmlkMDRNOUZScG9sNWt6b3VVbDFsTGRaY1lKVDd3TXFYNnVrYzZpUXhjV29lNFVwNnlseFNOYjFlRFQtONIBmgFBVV95cUxNUFlQQmlIaFQ5TXFFdzZNYmxRMWtjOVE2U2FKa0ZJc2NrN2lpV3ZrNlFCY0pMWDhaeVg0N1lSRGR5Z3RMdllyMmxjcThoaDNfb0JHX094a3Q5dDBySmZZZ0dzN2JCNlM1cUlORVRMTGpLMEZta21MTVp5UERVR3lCTWNxU2d3RFh6NVRsWVktMU04Zy05LU1sWXRB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimwFBVV95cUxNYjV1MHRTblJLT2tfdzZKUjgwQW9kaVR6Yld6cXNDTklyempuR3loeGxrZnRacjBaRzZTMXdsZ2ZjN3hGTHE0TC0xX3VtQUt2SXQxZXRMakpqMzItSWNmUmlkMDRNOUZScG9sNWt6b3VVbDFsTGRaY1lKVDd3TXFYNnVrYzZpUXhjV29lNFVwNnlseFNOYjFlRFQtONIBmgFBVV95cUxNUFlQQmlIaFQ5TXFFdzZNYmxRMWtjOVE2U2FKa0ZJc2NrN2lpV3ZrNlFCY0pMWDhaeVg0N1lSRGR5Z3RMdllyMmxjcThoaDNfb0JHX094a3Q5dDBySmZZZ0dzN2JCNlM1cUlORVRMTGpLMEZta21MTVp5UERVR3lCTWNxU2d3RFh6NVRsWVktMU04Zy05LU1sWXRB?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-21-wontumi-s-conviction-a-warning-to-politicians-involved-in-ga"
+    },
+    {
+      "id": "auto-2026-12-22-npp-presents-seven-demands-to-mahama-targets-cocoa-payments-",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "NPP presents seven demands to Mahama, targets cocoa payments and galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NPP presents seven demands to Mahama, targets cocoa payments and galamsey CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3c5cDgySlhJeThlckZIRW4wTEFtOTFubmlFdjhETkw3RFhZTWRRd2NpZUNmN1hrTnBXekRtdkZkUVpza3ozd0twS3gwQ2pLdlNyanVFampfQ19pbHl3V1FGYWtjV2ticHRlOUVQc2cxVGtQS2NDRE9nMXRfRUVzUjQ5OS1OMHNWM3drendLNmoxLWt2bElwNnhfVUItZ0FqYkhqYTdkUGs3ZGtzb1VR?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3c5cDgySlhJeThlckZIRW4wTEFtOTFubmlFdjhETkw3RFhZTWRRd2NpZUNmN1hrTnBXekRtdkZkUVpza3ozd0twS3gwQ2pLdlNyanVFampfQ19pbHl3V1FGYWtjV2ticHRlOUVQc2cxVGtQS2NDRE9nMXRfRUVzUjQ5OS1OMHNWM3drendLNmoxLWt2bElwNnhfVUItZ0FqYkhqYTdkUGs3ZGtzb1VR?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-ghana-lands-minister-says-forest-reserves-are-free-of-galams",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "Ghana Lands Minister Says Forest Reserves Are Free of Galamsey After 8,900-Hectare Loss",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana Lands Minister Says Forest Reserves Are Free of Galamsey After 8,900-Hectare Loss Yen News",
+      "metrics": {},
+      "source": {
+        "name": "Yen News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORm15a0NlN0VTbGNUbXhMU0lWUmVEc3JZODFOamFPSGRyQmtsSTNORzEzYjBWYWVXQnZndEppRWJ4b1NLRFJLV2pBT0lDcGxtQklJaUl3bU90d0pNUUtqXzR2eTI4aGlFMWVqb0xzRXBHUktOcnBGRmZ2aXQ3RjR2b2k0blJoNWw5bklwbmItcF9BdnB1NnFSRlFzSVJ2dGVQUmVwcg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipAFBVV95cUxORm15a0NlN0VTbGNUbXhMU0lWUmVEc3JZODFOamFPSGRyQmtsSTNORzEzYjBWYWVXQnZndEppRWJ4b1NLRFJLV2pBT0lDcGxtQklJaUl3bU90d0pNUUtqXzR2eTI4aGlFMWVqb0xzRXBHUktOcnBGRmZ2aXQ3RjR2b2k0blJoNWw5bklwbmItcF9BdnB1NnFSRlFzSVJ2dGVQUmVwcg?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-wontumi-s-conviction-should-warn-galamsey-linked-politicians",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "Wontumi's Conviction Should Warn Galamsey-Linked Politicians, Says Agalga",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Wontumi's Conviction Should Warn Galamsey-Linked Politicians, Says Agalga Yen News",
+      "metrics": {},
+      "source": {
+        "name": "Yen News",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMmRwU2dJVW1WMVhJaXNuaGtkOGYySXpwUTlJQVFQZ2lYZHNybldZaVJZM0k5YUhvZERuQU5RWlp1MGRCTDBrZ2tNQlFqT2lfRlItWWY1Q2FLdmtST0w0R2ROOXkxdFlGcko2OEh4aHN0WXRTaldmLWYzQ0JEbTNVUUJwTEdLWVJuSlFwWjN2cnVBc3AzVVVIZQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxPMmRwU2dJVW1WMVhJaXNuaGtkOGYySXpwUTlJQVFQZ2lYZHNybldZaVJZM0k5YUhvZERuQU5RWlp1MGRCTDBrZ2tNQlFqT2lfRlItWWY1Q2FLdmtST0w0R2ROOXkxdFlGcko2OEh4aHN0WXRTaldmLWYzQ0JEbTNVUUJwTEdLWVJuSlFwWjN2cnVBc3AzVVVIZQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-23-ghana-should-regulate-galamsey-not-fight-it-campaigner-says"
+    },
+    {
+      "id": "auto-2026-12-22-agalga-wontumi-s-conviction-should-warn-politicians-against-",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "Agalga: Wontumi’s conviction should warn politicians against galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Agalga: Wontumi’s conviction should warn politicians against galamsey 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0lRZ3BQU2hqVDV1Ym5QZ2NkbVlicTF3Mk83VzJYRlZIZ25aSEwyZW4temU1a0xlLUViWWhrWWRNdmxVQmtqZGJ0Q09HbUxjUEVtWHRCUHRiQ0lmUEtnRWxwdHhPM0NSQ1MzYnF1dnFYalVzandwcm9JLTNUWnI3a0gtZWVqeERETk9kTzhaWU1WUWxo?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0lRZ3BQU2hqVDV1Ym5QZ2NkbVlicTF3Mk83VzJYRlZIZ25aSEwyZW4temU1a0xlLUViWWhrWWRNdmxVQmtqZGJ0Q09HbUxjUEVtWHRCUHRiQ0lmUEtnRWxwdHhPM0NSQ1MzYnF1dnFYalVzandwcm9JLTNUWnI3a0gtZWVqeERETk9kTzhaWU1WUWxo?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-21-wontumi-s-conviction-a-warning-to-politicians-involved-in-ga"
+    },
+    {
+      "id": "auto-2026-12-22-armah-kofi-buah-says-forest-reserves-are-clear-of-galamsey-a",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "Armah-Kofi Buah says forest reserves are clear of galamsey after 8,900-hectare loss",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Armah-Kofi Buah says forest reserves are clear of galamsey after 8,900-hectare loss 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HMV9VRGNvM0ZkcW1EZ1FnemtvM1RLeUw0SGFQbTZmTmtPQmp3Rl94N2RNMGIzcEFORUFOVGFONDlkYUpsTjBZeEtfOXljeWZwRkVWbTZnbGxnNlNuLVprOER4NkdKdUhtWjk1R0Z5cmo2Vlk?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMic0FVX3lxTE5HMV9VRGNvM0ZkcW1EZ1FnemtvM1RLeUw0SGFQbTZmTmtPQmp3Rl94N2RNMGIzcEFORUFOVGFONDlkYUpsTjBZeEtfOXljeWZwRkVWbTZnbGxnNlNuLVprOER4NkdKdUhtWjk1R0Z5cmo2Vlk?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-only-28-of-722-galamsey-suspects-prosecuted-this-year-forest",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "Only 28 of 722 galamsey suspects prosecuted this year, Forestry Commission says",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Only 28 of 722 galamsey suspects prosecuted this year, Forestry Commission says 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aSTlNTDA1VDFaUktNSU1FekpaWHhjanhqSUZNMXRyczJsZTU2TVluTFBvdGNDcV9SNUpuaW9oYmRkT2hLZ3dVZEd5VXRhTzNKWGU1UTQxTFhJWHRZdEhFTWJkQ3RsSzJfcG8xY1pUX0J5cmdWNTFJ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMid0FVX3lxTE9aSTlNTDA1VDFaUktNSU1FekpaWHhjanhqSUZNMXRyczJsZTU2TVluTFBvdGNDcV9SNUpuaW9oYmRkT2hLZ3dVZEd5VXRhTzNKWGU1UTQxTFhJWHRZdEhFTWJkQ3RsSzJfcG8xY1pUX0J5cmdWNTFJ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-only-23-of-722-illegal-mining-suspects-arrested-in-2025-pros",
+      "date": "2026-12-22",
+      "category": "arrest",
+      "title": "Only 23 of 722 Illegal Mining Suspects Arrested in 2025 Prosecuted – Forestry Commission CEO",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Only 23 of 722 Illegal Mining Suspects Arrested in 2025 Prosecuted – Forestry Commission CEO Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vMVA5Q2VRQTFsZkdIRFhuSXhHbkFQRUFfZ3RXOFR3QmxDQjd1dFMxNWJ5YTJHaTdHcS1hZ0paQWRpZllDOWt1RkFlbF9Ja2pFWFBXcUdqYy1ZbVByX0NwRUI0c9IBXEFVX3lxTE9neVlBUC1tX1pZOWN3cWVCUDdxc0JKMlF6bHJVb2I2MFY5aW1CRS1WX0tOeUhrdlQ2dTJaS01vV004a1RTdHdOd0JuYVpNSGNqMlZzdS1pV2Ixb1Fy?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vMVA5Q2VRQTFsZkdIRFhuSXhHbkFQRUFfZ3RXOFR3QmxDQjd1dFMxNWJ5YTJHaTdHcS1hZ0paQWRpZllDOWt1RkFlbF9Ja2pFWFBXcUdqYy1ZbVByX0NwRUI0c9IBXEFVX3lxTE9neVlBUC1tX1pZOWN3cWVCUDdxc0JKMlF6bHJVb2I2MFY5aW1CRS1WX0tOeUhrdlQ2dTJaS01vV004a1RTdHdOd0JuYVpNSGNqMlZzdS1pV2Ixb1Fy?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-13-galamsey-crackdown-26-suspects-arrested-across-10-sites-in-m"
+    },
+    {
+      "id": "auto-2026-12-22-galamsey-naimos-destroys-110-chanfang-machines-seizes-three-",
+      "date": "2026-12-22",
+      "category": "arrest",
+      "title": "Galamsey: NAIMOS destroys 110 chanfang machines, seizes three excavators in nationwide operations",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey: NAIMOS destroys 110 chanfang machines, seizes three excavators in nationwide operations Adomonline.com",
+      "metrics": {
+        "changfan": 110
+      },
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFd5ejhDTDN4dFlqRmhBVUc1bHR5eUFScGVodHB4QWNrR3VHSXZTWG9WVEhSeUN6VENJUmpnMkkycVZjWjltcTJYZWdkSkpDNWdXbDU5dnM5aHNaM1EwbFlDX05QRUNycXFCTnltcDNzSDBHc0RrVXNtSnJyYTBjRDAxWjlwdU5kemN5UXpjVV9jcE51X3J2UWxTUEFnOVM0bDlzalA5MVBRbk80bmJkZWxqa3k5LUI3RVlsVnNWUGg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFd5ejhDTDN4dFlqRmhBVUc1bHR5eUFScGVodHB4QWNrR3VHSXZTWG9WVEhSeUN6VENJUmpnMkkycVZjWjltcTJYZWdkSkpDNWdXbDU5dnM5aHNaM1EwbFlDX05QRUNycXFCTnltcDNzSDBHc0RrVXNtSnJyYTBjRDAxWjlwdU5kemN5UXpjVV9jcE51X3J2UWxTUEFnOVM0bDlzalA5MVBRbk80bmJkZWxqa3k5LUI3RVlsVnNWUGg?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-wontumi-s-conviction-should-deter-politically-connected-gala",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "Wontumi’s conviction should deter politically connected galamseyers – Agalga",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Majority Leader James Agalga says the imprisonment of former New Patriotic Party (NPP) Ashanti Regional Chairman, Bernard Antwi Boasiako, popularly known as Chairman Wontumi, should deter politically connected individuals from engaging in illegal mining.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/wontumis-conviction-should-deter-politically-connected-galamseyers-agalga/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/wontumis-conviction-should-deter-politically-connected-galamseyers-agalga/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-22-mahama-s-switch-on-your-phones-appeal-exposes-govt-s-failure",
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "Mahama’s ‘switch on your phones’ appeal exposes govt’s failures – NPP",
+      "place": "Accra",
+      "region": "Greater Accra",
+      "lat": 5.6,
+      "lon": -0.19,
+      "summary": "The National Chairman of the New Patriotic Party (NPP), John Boadu, has described President John Dramani Mahama’s appeal to his appointees to reactivate their phones as the most honest assessment of his government’s performance. Mr Boadu says the President’s remarks suggest that some government officials have become inaccessible to party supporters and ordinary Ghanaians since assuming office. Speaking during a press",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+    },
+    {
+      "id": "auto-2026-12-22-npp-seeks-answers-on-cocoa-payments-galamsey-in-seven-demand",
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "NPP seeks answers on cocoa payments, galamsey in seven demands to Mahama",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The New Patriotic Party (NPP) has presented seven demands to President John Dramani Mahama, calling on his administration to address concerns over outstanding cocoa payments, illegal mining, unemployment and government expenditure. The party says it will periodically review the government’s response to the demands and continue to hold it accountable for issues it considers unresolved. […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/npp-seeks-answers-on-cocoa-payments-galamsey-in-seven-demands-to-mahama/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/npp-seeks-answers-on-cocoa-payments-galamsey-in-seven-demands-to-mahama/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+    },
+    {
+      "id": "auto-2026-12-22-galamsey-fight-i-would-ve-stopped-the-work-if-it-was-all-abo",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "Galamsey fight: I would’ve stopped the work if it was all about money because my life hasn’t changed – Erastus Asare Donkor",
+      "place": "Manso Adubia",
+      "region": "Ashanti",
+      "lat": 6.15,
+      "lon": -1.98,
+      "summary": "Multimedia Group journalist Erastus Asare Donkor has challenged the NDC Constituency Chairman for Manso Adubia, Kwadwo Addo, and four others to substantiate allegations that he accepts bribes to suppress or prevent the publication of stories on illegal mining, popularly known as galamsey. He says he is prepared to give the defendants the opportunity to present […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/galamsey-fight-i-wouldve-stopped-the-work-if-it-was-all-about-money-because-my-life-hasnt-changed-erastus-asare-donkor/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/galamsey-fight-i-wouldve-stopped-the-work-if-it-was-all-about-money-because-my-life-hasnt-changed-erastus-asare-donkor/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-12-the-galamsey-fight-the-galamsey-fight-is-regressing-erastus-"
+    },
+    {
+      "id": "auto-2026-12-22-agalga-warns-politicians-over-galamsey-says-wontumi-s-convic",
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "Agalga warns politicians over galamsey, says Wontumi’s conviction must serve as deterrent",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Majority Leader, James Agalga, has cautioned politicians engaged in illegal mining, popularly known as galamsey, that they risk prosecution irrespective of their political affiliations or connections. He says the conviction of former New Patriotic Party (NPP) Ashanti Regional Chairman, Bernard Antwi Boasiako, popularly known as Chairman Wontumi, should serve as a deterrent to politically […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/agalga-warns-politicians-over-galamsey-says-wontumis-conviction-must-serve-as-deterrent/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/agalga-warns-politicians-over-galamsey-says-wontumis-conviction-must-serve-as-deterrent/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-22-all-illegal-miners-cleared-from-the-forest-but-8-900-hectare",
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "All illegal miners cleared from the forest, but 8,900 hectares of land destroyed – Lands Minister",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "About 8,900 hectares of forest land, equivalent to approximately 12,500 football fields, have been destroyed by illegal mining, the Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has disclosed. The Minister said the destruction had wiped out forest resources that had taken more than 200 years to develop, threatening water bodies and the survival […]",
+      "metrics": {
+        "hectares": 8900
+      },
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/all-illegal-miners-cleared-from-the-forest-but-8900-hectares-of-land-destroyed-lands-minister/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/all-illegal-miners-cleared-from-the-forest-but-8900-hectares-of-land-destroyed-lands-minister/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-pol-2026-07-16-half-year"
+    },
+    {
+      "id": "auto-2026-12-22-forestry-commission-arrests-722-suspected-illegal-miners-onl",
+      "date": "2026-12-22",
+      "category": "prosecution",
+      "title": "Forestry Commission arrests 722 suspected illegal miners, only 28 prosecuted",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "By Emmanuella Erica Bruce The Forestry Commission arrested 722 suspected illegal miners in 2026, but only 28 were successfully prosecuted, raising concerns about the effectiveness of efforts to prosecute offenders involved in illegal mining. The Chief Executive Officer of the Forestry Commission, Dr Hugh Clement Adokwei Brown, disclosed this on Tuesday, December 22, 2026, during […]",
+      "metrics": {
+        "arrests": 722
+      },
+      "source": {
+        "name": "GBC Ghana",
+        "url": "https://www.gbcghanaonline.com/general/forestry-commission-arrests/2026/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/forestry-commission-arrests/2026/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-fc-2026-03-04-military-withdrawal"
+    },
     {
       "id": "auto-2026-12-21-mahama-s-catastrophic-failure-on-galamsey",
       "date": "2026-12-21",
@@ -282,6 +622,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-pol-2026-07-16-half-year"
+    },
+    {
+      "id": "auto-2026-12-21-wontumi-s-conviction-a-warning-to-politicians-involved-in-ga",
+      "date": "2026-12-21",
+      "category": "prosecution",
+      "title": "Wontumi’s conviction a warning to politicians involved in galamsey – Agalga",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Wontumi’s conviction a warning to politicians involved in galamsey – Agalga CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXZQbTBWUkJGU1dFNHhzQmpFc0NIZVFsMkVTcnFRWWU2dGNCa21xQ05hUlJXdGxwMkMtUVJwNnZwV2lhLXcwTW90aXY2OUR3bnU5XzBseUp0V2I3NFNNRWZkakE3b0RMRUJTb2hoOFlrWm1sWm9zM1N3d1duX3NlcFpnMGpXLUNLbDVlb3lXOGZRbzZPak9DZFdXb0RlY2hqLU16MmJWM3lSMzgxX2dz?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXZQbTBWUkJGU1dFNHhzQmpFc0NIZVFsMkVTcnFRWWU2dGNCa21xQ05hUlJXdGxwMkMtUVJwNnZwV2lhLXcwTW90aXY2OUR3bnU5XzBseUp0V2I3NFNNRWZkakE3b0RMRUJTb2hoOFlrWm1sWm9zM1N3d1duX3NlcFpnMGpXLUNLbDVlb3lXOGZRbzZPak9DZFdXb0RlY2hqLU16MmJWM3lSMzgxX2dz?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-21-wontumi-s-conviction-a-warning-to-politicians-involved-in-ga"
     },
     {
       "id": "auto-2026-12-20-palgrave-boakye-danquah-questions-alleged-galamsey-at-wontum",
@@ -617,7 +977,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/news/politics/wontumi-forest-reserve/2026/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-12-18-from-rejecting-galamsey-bribe-to-giving-back-lance-corporal-",
@@ -658,6 +1018,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+    },
+    {
+      "id": "auto-2026-12-18-port-reports-major-illegal-mining-crackdown-in-three-countie",
+      "date": "2026-12-18",
+      "category": "arrest",
+      "title": "PORT Reports Major Illegal Mining Crackdown in Three Counties",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "PORT Reports Major Illegal Mining Crackdown in Three Counties liberianobserver.com",
+      "metrics": {},
+      "source": {
+        "name": "liberianobserver.com",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQkV2dkg4VmdSVjNxQkpwYzlZTlJMY28yalh2eHlnTlMzWTBSclJRYnRXakZQd0JNZTZUSzZKLU5sWURiU0dmdUtjYkhBZS1qNnhfcVRSSDdUSXVkeEhOM3pJWHNOamdiNTFJd2V4ME00ZmRCdS1PUjg0Wjl6ZWZLYU5jd2dsR2tYTEgwVTZYanhUR3NhZzI2OU9mU3laMS1ISzdsTzA2bnRMMG94d0xSNE5kNEhlVzNlMzAtdl9uOE5LX1dTMW1WUl85RTU2ck9mZHRtTEppT1lGRDZXSjM2SFd4bw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQkV2dkg4VmdSVjNxQkpwYzlZTlJMY28yalh2eHlnTlMzWTBSclJRYnRXakZQd0JNZTZUSzZKLU5sWURiU0dmdUtjYkhBZS1qNnhfcVRSSDdUSXVkeEhOM3pJWHNOamdiNTFJd2V4ME00ZmRCdS1PUjg0Wjl6ZWZLYU5jd2dsR2tYTEgwVTZYanhUR3NhZzI2OU9mU3laMS1ISzdsTzA2bnRMMG94d0xSNE5kNEhlVzNlMzAtdl9uOE5LX1dTMW1WUl85RTU2ck9mZHRtTEppT1lGRDZXSjM2SFd4bw?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-12-17-joseph-yamin-says-he-will-sue-own-government-if-galamsey-pro",
@@ -1095,7 +1474,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/court-to-rule-on-chairman-wontumis-no-case-submission-in-forest-reserve-mining-trial-on-january-20/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-12-17-court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-ill",
@@ -1115,7 +1494,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/court-to-rule-january-20-in-chairman-wontumi-tano-nimiri-illegal-mining-case.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-12-17-parliament-to-summon-attorney-general-eoco-over-delay-in-yam",
@@ -3818,7 +4197,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/kade-npp-urges-nana-boadi-to-advise-mahama-on-galamsey-unemployment-instead-of-attacking-bawumia/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-12-08-naimos-officers-to-wear-id-badges-body-cameras-over-imperson",
@@ -3897,7 +4276,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2NFYkduSmxLMEYtS2JfNzVMUmVpcFhZLXZfdjFGbm04aWxzUTZuQkg3VzdQZGtvdFZCWEpFeF9lc1AyejR4RnZWLW95Wm5HQXExOTMwaXlZWmpYLVRvdEk2YV84bjJiNkVnMVBoU21YMG0zcVR0ZDE3ZHVlWkdSeWRSNWV1RXZmVUd5UmlRaXc1ejJnTzRPWm9mazBmMWRhLTZMbzZ1aHFXZmhUNWhNWmprWHBYR1pVSnh4bUxRMUtnbGdRVUpxWFJnaXFkQ0tvd0E?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-12-08-ghana-arrests-eight-for-illegal-gold-mining-in-a-research-pl",
@@ -11040,8 +11419,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/constituency-chairmen-of-ndc-in-ashanti-region-pledge-support-for-naimos-in-fight-against-galamsey",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-19T07:26:44.688Z",
-      "thread": "t-auto-2026-11-17-four-fake-illegal-mining-taskforce-members-arrested-in-nwene"
+      "archivedAt": "2026-11-19T07:26:44.688Z"
     },
     {
       "id": "auto-2026-11-18-galamsey-fight-stay-the-course",
@@ -11100,7 +11478,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/prosecution-closes-case-against-wontumi-court-sets-december-17-deadline-for-defence/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-11-18-wontumi-s-lawyer-to-appeal-high-court-s-refusal-to-release-p",
@@ -11140,7 +11518,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/wontumi-loses-application-seeking-details-of-former-managers-deal-with-prosecution/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-11-18-forestry-commission-grants-gomoa-eco-park-permit-to-begin-pr",
@@ -11682,7 +12060,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/ghana-news-court-dismisses-wontumis-bail-application-pending-appeal.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-11-17-galamsey-fight-by-naimos-will-not-be-sacrificed-on-the-altar",
@@ -16968,7 +17346,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/mahamas-silence-on-obuasi-shts-other-national-matters-very-loud-nana-b/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
     },
     {
       "id": "auto-2026-11-04-galamsey-fight-naimos-to-receive-gh-200-million-in-2027-budg",
@@ -20032,7 +20410,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/akufo-addo-government-fought-anti-galamsey-campaigners-not-illegal-mining-sammy-gyamfi/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-10-30-galamsey-fight-will-fail-without-mindset-change-young-dee-gr",
@@ -20093,7 +20471,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/there-was-no-fight-against-galamsey-under-akufo-addo-govt-sammy-gyamfi/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-10-30-galamsey-dadieso-chiefs-call-for-permanent-naimos-presence-o",
@@ -20195,7 +20573,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipwFBVV95cUxPQnFFUUZrXzJQSE83YUQ2bHBYRmdEMmFsUlJERGZtTnd3bUdGTGdUYW1ObGVqRThudmcwZnBjSXRMdFhncVVLN2lVZHRLVVhrRWdTRGJzUTIxeU10TEp4SE9PWk90d2tTNXd5aWxpb1c4QU5sSFlYTHJ5c01aZU9xTG9CYmxHNVZnTkFoVXdneUFoTHR2Rm9fT01qUG02a2UxUkhSdGxLMA?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-10-30-ghana-launches-pig-farming-initiative-to-help-galamsey-find-",
@@ -20569,7 +20947,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWpHWXFnT2hvRWJRR0JybWlGb2h3aDBUclRMOTEzeGdKbm5xRnE0ZW9LNXQweXpNT1A2MG4ta0pTZ2NYZjRmZU5vQlRBS2NTb2Q1YXZLOUJuUEg4SWFyRFZFRzRSQ1NIRmFXVDhWVnJha3pTTnhrY3Z5ZDMteGNFZ0x1c0hKWXM5SktGM1RPMlA3ZTRKN3ZzamJ5VEFad2ZvNWI1V1hTcEx1X2dQeGNndGVpNGxvc1Z5X1dpd2Rn?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-10-30-ghana-4-arrested-in-abesua-bridge-galamsey-collapse-probe",
@@ -21883,7 +22261,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxb1BDVUFCZUV2SjNqSVhhbklFMlV5TG5VcmliTE9wazJDWm0wQ29kUnB0czhXWFJaNjZza0hfRlBvalBTUUdOMHFjSlJ4RVJMWEU2OVl4WUtzSWNoR3JN0gFcQVVfeXFMTzFoZ0tEbnp1Z291UUxUcHFNdjJ6bGVJTGExeW5GbnVtbTBqa2FXVUpuWmhGWTZkdHRXSnVCTzRLQWloNlpCQVFiS3VES29Wb1k4NkNWUmlmald2c1Q?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-27-galamsey-will-persist-if-financiers-go-untouched-security-an",
@@ -22001,7 +22379,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/state-closes-case-against-wontumi-two-others-over-alleged-illegal-mining-in-tano-nimire-forest/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-27-prosecution-closes-case-against-wontumi-two-others-in-tano-n",
@@ -22021,7 +22399,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/prosecution-closes-case-against-wontumi-two-others-in-tano-nimire-illegal-mining-trial/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-27-armah-kofi-buah-government-will-not-back-down-on-galamsey-fi",
@@ -22221,7 +22599,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/news/state-closes-case-against-akonta-mining-in-illegal-mining-trial/2026/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-27-galamsey-fight-must-address-unemployment-opong-fosu",
@@ -22775,7 +23153,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/wontumi-is-a-critical-culprit-in-tano-nimiri-illegal-mining-case-police-investigator/",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-26-miif-forestry-commission-partner-to-reafforest-subri-forest-",
@@ -26326,7 +26704,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/48-forest-reserves-have-been-breached-by-illegal-miners-mahama/2026/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+      "thread": "t-auto-2026-08-19-methodist-church-ghana-calls-for-stronger-action-on-environm"
     },
     {
       "id": "auto-2026-10-19-deploy-more-military-police-to-fight-galamsey-christian-coun",
@@ -26869,7 +27247,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-10-16T11:18:47.062Z",
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-16-shs-students-involved-in-galamsey-president-mahama-worried-r",
@@ -27635,7 +28013,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-10-15T21:25:14.203Z",
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-10-15-gov-t-launches-rcomsdep-in-ahanta-west-and-mpohor-fiase",
@@ -39050,8 +39428,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/supporting-small-scale-miners-to-become-medium-scale-miners-key-to-tackling-galamsey-menace-bawumia/",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "verified": false
     },
     {
       "id": "auto-2026-08-28-bawumia-discusses-reforms-to-promote-responsible-mining-with",
@@ -39613,7 +39990,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/no-plea-deal-for-wontumi-exim-bank-trial-to-proceed.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-arr-2025-04-18-samreboi"
+      "thread": "t-auto-2026-08-27-no-plea-deal-for-wontumi-exim-bank-trial-to-proceed"
     },
     {
       "id": "auto-2026-08-27-zanetor-agyeman-rawlings-pledges-inter-ministerial-coordinat",
@@ -40664,8 +41041,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/npp-alleges-goldbod-gold-purchases-could-be-fuelling-galamsey/",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "verified": false
     },
     {
       "id": "auto-2026-08-25-land-surveyors-tasked-to-imbibe-technology-for-effective-lan",
@@ -41698,7 +42074,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3VvdHJoOHlfVDhPN01sYm8zSzlMWEFIOFVwSF9xMUUwVEJDR0Jkb0VsVl9qTUx5ZDNUTkhLdjdoemNJcXV6cFRCSDl0bzhfcWQ2cWxLZkhfSnBBdGZ3aTkwbjlYN2dKNExtRF90VjNCU1NyOFNJU1c4R1E0WE5WNDhsMnlzV0Y5QVpMUDBn?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-08-23-ghana-should-regulate-galamsey-not-fight-it-campaigner-says"
     },
     {
       "id": "auto-2026-08-23-ndc-never-included-state-of-emergency-in-manifesto-to-fight-",
@@ -44564,8 +44941,7 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-will-be-a-key-issue-for-npps-2028-campaign-annoh-dompreh/",
       "via": "rss",
-      "verified": false,
-      "thread": "t-auto-2026-08-15-galamsey-will-be-a-key-issue-for-npp-s-2028-campaign-annoh-d"
+      "verified": false
     },
     {
       "id": "auto-2026-08-15-0ur-water-bodies-in-eastern-region-are-gone-annoh-dompreh-na",
@@ -50019,7 +50395,8 @@
         "name": "Citi Newsroom",
         "url": "https://citinewsroom.com/2026/03/galamsey-destroys-nearly-9000-hectares-of-forest-reserves-forestry-commission/"
       },
-      "verified": true
+      "verified": true,
+      "thread": "t-fc-2026-03-04-military-withdrawal"
     },
     {
       "id": "wat-2026-02-25-cost-per-km",
