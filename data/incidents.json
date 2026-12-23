@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T13:45:04.273Z",
+  "updated": "2026-12-23T22:57:25.854Z",
   "counts": {
-    "total": 2558,
+    "total": 2579,
     "verified": 28,
-    "automated": 2530,
+    "automated": 2551,
     "earliest": "2024-07-01",
     "latest": "2026-12-23"
   },
@@ -207,6 +207,416 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-22-egyapa-mercer-on-galamsey-and-how-the-ndc-has-failed-the-fig"
+    },
+    {
+      "id": "auto-2026-12-23-forestry-commission-honours-jema-anti-galamsey-group-and-wes",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Forestry Commission honours Jema anti-galamsey group and Western regional manager",
+      "place": "Jema",
+      "region": "Bono East",
+      "lat": 7.9,
+      "lon": -1.8,
+      "summary": "Forestry Commission honours Jema anti-galamsey group and Western regional manager Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXNGZjJXQ3gzdmVoRVE5UWVsNkhSZnVpMjFiaFRxZkVWbU5nUUx5Vml5YUEzQ0xNN3dPQnp1WDhJTnBMMF82cC14alU0Z09YQXZrZXc1Wi1uRENXN1N5M2R3NDVRTFNTX1ctc2ZqWjlEZDVpc0tvR1dZWGc4M0ZlcHlqanY5NGJwc1cwcEVzUWJSa0ZGMXNDVGtEdjl1aFBsaXAxY0poWWFsQWc5OXdJTmlwbkx6amZuUVZHbHN5aUkwNnphNV9OOVZpMA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXNGZjJXQ3gzdmVoRVE5UWVsNkhSZnVpMjFiaFRxZkVWbU5nUUx5Vml5YUEzQ0xNN3dPQnp1WDhJTnBMMF82cC14alU0Z09YQXZrZXc1Wi1uRENXN1N5M2R3NDVRTFNTX1ctc2ZqWjlEZDVpc0tvR1dZWGc4M0ZlcHlqanY5NGJwc1cwcEVzUWJSa0ZGMXNDVGtEdjl1aFBsaXAxY0poWWFsQWc5OXdJTmlwbkx6amZuUVZHbHN5aUkwNnphNV9OOVZpMA?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-19-jaga-patrols-forest-frontiers-to-keep-jema-galamsey-free"
+    },
+    {
+      "id": "auto-2026-12-23-galamsey-fight-80-armed-guards-deployed-to-10-forest-protect",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Galamsey fight: 80 armed guards deployed to 10 forest protection camps",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey fight: 80 armed guards deployed to 10 forest protection camps Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTNDV3ZtdE1vajNmWWNSdDZyTjFITGlLWXlTR09CWWIwaklMd3hSdi1HOE9VWjdfa1ZkUGR2cXBvekdkWFFqdVJ4ZzZxOWdscmdZZXRHeXhBNzBEd3VRTDFSSkhDbmdYQm0zczJsTDRYUlBtWW1wTl9jc1QzUkV3UE1wWVc4eldTc3VjMWlXcEZuOUtjZXN5cjNnUmJEN3NQYmxCVlkyaFB4dHdjOVpuckRoU3Q4S2psX05J?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTNDV3ZtdE1vajNmWWNSdDZyTjFITGlLWXlTR09CWWIwaklMd3hSdi1HOE9VWjdfa1ZkUGR2cXBvekdkWFFqdVJ4ZzZxOWdscmdZZXRHeXhBNzBEd3VRTDFSSkhDbmdYQm0zczJsTDRYUlBtWW1wTl9jc1QzUkV3UE1wWVc4eldTc3VjMWlXcEZuOUtjZXN5cjNnUmJEN3NQYmxCVlkyaFB4dHdjOVpuckRoU3Q4S2psX05J?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-galamsey-fight-results-have-been-abysmal-ken-ashigbey",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Galamsey fight: Results have been abysmal – Ken Ashigbey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey fight: Results have been abysmal – Ken Ashigbey CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdDZhbVlzNWN0RXZzTkd5NzBDeGFnWW1wRS1yQmExM3ZRQlJrS29iRzJ1a3lhWlFwalZGWk9NMlhMV0VXc2Ntcmc2TFZJbERMaGZLbU03X2tWVUc3MlFvS055RTlOQXJCZnAzLUZPVVdoNmVXNVdsY0JBRWZLcVFVb0tNeGo4VS1XLWVCZkxlQ1pfcmlFWEE?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxPdDZhbVlzNWN0RXZzTkd5NzBDeGFnWW1wRS1yQmExM3ZRQlJrS29iRzJ1a3lhWlFwalZGWk9NMlhMV0VXc2Ntcmc2TFZJbERMaGZLbU03X2tWVUc3MlFvS055RTlOQXJCZnAzLUZPVVdoNmVXNVdsY0JBRWZLcVFVb0tNeGo4VS1XLWVCZkxlQ1pfcmlFWEE?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-galamsey-is-like-armed-robbery-you-cannot-eradicate-it-naimo",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "‘Galamsey is like armed robbery, you cannot eradicate it’ – NAIMOS Spokesperson",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "‘Galamsey is like armed robbery, you cannot eradicate it’ – NAIMOS Spokesperson CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZURTZ2hyN1NuUlZoUDk0LThManRRV2V3U3JMTlI3TGc1c3VyMGZjQXB6ZEw2VHpROUZMdV8wc0pSNXVOMmxpV3pOdjIzQWs4eWkwQkNteWNpTzhqREJJckZDbGhKT1JzZTFzZ2UxbGdVTGR5T3VBT2ZkdXFFaHV2MDV4QVFESG4xdUxkQk8xWWRjMW5nRHl4T3JpWGhCYlo0WEdBWTNTUFREc1htaDBkcWR3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMisgFBVV95cUxNZURTZ2hyN1NuUlZoUDk0LThManRRV2V3U3JMTlI3TGc1c3VyMGZjQXB6ZEw2VHpROUZMdV8wc0pSNXVOMmxpV3pOdjIzQWs4eWkwQkNteWNpTzhqREJJckZDbGhKT1JzZTFzZ2UxbGdVTGR5T3VBT2ZkdXFFaHV2MDV4QVFESG4xdUxkQk8xWWRjMW5nRHl4T3JpWGhCYlo0WEdBWTNTUFREc1htaDBkcWR3?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-accra-kumasi-dualisation-advances-despite-funding-compensati",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Accra-Kumasi dualisation advances despite funding, compensation and galamsey hurdles",
+      "place": "Accra",
+      "region": "Greater Accra",
+      "lat": 5.6,
+      "lon": -0.19,
+      "summary": "Accra-Kumasi dualisation advances despite funding, compensation and galamsey hurdles Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3dCU3BMdnd2WUw5UnF2ZTdNWUhWNU9nS2VKS2RZRkk4X1F0dXBZaTBtUFFlRmJ2ZUtQOGpoU3U5dE9zRlZCSHVLbGVOUEZ0VHI2Mm9WQV95X2pJRHZPb2dLTk5vVW9qcG90RTNVSXpnQzhoSkJURVFtbXNxZUdvVG1kTmxJdjEzMXNfSzZmX2FiRXQ0ejhOVkxCWHJZcV9YOXF6SFpjS1cydGtIUkZHTU5wcDlNRFhtR2dmWHFVRi0xcERfOUhxRUdxWHVZdw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3dCU3BMdnd2WUw5UnF2ZTdNWUhWNU9nS2VKS2RZRkk4X1F0dXBZaTBtUFFlRmJ2ZUtQOGpoU3U5dE9zRlZCSHVLbGVOUEZ0VHI2Mm9WQV95X2pJRHZPb2dLTk5vVW9qcG90RTNVSXpnQzhoSkJURVFtbXNxZUdvVG1kTmxJdjEzMXNfSzZmX2FiRXQ0ejhOVkxCWHJZcV9YOXF6SFpjS1cydGtIUkZHTU5wcDlNRFhtR2dmWHFVRi0xcERfOUhxRUdxWHVZdw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-statement-on-the-letter-of-concern-conveying-the-advisory-no",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "STATEMENT ON THE LETTER OF CONCERN CONVEYING THE ADVISORY NOTE ON THE 12-POINT HUMAN RIGHTS RESPONSE MEASURES REQUIRED TO DELIVER ON GHANA’S OBKIGATIONS IN THE CONTEXT OF GALAMSEY - African Commission on Human and Peoples' Rights",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "STATEMENT ON THE LETTER OF CONCERN CONVEYING THE ADVISORY NOTE ON THE 12-POINT HUMAN RIGHTS RESPONSE MEASURES REQUIRED TO DELIVER ON GHANA’S OBKIGATIONS IN THE CONTEXT OF GALAMSEY African Commission on Human and Peoples' Rights",
+      "metrics": {},
+      "source": {
+        "name": "African Commission on Human and Peoples' Rights",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlRyb1JscDFYMjZxRVBLbTRfRWhGTGlCb2RvZzVlRk5Kcl8xUzZKR2FpQU1tOGdmUEpqbzFwd3dDVUxTdUFKOGVzYmptR1d3c2xCTXZLOE5XOURUbU5IZkdTVHJQUWtYdTRXUExhbzE5Qm1PNEYzMGZ2ZElOeG55cXZPS2phOFpJaXBKTU9OZHpHaG5QZDlGMkNHSE12MHIzVkg3bjhnZEkyc0k4cXl0STgydHY?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlRyb1JscDFYMjZxRVBLbTRfRWhGTGlCb2RvZzVlRk5Kcl8xUzZKR2FpQU1tOGdmUEpqbzFwd3dDVUxTdUFKOGVzYmptR1d3c2xCTXZLOE5XOURUbU5IZkdTVHJQUWtYdTRXUExhbzE5Qm1PNEYzMGZ2ZElOeG55cXZPS2phOFpJaXBKTU9OZHpHaG5QZDlGMkNHSE12MHIzVkg3bjhnZEkyc0k4cXl0STgydHY?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-21-2027-budget-statement-must-pivot-around-job-creation-greater"
+    },
+    {
+      "id": "auto-2026-12-23-noises-behind-duayaw-nkwanta-prison-lead-officers-to-eight-g",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Noises behind Duayaw Nkwanta prison lead officers to eight galamsey suspects",
+      "place": "Duayaw Nkwanta",
+      "region": "Ahafo",
+      "lat": 7.18,
+      "lon": -2.1,
+      "summary": "Noises behind Duayaw Nkwanta prison lead officers to eight galamsey suspects 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcVhkbUxZRzNRQjVVZDhoUEJET1Rtbklyd0xKUmVMNXUtWUpnUU5DU2JvbXdfU2M4MkEwQUF5Tng5cFBTai1nc2tzOTgwNDFTQXliWEt5UWJEU2dpOW1vX1BkemtDUFh2ckdVZzZRLWI1R1JKazFOSkFyUmdGd09zVldXY2Zvd1RjdnNv?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcVhkbUxZRzNRQjVVZDhoUEJET1Rtbklyd0xKUmVMNXUtWUpnUU5DU2JvbXdfU2M4MkEwQUF5Tng5cFBTai1nc2tzOTgwNDFTQXliWEt5UWJEU2dpOW1vX1BkemtDUFh2ckdVZzZRLWI1R1JKazFOSkFyUmdGd09zVldXY2Zvd1RjdnNv?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-23-noises-behind-duayaw-nkwanta-prison-lead-officers-to-eight-g"
+    },
+    {
+      "id": "auto-2026-12-23-contractors-raise-alarm-over-galamsey-along-accra-kumasi-hig",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Contractors Raise Alarm Over Galamsey Along Accra-Kumasi Highway Project",
+      "place": "Accra",
+      "region": "Greater Accra",
+      "lat": 5.6,
+      "lon": -0.19,
+      "summary": "Contractors Raise Alarm Over Galamsey Along Accra-Kumasi Highway Project Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QZkVxb05SS0pwdHRjWmlOcWZjTU9tUDZ0Y0o0ZUFQLXhEUHFjRm5sbngxWkZRTHJFaEhJcFI0dmpweG8wc1kzQnVacl9DUHRzUUFrNGxFUWxvdlBaNEtRN245RdIBXEFVX3lxTE9oamgzWkxWeW1pMm5zZWlFUU5IVVhnNG53RVdkbjdTRVBCNGdEUWlHZjVtRjdpTVBhYVhCQ3g4cGdfSmtzSXROYUR0dHBfV01EbWxMRGgtWVQ3Qmg0?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QZkVxb05SS0pwdHRjWmlOcWZjTU9tUDZ0Y0o0ZUFQLXhEUHFjRm5sbngxWkZRTHJFaEhJcFI0dmpweG8wc1kzQnVacl9DUHRzUUFrNGxFUWxvdlBaNEtRN245RdIBXEFVX3lxTE9oamgzWkxWeW1pMm5zZWlFUU5IVVhnNG53RVdkbjdTRVBCNGdEUWlHZjVtRjdpTVBhYVhCQ3g4cGdfSmtzSXROYUR0dHBfV01EbWxMRGgtWVQ3Qmg0?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-26-catholic-bishops-raise-alarm-over-politicians-chiefs-and-gal"
+    },
+    {
+      "id": "auto-2026-12-23-ashigbey-says-nothing-justifies-zero-prosecutions-from-499-g",
+      "date": "2026-12-23",
+      "category": "arrest",
+      "title": "Ashigbey says nothing justifies zero prosecutions from 499 galamsey arrests",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ashigbey says nothing justifies zero prosecutions from 499 galamsey arrests 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxaEtzSHlFeFctLWpNTWZVUFN3UWNuUDhfVFBKMFBSa2gtYmR4RHdMSkltWnNRZllIaVBpS01HQWlWNDVmWUxRNkltdDJtMTNhemw5cy01bE1sYjhGb2dmMi05YTVXRzc5cFhjY3ptTFZXblpoSVZ3cURFaGxSZw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMifkFVX3lxTFAxaEtzSHlFeFctLWpNTWZVUFN3UWNuUDhfVFBKMFBSa2gtYmR4RHdMSkltWnNRZllIaVBpS01HQWlWNDVmWUxRNkltdDJtMTNhemw5cy01bE1sYjhGb2dmMi05YTVXRzc5cFhjY3ptTFZXblpoSVZ3cURFaGxSZw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-western-regional-minister-welcomes-new-directive-on-mmdces-r",
+      "date": "2026-12-23",
+      "category": "policy",
+      "title": "Western Regional Minister Welcomes New Directive on MMDCEs’ Role in Galamsey Fight | Ghana News",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Western Regional Minister Welcomes New Directive on MMDCEs’ Role in Galamsey Fight | Ghana News Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQY2NSRzdBX1QyOWxyeGM3M3VWOXRVdXZKdTQxRHptYmVodTh0aE1WaXZVd3MyYVZQY2lfUXZJRi1NbjZ4TVVwZ200UW41WDZ3eU9sZ3YzaER2Um1xTEpYd2Qta9IBXEFVX3lxTE9rZFVtLVpPQzVRYnZ5U2ZqZ2Zna3FkdmJBMllJNHBLWTlncERmQzBVZHdlSTBRejRJX1lESmNnYmNqN2NJOFlYSk80dFNiaUtYQkhlaVFpUTE3YUVn?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQY2NSRzdBX1QyOWxyeGM3M3VWOXRVdXZKdTQxRHptYmVodTh0aE1WaXZVd3MyYVZQY2lfUXZJRi1NbjZ4TVVwZ200UW41WDZ3eU9sZ3YzaER2Um1xTEpYd2Qta9IBXEFVX3lxTE9rZFVtLVpPQzVRYnZ5U2ZqZ2Zna3FkdmJBMllJNHBLWTlncERmQzBVZHdlSTBRejRJX1lESmNnYmNqN2NJOFlYSk80dFNiaUtYQkhlaVFpUTE3YUVn?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
+    },
+    {
+      "id": "auto-2026-12-23-galamsey-fight-ken-ashigbey-questions-results-lands-ministry",
+      "date": "2026-12-23",
+      "category": "policy",
+      "title": "Galamsey Fight: Ken Ashigbey Questions Results, Lands Ministry Defends Strategy",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey Fight: Ken Ashigbey Questions Results, Lands Ministry Defends Strategy Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RZG1VTlJzZXc3X21mNU5NdUlhWnBKdDBxeXJrMWs0TDZFdmI2cTFiTU45WDl5cDg1MTBBRDNRdFJxcW5RV1NNcFhzdFFqX3VVdXlRUV9adTdFRU5rOTZLX0dha9IBXEFVX3lxTFA2enFrU0pWOGxoWmhVNW8yV3R4MW1qS3JpLXZpLVYxUURHeUNoVnNxekZfQTB5b01RWmNrVmtsRGlMc2RmZERwVFpwUnl3YnZaa1hVVXppdi1GU0Uw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RZG1VTlJzZXc3X21mNU5NdUlhWnBKdDBxeXJrMWs0TDZFdmI2cTFiTU45WDl5cDg1MTBBRDNRdFJxcW5RV1NNcFhzdFFqX3VVdXlRUV9adTdFRU5rOTZLX0dha9IBXEFVX3lxTFA2enFrU0pWOGxoWmhVNW8yV3R4MW1qS3JpLXZpLVYxUURHeUNoVnNxekZfQTB5b01RWmNrVmtsRGlMc2RmZERwVFpwUnl3YnZaa1hVVXppdi1GU0Uw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-25-ghie-inducts-183-engineers-calls-for-stronger-action-on-gala"
+    },
+    {
+      "id": "auto-2026-12-23-dces-and-mces-will-answer-for-galamsey-in-their-districts-kw",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "DCEs and MCEs will answer for galamsey in their districts, Kwakye Ofosu says",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "DCEs and MCEs will answer for galamsey in their districts, Kwakye Ofosu says 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xVnpHMzFmQXlGblAzX2ZldHhqS3o2Mk0yQkFBN1ZRUlllc2JjRExiZjZOdWZLbXpIbWpTeUhCbXByRFRDSW5iY0M0MG45WlhjbVlkejgtTXVHdnBhc1IzUG1LaFo5dkNhckx5c3hqYUNvT3dVRHl0VDl3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiekFVX3lxTE9xVnpHMzFmQXlGblAzX2ZldHhqS3o2Mk0yQkFBN1ZRUlllc2JjRExiZjZOdWZLbXpIbWpTeUhCbXByRFRDSW5iY0M0MG45WlhjbVlkejgtTXVHdnBhc1IzUG1LaFo5dkNhckx5c3hqYUNvT3dVRHl0VDl3?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-17-galamsey-naimos-doesn-t-inform-mces-dces-about-operations-du"
+    },
+    {
+      "id": "auto-2026-12-23-police-find-nine-bodies-in-randfontein-illegal-mining-shooti",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Police find nine bodies in Randfontein illegal mining shooting",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Police find nine bodies in Randfontein illegal mining shooting 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzZLd1BjSWltNmFKQ1ZBOFc2eF9wT182NE5Yd1pZeVR6dXdxVkJjeUJDTERqWFNLYWp0SGN5Qjd0WWp6QjlSeXRFYmFzY05LMERpLWpfOTIzektLUVJscVo5bVRpdVd5bndwbkx3ZnBuQU95WXlyMy1tOEJST3JXZ2FRb0V2bG4tOVBocDRQZENWZFdwSXc?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzZLd1BjSWltNmFKQ1ZBOFc2eF9wT182NE5Yd1pZeVR6dXdxVkJjeUJDTERqWFNLYWp0SGN5Qjd0WWp6QjlSeXRFYmFzY05LMERpLWpfOTIzektLUVJscVo5bVRpdVd5bndwbkx3ZnBuQU95WXlyMy1tOEJST3JXZ2FRb0V2bG4tOVBocDRQZENWZFdwSXc?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-western-region-ready-to-implement-new-galamsey-strategy-mini",
+      "date": "2026-12-23",
+      "category": "policy",
+      "title": "Western Region ready to implement new galamsey strategy – Minister",
+      "place": "Western Region",
+      "region": "Western",
+      "lat": 4.9,
+      "lon": -1.76,
+      "summary": "Western Region ready to implement new galamsey strategy – Minister MyJoyOnline",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanRJVnh6UE0wLVFTVFliLXlGN1NvZll2b09Hejk5dDBLQ1JmclVJWFo3T2lVMk1pY1M3M0NoRXM3QmpNQ0paaThjQ182YWtzS2tsZzNXUmtvTTM3RHFydjJ0b3hOWHNCQVc0SVRFNVV4cXhXVUVOcEl4VWItbld6WUtWQmdLbllCTDJkTThNZUI5alI4VW9VdA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxPanRJVnh6UE0wLVFTVFliLXlGN1NvZll2b09Hejk5dDBLQ1JmclVJWFo3T2lVMk1pY1M3M0NoRXM3QmpNQ0paaThjQ182YWtzS2tsZzNXUmtvTTM3RHFydjJ0b3hOWHNCQVc0SVRFNVV4cXhXVUVOcEl4VWItbld6WUtWQmdLbllCTDJkTThNZUI5alI4VW9VdA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-noise-behind-duayaw-nkwanta-prison-leads-to-galamsey-arrests",
+      "date": "2026-12-23",
+      "category": "arrest",
+      "title": "Noise behind Duayaw Nkwanta prison leads to galamsey arrests",
+      "place": "Duayaw Nkwanta",
+      "region": "Ahafo",
+      "lat": 7.18,
+      "lon": -2.1,
+      "summary": "Noise behind Duayaw Nkwanta prison leads to galamsey arrests NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZU16SjVxQVRPZ1BBYjBiR1Z5enhOYmEtYjRVLW1fOE5iY1ZLUkRKUkVCd0VlcGRINXd0ZWk4SFJvWWN2R1pFWWZRVHRGYklIUkhJc2FXeWRYTjRrbXBlMGxPdndNemlubUYxRkprTU16OHdGdnkyWFYzc25TOGtiWF9kaGg0WU9F?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZU16SjVxQVRPZ1BBYjBiR1Z5enhOYmEtYjRVLW1fOE5iY1ZLUkRKUkVCd0VlcGRINXd0ZWk4SFJvWWN2R1pFWWZRVHRGYklIUkhJc2FXeWRYTjRrbXBlMGxPdndNemlubUYxRkprTU16OHdGdnkyWFYzc25TOGtiWF9kaGg0WU9F?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-23-noises-behind-duayaw-nkwanta-prison-lead-officers-to-eight-g"
+    },
+    {
+      "id": "auto-2026-12-23-only-63-of-2-066-galamsey-suspects-convicted-in-four-years",
+      "date": "2026-12-23",
+      "category": "prosecution",
+      "title": "Only 63 of 2,066 galamsey suspects convicted in four years",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Only 63 of 2,066 galamsey suspects convicted in four years NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZFdESmRSbU1IRkVORHhwbFF3cnRVN2R2aE5fOENDWURDa0dXczZzNE90a3loWmhSMlpnQXcyeUZXSWFvQ1VDQ3NMR3daaEgtNGFsV1ByaWEzNkVNdDZfa05ZRDNFTU1KTlhLM3c1cWk2aE9RcnRTTGkxVW93eUlJQWN3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiggFBVV95cUxPZFdESmRSbU1IRkVORHhwbFF3cnRVN2R2aE5fOENDWURDa0dXczZzNE90a3loWmhSMlpnQXcyeUZXSWFvQ1VDQ3NMR3daaEgtNGFsV1ByaWEzNkVNdDZfa05ZRDNFTU1KTlhLM3c1cWk2aE9RcnRTTGkxVW93eUlJQWN3?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-illegal-mining-land-insecurity-and-shrinking-markets-threate",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Illegal mining, land insecurity and shrinking markets threaten Fair Trade farmers",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Illegal mining, growing insecurity over access to farmland and declining market opportunities are among the major challenges threatening the livelihoods of Fair Trade-certified farmers in Ghana.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/illegal-mining-land-insecurity-and-shrinking-markets-threaten-fair-trade-farmers/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/illegal-mining-land-insecurity-and-shrinking-markets-threaten-fair-trade-farmers/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-ghana-prisons-service-arrests-eight-suspected-illegal-miners",
+      "date": "2026-12-23",
+      "category": "arrest",
+      "title": "Ghana Prisons Service arrests eight suspected illegal miners near Duayaw Nkwanta prison",
+      "place": "Duayaw Nkwanta",
+      "region": "Ahafo",
+      "lat": 7.18,
+      "lon": -2.1,
+      "summary": "The Ghana Prisons Service has arrested eight persons suspected of engaging in illegal mining on land close to the prison facility at Duayaw Nkwanta in the Ahafo Region.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/ghana-prisons-service-arrests-eight-suspected-illegal-miners-near-duayaw-nkwanta-prison/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/ghana-prisons-service-arrests-eight-suspected-illegal-miners-near-duayaw-nkwanta-prison/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-23-noises-behind-duayaw-nkwanta-prison-lead-officers-to-eight-g"
+    },
+    {
+      "id": "auto-2026-12-23-accra-kumasi-highway-dualisation-contractors-on-site-works-p",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "Accra-Kumasi highway dualisation: Contractors on site, works progress despite funding, compensation, and galamsey challenges",
+      "place": "Accra",
+      "region": "Greater Accra",
+      "lat": 5.6,
+      "lon": -0.19,
+      "summary": "Construction works on the dualisation of the Accra-Kumasi Highway are progressing, with contractors expressing cautious optimism about meeting the December 2027 completion deadline despite significant financial, operational and environmental challenges. A visit to the project sites on Tuesday, December 22, 2026, revealed that contractors handling various sections of the bypasses remain mobilised, with workers and […]",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/accra-kumasi-highway-dualisation-contractors-on-site-works-progress-despite-funding-compensation-and-galamsey-challenges/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/accra-kumasi-highway-dualisation-contractors-on-site-works-progress-despite-funding-compensation-and-galamsey-challenges/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-26-catholic-bishops-raise-alarm-over-politicians-chiefs-and-gal"
+    },
+    {
+      "id": "auto-2026-12-23-slow-justice-system-inadequate-prosecutors-contributing-to-d",
+      "date": "2026-12-23",
+      "category": "prosecution",
+      "title": "Slow justice system, inadequate prosecutors contributing to delays in justice delivery – Justice Abdulai",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Justice Abdulai said the figures reflected broader weaknesses in the country’s criminal justice system, which he noted was burdened by several challenges beyond the prosecution of illegal mining cases.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/slow-justice-system-inadequate-prosecutors-contributing"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/slow-justice-system-inadequate-prosecutors-contributing",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-23-eight-suspected-galamseyers-arrested-near-duayaw-nkwanta-pri",
+      "date": "2026-12-23",
+      "category": "arrest",
+      "title": "Eight suspected galamseyers arrested near Duayaw Nkwanta prison",
+      "place": "Duayaw Nkwanta",
+      "region": "Ahafo",
+      "lat": 7.18,
+      "lon": -2.1,
+      "summary": "The Ghana Prisons Service has arrested eight persons suspected of engaging in illegal mining activities on land close to the prison premises at Duayaw Nkwanta in the Ahafo Region. The arrest followed the detection of unusual sounds from an area behind the prison yard, which were suspected to be linked to illegal mining activities. In […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/eight-suspected-galamseyers-arrested-near-duayaw-nkwanta-prison/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/eight-suspected-galamseyers-arrested-near-duayaw-nkwanta-prison/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-23-noises-behind-duayaw-nkwanta-prison-lead-officers-to-eight-g"
     },
     {
       "id": "auto-2026-12-22-education-pupils-galamsey-2",
@@ -9553,7 +9963,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMizAFBVV95cUxQRzNQX0R1LUNNYzRoWmRoTzVNR0Z6bUdnMFlRb3BxM0JFbEJNVU5GUzB1V0lHSV9EODNpVW1qY0YtREdxVTlzZDl2T3VBT3Y4Szd6VU9xb19fYUVfVnByd1hOV2hzUW53ZVk0TmZIUGtyaU1zWDlHeEd4UlVuem83X1RsLVhLQngzMGNxZUtwTExrUi1lNjdfMGVHMzFpcElWeE01bXFVNjZITC0zWVNEUnEyMzlQelRmQU9jY2dZWXE2WUpRYm9LbGNEMHE?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-09-07-watch-as-fetish-priest-storms-illegal-mining-site-destroys-e"
     },
     {
       "id": "auto-2026-11-26-illegal-chainsaw-operations-hit-gridco-13-naimos-impostors-r",
@@ -11855,7 +12266,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/constituency-chairmen-of-ndc-in-ashanti-region-pledge-support-for-naimos-in-fight-against-galamsey",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-19T07:26:44.688Z"
+      "archivedAt": "2026-11-19T07:26:44.688Z",
+      "thread": "t-auto-2026-11-17-four-fake-illegal-mining-taskforce-members-arrested-in-nwene"
     },
     {
       "id": "auto-2026-11-18-galamsey-fight-stay-the-course",
@@ -12313,7 +12725,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeVhzRm9BU2RZUjR5VjJ2VVY2S2dOazBkYTBFTGpzTzlOOXR6S1pUMzlrbElycXEtdkRKeDQwRDBzQUEyZktDT0puUk0tMDJDME1RVERlT3BCT2Z6N1JhX19SSGpSSndaUzFwQzVkRVBpR1F3YnJEXzFPWXlmM1lHNTk0SF85Q3VUaURVbnd1VEZEcGY1UUhwenZuekJFTDY4YXE4cnZxU0dqRHVRSDlNY05Ob1dIUl9MRjdvZWdtMTJlYnVNcEU2dEdDTHlnLXBZUzVr?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-11-17-galamsey-naimos-doesn-t-inform-mces-dces-about-operations-du"
     },
     {
       "id": "auto-2026-11-17-galamsey-awula-serwaa-wants-ashanti-regional-minister-sacked",
@@ -17578,7 +17991,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-04T23:38:38.635Z",
-      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
+      "thread": "t-auto-2026-09-07-watch-as-fetish-priest-storms-illegal-mining-site-destroys-e"
     },
     {
       "id": "auto-2026-11-04-sand-and-stone-truck-operators-accuse-security-personnel-of-",
@@ -18208,7 +18621,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/naimos-arrests-illegal-miners-after-armed-obstruction-at-subin-akwaaboso.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
+      "thread": "t-auto-2026-09-07-watch-as-fetish-priest-storms-illegal-mining-site-destroys-e"
     },
     {
       "id": "auto-2026-11-03-prosecute-people-who-attack-journalists-gja",
@@ -18829,7 +19242,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMikAFBVV95cUxPRmF0VHJRN0tRUml6YXFVQXlfSG96WVhWT0xjZ0dhLWUtSGZYa0dkZy1sT0IyRDZZUVlzRzhqQ0lqQm9SbGlUUmI5UU82Ri1ocGtkekNZWXRCT3ZhYkdvRk9KT2hsUFE4dDJkMndWRGtHU2w5R09URzNXLThqR19fb0RkeUVnNW5NN0NIQnlXaXc?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-09-07-watch-as-fetish-priest-storms-illegal-mining-site-destroys-e"
     },
     {
       "id": "auto-2026-11-02-gold-mining-formalisation-must-not-legitimise-environmental-",
@@ -18950,7 +19364,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-11-02T15:48:09.373Z",
-      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
+      "thread": "t-auto-2026-09-07-watch-as-fetish-priest-storms-illegal-mining-site-destroys-e"
     },
     {
       "id": "auto-2026-11-02-naimos-arrests-suspected-illegal-miners-after-resistance-at-",
@@ -18970,7 +19384,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/naimos-arrests-suspected-illegal-miners-after-resistance-at-subin-akwaaboso/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
+      "thread": "t-auto-2026-09-07-watch-as-fetish-priest-storms-illegal-mining-site-destroys-e"
     },
     {
       "id": "auto-2026-11-02-goldbod-generates-1-011bn-from-gold-trade-in-october-project",
@@ -19310,7 +19724,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxPcG1pbkJCY0R0VW9xMlRvc3BBRmRyRExpMms2OWNnbkdmaUpFeTUzb0VGY1ZXQWl1cTU0aTNJa3JQY0ttS1FmT3VRLUxSSnBpN2tQa1RtZ2tCUGxRWFZUZXZseDM1SnRqOHNmbkp4SXN4clFHZ2p5TEtvM3hKVzJiMWxnQms?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-11-02-naimos-arrests-suspected-illegal-miners-at-subin-personnel-c"
+      "thread": "t-auto-2026-09-07-watch-as-fetish-priest-storms-illegal-mining-site-destroys-e"
     },
     {
       "id": "auto-2026-11-02-how-come-galamsey-is-getting-worst-despite-wontumi-s-arrest-",
@@ -24841,7 +25255,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE50Z3Bqek5KNHpGZjVwZ002UjFlVVBDamFPVVZxR0x2X3Q4a1lwc2RfRjVDMjZSSzlKMXo5YjVjV2hwcHZsQno5UGhwYUdtTXVfMkJTc1JhUmRsOGQxeDN6cFVweG7SAVxBVV95cUxPNS1LWWhLRkg2c0FtM0NzTzl4Wlo2aHZuSHBIaHlyOUxGZEJ0aXdmaVFFQTFqNUFZWGkyTU5jbFNYalYzWGxxNjJXMzBpc2REakl0Rm9Ea2RHMjRqcQ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-09-duncan-williams-calls-for-prayers-to-heal-ghana-s-land-and-w"
+      "thread": "t-auto-2026-08-24-when-the-shovel-meets-the-cheque-galamsey-and-the-paradox-of"
     },
     {
       "id": "auto-2026-10-23-fight-against-galamsey-galamsey-cuts-into-samartex-operation",
@@ -41019,7 +41433,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qT25UN3lUMGpiTS1nTVB2Q1hXY3l4MWVtMWgxY0d1eDBHQjI2bnVLTE9HNFItRXhkVjVRYVlPV3RETldWcDhIanZPblEwZEN2dHV3MmhZckRjaFk3TTluWWh0MA?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-08-26-catholic-bishops-raise-alarm-over-politicians-chiefs-and-gal"
     },
     {
       "id": "auto-2026-08-26-presbyterian-moderator-on-galamsey-corruption-agenda-111-and",
