@@ -1,13 +1,53 @@
 {
-  "updated": "2026-12-22T23:03:51.402Z",
+  "updated": "2026-12-23T06:01:21.354Z",
   "counts": {
-    "total": 2546,
+    "total": 2549,
     "verified": 28,
-    "automated": 2518,
+    "automated": 2521,
     "earliest": "2024-07-01",
-    "latest": "2026-12-22"
+    "latest": "2026-12-23"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-23-armah-buah-calls-on-zongo-leaders-to-lead-fight-against-gala",
+      "date": "2026-12-23",
+      "category": "water",
+      "title": "Armah Buah calls on Zongo leaders to lead fight against galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has urged Zongo chiefs, religious leaders, youth groups and opinion leaders to take an active role in the fight against illegal mining, warning that its impact on Ghana’s forests and water bodies threatens the health and future of generations.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/armah-buah-calls-on-zongo-leaders-to-lead-fight-against-galamsey/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/armah-buah-calls-on-zongo-leaders-to-lead-fight-against-galamsey/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-pol-2026-07-16-half-year"
+    },
+    {
+      "id": "auto-2026-12-23-people-in-konongo-are-mining-inside-their-homes-says-npp-s-k",
+      "date": "2026-12-23",
+      "category": "forest",
+      "title": "People in Konongo are mining inside their homes, says NPP's Kwasi Kwarteng",
+      "place": "Konongo",
+      "region": "Ashanti",
+      "lat": 6.62,
+      "lon": -1.22,
+      "summary": "The NPP communicator says voters will judge galamsey, prices and power cuts in 2028, not who leads the NDC.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/politics/kwarteng-ndc-executives-inconsequential-galamsey"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/politics/kwarteng-ndc-executives-inconsequential-galamsey",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-03-compare-galamsey-and-road-accidents-under-both-govts-kwasi-k"
+    },
     {
       "id": "auto-2026-12-22-education-pupils-galamsey-2",
       "date": "2026-12-22",
@@ -525,6 +565,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
+    },
+    {
+      "id": "auto-2026-12-22-fmi-calls-for-tougher-galamsey-fight-stronger-cybersecurity-",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "FMI calls for tougher galamsey fight, stronger cybersecurity in 2027",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "FMI calls for tougher galamsey fight, stronger cybersecurity in 2027 GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzVrM3RFcXNmUlI4YnczOElyWTcxWFkzY0kwc203WHA4MnFUMHphUkl1NmJiOC1UTEQ1QnA1UkJia3FUREo0dEs5T0VTWW5BS2czdEg0QTBmWWpmT2NtMjd6eXZIRG1xemRWajVLUVZnM1BQTy1OamZiQnAzdkptNXFuSVJUUjFNQXY2YlpSdnFwLThXRUx2Tjh3OHhaOGRueU5ROHJobTJNT2oxbXlma3RqNUU1R0hYM3A5UGJaR2c?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzVrM3RFcXNmUlI4YnczOElyWTcxWFkzY0kwc203WHA4MnFUMHphUkl1NmJiOC1UTEQ1QnA1UkJia3FUREo0dEs5T0VTWW5BS2czdEg0QTBmWWpmT2NtMjd6eXZIRG1xemRWajVLUVZnM1BQTy1OamZiQnAzdkptNXFuSVJUUjFNQXY2YlpSdnFwLThXRUx2Tjh3OHhaOGRueU5ROHJobTJNT2oxbXlma3RqNUU1R0hYM3A5UGJaR2c?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-12-21-mahama-s-catastrophic-failure-on-galamsey",
