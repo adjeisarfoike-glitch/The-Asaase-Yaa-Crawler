@@ -1,13 +1,51 @@
 {
-  "updated": "2026-12-23T22:57:25.854Z",
+  "updated": "2026-12-24T06:03:25.871Z",
   "counts": {
-    "total": 2579,
+    "total": 2582,
     "verified": 28,
-    "automated": 2551,
+    "automated": 2554,
     "earliest": "2024-07-01",
-    "latest": "2026-12-23"
+    "latest": "2026-12-24"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-24-galamsey-s-impact-deadly-mining-pits-dying-farms-in-okroase",
+      "date": "2026-12-24",
+      "category": "forest",
+      "title": "Galamsey’s impact: deadly mining pits, dying farms in Okroase",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey’s impact: deadly mining pits, dying farms in Okroase Ghana News Agency",
+      "metrics": {},
+      "source": {
+        "name": "Ghana News Agency",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnp4Rk0yY1Zqek85Y3ZDaDFmRUJkTUJickMtX1FDTk5EUXhpYTgwRERzWm9HZTdDUUEybkNuM2hYU25MMkNHS1VGT3lyTVpSei1pR2EzLUVXYWpMWmtfU09mMEJmemM1OEpPUU9nYml1UjMwSk9XTk1qQ0tnUTlCRUFRalNfS0FHMnExVnJBOA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnp4Rk0yY1Zqek85Y3ZDaDFmRUJkTUJickMtX1FDTk5EUXhpYTgwRERzWm9HZTdDUUEybkNuM2hYU25MMkNHS1VGT3lyTVpSei1pR2EzLUVXYWpMWmtfU09mMEJmemM1OEpPUU9nYml1UjMwSk9XTk1qQ0tnUTlCRUFRalNfS0FHMnExVnJBOA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-24-galamsey-crackdown-forestry-commission-retakes-9-forest-rese",
+      "date": "2026-12-24",
+      "category": "forest",
+      "title": "Galamsey Crackdown: Forestry Commission retakes 9 forest reserves from armed illegal miners",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey Crackdown: Forestry Commission retakes 9 forest reserves from armed illegal miners GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE5PUUVJN2x6Zkp0NXEwX1hVWEpIREtpQlNVOFA3TFJDS2FLcXFQX0doSE9nMXN0aXRuZEF0UzZ6XzBPajc5ekRSTHlfanB2aGpSRE1vVnBPZS1xMkpULVJnd1duaXM1QmptTi1nUXlaOWgtcTV3LWstNlgzVkN4OHR4Sjlrbm9MNEJLQlVoWjJxekhVMWdBZVlPUnNqOXJHamxWNHdlZVpqaS1YWE1nQ1JTMGJaQmlWdEhGZ3daUkxxa0RKSGh6eXZRNTVTS3JQYl9DQWw0VHc4YVJPQ19SNWd3MA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE5PUUVJN2x6Zkp0NXEwX1hVWEpIREtpQlNVOFA3TFJDS2FLcXFQX0doSE9nMXN0aXRuZEF0UzZ6XzBPajc5ekRSTHlfanB2aGpSRE1vVnBPZS1xMkpULVJnd1duaXM1QmptTi1nUXlaOWgtcTV3LWstNlgzVkN4OHR4Sjlrbm9MNEJLQlVoWjJxekhVMWdBZVlPUnNqOXJHamxWNHdlZVpqaS1YWE1nQ1JTMGJaQmlWdEhGZ3daUkxxa0RKSGh6eXZRNTVTS3JQYl9DQWw0VHc4YVJPQ19SNWd3MA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
     {
       "id": "auto-2026-12-23-armah-buah-calls-on-zongo-leaders-to-lead-fight-against-gala",
       "date": "2026-12-23",
@@ -617,6 +655,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-23-noises-behind-duayaw-nkwanta-prison-lead-officers-to-eight-g"
+    },
+    {
+      "id": "auto-2026-12-23-nothing-justifies-zero-prosecutions-from-499-arrests-ken-ash",
+      "date": "2026-12-23",
+      "category": "prosecution",
+      "title": "Nothing justifies zero prosecutions from 499 arrests – Ken Ashigbey slams state over weak galamsey convictions",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "By: Franklin ASARE-DONKOH The Convener of the Media Coalition Against Galamsey, Ing. Dr. Kenneth Ashigbey, has expressed deep frustration over the government’s failure to prosecute illegal mining suspects. According to him, nothing justifies recording zero successful prosecutions out of 499 arrests made in forest reserves in 2025. Speaking on TV3’s Ghana Tonight on Tuesday, December […]",
+      "metrics": {},
+      "source": {
+        "name": "GBC Ghana",
+        "url": "https://www.gbcghanaonline.com/general/nothing-justifies-zero-prosecutions-from-499-arrests-ken-ashigbey-slams-state-over-weak-galamsey-convictions/2026/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.gbcghanaonline.com/general/nothing-justifies-zero-prosecutions-from-499-arrests-ken-ashigbey-slams-state-over-weak-galamsey-convictions/2026/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
     },
     {
       "id": "auto-2026-12-22-education-pupils-galamsey-2",
