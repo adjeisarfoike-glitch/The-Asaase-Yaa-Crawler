@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24T06:03:25.871Z",
+  "updated": "2026-12-24T13:50:00.977Z",
   "counts": {
-    "total": 2582,
+    "total": 2585,
     "verified": 28,
-    "automated": 2554,
+    "automated": 2557,
     "earliest": "2024-07-01",
     "latest": "2026-12-24"
   },
@@ -31,20 +31,79 @@
       "id": "auto-2026-12-24-galamsey-crackdown-forestry-commission-retakes-9-forest-rese",
       "date": "2026-12-24",
       "category": "forest",
-      "title": "Galamsey Crackdown: Forestry Commission retakes 9 forest reserves from armed illegal miners",
+      "title": "Galamsey Crackdown: Forestry Commission retakes 9 forest reserves",
       "place": null,
       "region": "Unplaced",
       "lat": null,
       "lon": null,
-      "summary": "Galamsey Crackdown: Forestry Commission retakes 9 forest reserves from armed illegal miners GhanaWeb",
+      "summary": "Galamsey Crackdown: Forestry Commission retakes 9 forest reserves GhanaWeb",
       "metrics": {},
       "source": {
         "name": "GhanaWeb",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE5PUUVJN2x6Zkp0NXEwX1hVWEpIREtpQlNVOFA3TFJDS2FLcXFQX0doSE9nMXN0aXRuZEF0UzZ6XzBPajc5ekRSTHlfanB2aGpSRE1vVnBPZS1xMkpULVJnd1duaXM1QmptTi1nUXlaOWgtcTV3LWstNlgzVkN4OHR4Sjlrbm9MNEJLQlVoWjJxekhVMWdBZVlPUnNqOXJHamxWNHdlZVpqaS1YWE1nQ1JTMGJaQmlWdEhGZ3daUkxxa0RKSGh6eXZRNTVTS3JQYl9DQWw0VHc4YVJPQ19SNWd3MA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTWVUQUJKZjdjNDFUejM1Z0tJY1pMdjBtSlNIZFFzT1pURlJMYzFkQ0RlWjhEZ25mR2RFWHNWMHM0ZXgtLTRuUzhrTFFzLW1Rd3FKaDROX09YOUt2VVBlb3EzWVFKN1hZWkEwLTZLQ2d0VjBUQ19yMEFzc3IyUlg2WTVDaU1pWk1fZ3RqZTJhZVFVSU9GTEJGdU1NdGNZM3hUN0llbWF5ckhYUExHdm5FZzR1MTVRVUlBZ3BYaktZUW0?oc=5"
       },
-      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZE5PUUVJN2x6Zkp0NXEwX1hVWEpIREtpQlNVOFA3TFJDS2FLcXFQX0doSE9nMXN0aXRuZEF0UzZ6XzBPajc5ekRSTHlfanB2aGpSRE1vVnBPZS1xMkpULVJnd1duaXM1QmptTi1nUXlaOWgtcTV3LWstNlgzVkN4OHR4Sjlrbm9MNEJLQlVoWjJxekhVMWdBZVlPUnNqOXJHamxWNHdlZVpqaS1YWE1nQ1JTMGJaQmlWdEhGZ3daUkxxa0RKSGh6eXZRNTVTS3JQYl9DQWw0VHc4YVJPQ19SNWd3MA?oc=5",
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTWVUQUJKZjdjNDFUejM1Z0tJY1pMdjBtSlNIZFFzT1pURlJMYzFkQ0RlWjhEZ25mR2RFWHNWMHM0ZXgtLTRuUzhrTFFzLW1Rd3FKaDROX09YOUt2VVBlb3EzWVFKN1hZWkEwLTZLQ2d0VjBUQ19yMEFzc3IyUlg2WTVDaU1pWk1fZ3RqZTJhZVFVSU9GTEJGdU1NdGNZM3hUN0llbWF5ckhYUExHdm5FZzR1MTVRVUlBZ3BYaktZUW0?oc=5",
       "via": "rss",
       "verified": false
+    },
+    {
+      "id": "auto-2026-12-24-naimos-says-galamsey-can-be-managed-not-wiped-out",
+      "date": "2026-12-24",
+      "category": "forest",
+      "title": "NAIMOS says galamsey can be managed, not wiped out",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NAIMOS says galamsey can be managed, not wiped out NewsGhana",
+      "metrics": {},
+      "source": {
+        "name": "NewsGhana",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ybmN6Y3VLNUhtZUxNSnlaNTh6VDk3bXNoemEwVC1mckpFd2NsZHRGSVQwX09BMng1S1VpUFZNOFV6THVXbFpNeE5pdTJEMF9uY3dfWmkweFQzRk9fYkJEMDAtOWFleVJqRE9WNVBkbld4Zw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMickFVX3lxTE9ybmN6Y3VLNUhtZUxNSnlaNTh6VDk3bXNoemEwVC1mckpFd2NsZHRGSVQwX09BMng1S1VpUFZNOFV6THVXbFpNeE5pdTJEMF9uY3dfWmkweFQzRk9fYkJEMDAtOWFleVJqRE9WNVBkbld4Zw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-24-politicians-take-voters-for-granted-and-the-soldiers-are-wat",
+      "date": "2026-12-24",
+      "category": "policy",
+      "title": "Politicians take voters for granted and 'the soldiers are watching', Minority whip warns",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Weija-Gbawe MP Jerry Ahmed Shaib calls galamsey a national security risk and says campaigners have gone quiet.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/politics/shaib-soldiers-are-watching-politicians"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/politics/shaib-soldiers-are-watching-politicians",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-10-galamsey-atronie-residents-block-sunyani-ntrotroso-route-in-"
+    },
+    {
+      "id": "auto-2026-12-24-don-t-vote-until-galamsey-ends-gnpc-board-member-kwame-jantu",
+      "date": "2026-12-24",
+      "category": "forest",
+      "title": "Don't vote until galamsey ends, GNPC board member Kwame Jantuah tells Ghanaians",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The lawyer and CPP member says losing votes would force the NDC and NPP to work together, and he would lead the campaign.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/jantuah-dont-vote-until-galamsey-ends"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/jantuah-dont-vote-until-galamsey-ends",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-20-kwame-jantuah-calls-for-a-three-year-ban-on-all-forms-of-min"
     },
     {
       "id": "auto-2026-12-23-armah-buah-calls-on-zongo-leaders-to-lead-fight-against-gala",
