@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T13:43:13.951Z",
+  "updated": "2026-12-25T22:54:22.582Z",
   "counts": {
-    "total": 2606,
+    "total": 2609,
     "verified": 28,
-    "automated": 2578,
+    "automated": 2581,
     "earliest": "2024-07-01",
     "latest": "2026-12-25"
   },
@@ -85,6 +85,66 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipgFBVV95cUxOZldkaFVuWlJUbmhBNXNZRHNpeXh5UmVRM09MdVpaNTJUMGRyS1FneE5uakNPN3VUUEJDXzEwckZHai0tc0JJRWM2MmxReHFOalhyQmczNHZWajBmb0FVNkJkZ0V1dmJIeTY2NnRUamZrTTBjY29FbXFpRVF4V3JGNXR5enZPb0ItM2l5ZHJfUEFCR2FkTmFCYXFNUS1fTFNXd2xScGJn?oc=5",
       "via": "rss",
       "verified": false
+    },
+    {
+      "id": "auto-2026-12-25-presiding-bishop-calls-for-stronger-national-action-against-",
+      "date": "2026-12-25",
+      "category": "forest",
+      "title": "Presiding Bishop Calls for Stronger National Action Against Galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Presiding Bishop Calls for Stronger National Action Against Galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FMEE4b21XRlZSXzBZQzg3cjJfTEd3eFdfbkczLWdTQ3BwRmpLYXBwSkdqZTdUSFktNVctSHJtejlGTWtJc0NVRmV0RklMSEplOXlJXzdCT2ZBUDlJdjFzQVJRc9IBXEFVX3lxTE9SSjdJcWJYQi15ODBGMDVQd1dmLURobUx1dm5KNmZtZDFzT3V2MExXN01kYmFFWTFmdkVxWkJBZl9qZmVleVdsMHZnZG5NVWpkVUJjQi1pUXpfVVNI?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FMEE4b21XRlZSXzBZQzg3cjJfTEd3eFdfbkczLWdTQ3BwRmpLYXBwSkdqZTdUSFktNVctSHJtejlGTWtJc0NVRmV0RklMSEplOXlJXzdCT2ZBUDlJdjFzQVJRc9IBXEFVX3lxTE9SSjdJcWJYQi15ODBGMDVQd1dmLURobUx1dm5KNmZtZDFzT3V2MExXN01kYmFFWTFmdkVxWkJBZl9qZmVleVdsMHZnZG5NVWpkVUJjQi1pUXpfVVNI?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-20-fight-galamsey-with-total-commitment-arise-ghana-to-gov-t"
+    },
+    {
+      "id": "auto-2026-12-25-bawumia-spends-christmas-day-with-inmates-at-nsawam-includin",
+      "date": "2026-12-25",
+      "category": "prosecution",
+      "title": "Bawumia spends Christmas Day with inmates at Nsawam including Wontumi and Camila Alhassan",
+      "place": "Samreboi",
+      "region": "Western North",
+      "lat": 5.65,
+      "lon": -2.55,
+      "summary": "The leader of the opposition New Patriotic Party (NPP), Dr. Mahamudu Bawumia spent Christmas Day with inmates of the Nsawam Medium Security Prison. The former Vice President also made a generous donation towards supporting the facility and improving the festive experience for inmates. He used the opportunity to also visit incarcerated Bernard Antwi Boasiako, commonly known as Chairman Wontumi, a former Ashanti Region",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/bawumia-spends-christmas-day-with-inmates-at-nsawam-including-wontumi-and-camila-alhassan.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/bawumia-spends-christmas-day-with-inmates-at-nsawam-including-wontumi-and-camila-alhassan.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-25-bawumia-visits-chairman-wontumi-and-camilla-alhassan-at-nsaw",
+      "date": "2026-12-25",
+      "category": "prosecution",
+      "title": "Bawumia visits Chairman Wontumi and Camilla Alhassan at Nsawam prison for Christmas",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The NPP's presidential candidate also made a donation to the prison, his campaign says. Wontumi is appealing against a 20-year sentence for illegal mining.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/politics/bawumia-wontumi-camilla-alhassan-nsawam-christmas"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/politics/bawumia-wontumi-camilla-alhassan-nsawam-christmas",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
     },
     {
       "id": "auto-2026-12-24-galamsey-s-impact-deadly-mining-pits-dying-farms-in-okroase",
