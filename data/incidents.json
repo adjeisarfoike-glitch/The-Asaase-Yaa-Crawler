@@ -1,13 +1,33 @@
 {
-  "updated": "2026-12-24T22:53:19.035Z",
+  "updated": "2026-12-25T05:59:45.399Z",
   "counts": {
-    "total": 2600,
+    "total": 2602,
     "verified": 28,
-    "automated": 2572,
+    "automated": 2574,
     "earliest": "2024-07-01",
-    "latest": "2026-12-24"
+    "latest": "2026-12-25"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-25-galamsey-money-is-funding-political-campaigns-journalist",
+      "date": "2026-12-25",
+      "category": "policy",
+      "title": "Galamsey money is funding political campaigns – Journalist",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey money is funding political campaigns – Journalist GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRXljaS1QZThoVlo5MVMyVGphZXpzUDNnM1g1clR5YmdKbGNWTFJJSEc1dVpHUDRiTnBkSmh6M2FGdUJhRENqeTYxMmlmdlM4Y1NGZlZIS3VPR21BSURzVVVJZHJOQjFCREFyZEN4Zy1MeEw1Xy15X0UxN3lJb2JzbG5WZWFheDNmOG12VEI5VlY3c0liLVVPeVN6dnR2UnpxTGVRY1JSTDAwS3JTWG9sbHZwbElKUQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitgFBVV95cUxPRXljaS1QZThoVlo5MVMyVGphZXpzUDNnM1g1clR5YmdKbGNWTFJJSEc1dVpHUDRiTnBkSmh6M2FGdUJhRENqeTYxMmlmdlM4Y1NGZlZIS3VPR21BSURzVVVJZHJOQjFCREFyZEN4Zy1MeEw1Xy15X0UxN3lJb2JzbG5WZWFheDNmOG12VEI5VlY3c0liLVVPeVN6dnR2UnpxTGVRY1JSTDAwS3JTWG9sbHZwbElKUQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-you-lack-information-on-the-true-state-of-galamsey-fight-jou"
+    },
     {
       "id": "auto-2026-12-24-galamsey-s-impact-deadly-mining-pits-dying-farms-in-okroase",
       "date": "2026-12-24",
@@ -1030,6 +1050,25 @@
       "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
     },
     {
+      "id": "auto-2026-12-23-western-regional-minister-backs-revised-strategy-to-tackle-i",
+      "date": "2026-12-23",
+      "category": "policy",
+      "title": "Western Regional Minister backs revised strategy to tackle illegal mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Western Regional Minister backs revised strategy to tackle illegal mining Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRllpbEppWGJldExYRVk3cGo4elZpTGF0bkgyM19mekw3ekhoVkdJSGtOeEdNaV8tM0c4QjlJOFFSUWdpR3RFa0hSemZPOWpYRTJYRHo5OGtPMDZPWnRVUmUzY0hhTEJfYWZDVGZwMXZTUHR2dlFCSlpIcTE5OXhHLURxem83OWhHYVZBUnRadmVvOTNjaXQ5RFBB0gGYAUFVX3lxTE95RHEzamU1SllFUzJ4TzZ1eUpzNDYzMnhQUVQybzVZeUl5MFZ4OHdWa21wWUpiZl8yaDRKY09yeDFtQmM4OTRqdmtWX0p5OVhMSVlKUnI2STNITkw0RTAwREg5Wnh5Nklhd1g3ZkVlN29vZkZZY0FTRzVBQlR4U2p5cVFvWXd3dUx3QmpSWkIxdmpveWc2UExD?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimgFBVV95cUxPRllpbEppWGJldExYRVk3cGo4elZpTGF0bkgyM19mekw3ekhoVkdJSGtOeEdNaV8tM0c4QjlJOFFSUWdpR3RFa0hSemZPOWpYRTJYRHo5OGtPMDZPWnRVUmUzY0hhTEJfYWZDVGZwMXZTUHR2dlFCSlpIcTE5OXhHLURxem83OWhHYVZBUnRadmVvOTNjaXQ5RFBB0gGYAUFVX3lxTE95RHEzamU1SllFUzJ4TzZ1eUpzNDYzMnhQUVQybzVZeUl5MFZ4OHdWa21wWUpiZl8yaDRKY09yeDFtQmM4OTRqdmtWX0p5OVhMSVlKUnI2STNITkw0RTAwREg5Wnh5Nklhd1g3ZkVlN29vZkZZY0FTRzVBQlR4U2p5cVFvWXd3dUx3QmpSWkIxdmpveWc2UExD?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
       "id": "auto-2026-12-22-education-pupils-galamsey-2",
       "date": "2026-12-22",
       "category": "forest",
@@ -1263,7 +1302,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/mahamas-switch-on-your-phones-appeal-exposes-govts-failures-npp.html",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-12-22-npp-seeks-answers-on-cocoa-payments-galamsey-in-seven-demand",
@@ -1283,7 +1322,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/npp-seeks-answers-on-cocoa-payments-galamsey-in-seven-demands-to-mahama/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-12-22-galamsey-fight-i-would-ve-stopped-the-work-if-it-was-all-abo",
@@ -1506,7 +1545,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxOUndqSjhlbm81WXVOMWtaNzU2UlU3dk5aTUF6ekEwU09Za1Y0NUQ1SUF5NEp2eElleFJSeEo2blRQMVVnWmFOU0w1MXFDc05LdFNZZVJIQ2dNUGdQT1E3ZU80UEotX1BJRWx0UlZfZ3BlcTdhaDktQTRkSGNoU0pFNWk3Ulk?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-12-22-npp-presents-seven-demands-to-mahama-vows-to-track-governmen",
@@ -5457,7 +5496,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/kade-npp-urges-nana-boadi-to-advise-mahama-on-galamsey-unemployment-instead-of-attacking-bawumia/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-12-08-naimos-officers-to-wear-id-badges-body-cameras-over-imperson",
@@ -5536,7 +5575,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2NFYkduSmxLMEYtS2JfNzVMUmVpcFhZLXZfdjFGbm04aWxzUTZuQkg3VzdQZGtvdFZCWEpFeF9lc1AyejR4RnZWLW95Wm5HQXExOTMwaXlZWmpYLVRvdEk2YV84bjJiNkVnMVBoU21YMG0zcVR0ZDE3ZHVlWkdSeWRSNWV1RXZmVUd5UmlRaXc1ejJnTzRPWm9mazBmMWRhLTZMbzZ1aHFXZmhUNWhNWmprWHBYR1pVSnh4bUxRMUtnbGdRVUpxWFJnaXFkQ0tvd0E?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-12-08-ghana-arrests-eight-for-illegal-gold-mining-in-a-research-pl",
@@ -18607,7 +18646,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/mahamas-silence-on-obuasi-shts-other-national-matters-very-loud-nana-b/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
     },
     {
       "id": "auto-2026-11-04-galamsey-fight-naimos-to-receive-gh-200-million-in-2027-budg",
@@ -24676,7 +24715,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-10-25T16:12:42.056Z",
-      "thread": "t-auto-2026-10-25-goldbod-will-not-compromise-lbma-certification-for-galamsey-"
+      "thread": "t-auto-2026-10-23-formalising-unlicensed-miners-not-endorsement-of-galamsey-gn"
     },
     {
       "id": "auto-2026-10-25-goldbod-begins-stakeholder-consultations-ahead-of-2027-small",
@@ -24737,7 +24776,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-10-25T20:48:19.774Z",
-      "thread": "t-auto-2026-10-25-goldbod-will-not-compromise-lbma-certification-for-galamsey-"
+      "thread": "t-auto-2026-10-23-formalising-unlicensed-miners-not-endorsement-of-galamsey-gn"
     },
     {
       "id": "auto-2026-10-25-all-changfangs-cleared-from-ankobra-river",
