@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26T05:51:34.996Z",
+  "updated": "2026-12-26T13:01:56.046Z",
   "counts": {
-    "total": 2610,
+    "total": 2619,
     "verified": 28,
-    "automated": 2582,
+    "automated": 2591,
     "earliest": "2024-07-01",
     "latest": "2026-12-26"
   },
@@ -26,6 +26,161 @@
       "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/eastern-regional-house-chiefs-seven-cases-2026",
       "via": "rss",
       "verified": false
+    },
+    {
+      "id": "auto-2026-12-26-galamsey-is-like-armed-robbery-you-cannot-eradicate-it-the-m",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "'Galamsey Is Like Armed Robbery, You Cannot Eradicate It' — The Most Shameful Confession of Failure in Ghana's History",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "'Galamsey Is Like Armed Robbery, You Cannot Eradicate It' — The Most Shameful Confession of Failure in Ghana's History Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWFpaN3ZnSUxWNDR1R09TMk9qbkRRVTVmTTB3ZURTSXZGM0xMaXpMQVVzVFlRWkV6cUlLLUY0eGRoaVFZZVVoNC1KYTVoUDhBR3NuT1g2djhzck5UeDNTY0dtVW45NEc1T0RIcUEyRVh3V2xLaWZjVTRWQ1pUdm9mV0k1SWVHOE1WQlc3QUk4TnRTSUJBbFRLQzNB0gGYAUFVX3lxTE0yWnAtU0ZzYS01ekplWld0Zm5iaXhPclNGczNqcnpLV1c3b0NtaTBOV0NvT1F2TGM3UnFWNUdqRWp3NGZVbEtodDZ1OEVzLTUtcGhvV1pQVVlBWE9KeWlsNEVyZk5vOXpCRG81MV9UTy05d253YngtVERONW1ETjVoMnc2NTNZMzN0akF1YVBYd1ctY21qY0JF?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimgFBVV95cUxQWFpaN3ZnSUxWNDR1R09TMk9qbkRRVTVmTTB3ZURTSXZGM0xMaXpMQVVzVFlRWkV6cUlLLUY0eGRoaVFZZVVoNC1KYTVoUDhBR3NuT1g2djhzck5UeDNTY0dtVW45NEc1T0RIcUEyRVh3V2xLaWZjVTRWQ1pUdm9mV0k1SWVHOE1WQlc3QUk4TnRTSUJBbFRLQzNB0gGYAUFVX3lxTE0yWnAtU0ZzYS01ekplWld0Zm5iaXhPclNGczNqcnpLV1c3b0NtaTBOV0NvT1F2TGM3UnFWNUdqRWp3NGZVbEtodDZ1OEVzLTUtcGhvV1pQVVlBWE9KeWlsNEVyZk5vOXpCRG81MV9UTy05d253YngtVERONW1ETjVoMnc2NTNZMzN0akF1YVBYd1ctY21qY0JF?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-26-live-ndc-s-new-executives-cj-baffoe-bonnie-retires-and-galam",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "LIVE: NDC's new executives, CJ Baffoe-Bonnie retires and galamsey fight",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "LIVE: NDC's new executives, CJ Baffoe-Bonnie retires and galamsey fight 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd2NwZG1ibXVDSjRkcmdtbWtDbHNZMlcxZmZKTzR1NUVGY3lILVIxdW9BYkY2ZFdlZWFod3ZiMHE5Z0FCd0RkYzZDYmxMbVZfUmNLV0tQQVlHamJ1Vk9MUVlIUHU4UmVmUDZmZDBIYkNzckNKVy12LXNmb2Y2QjYwT0pR?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiggFBVV95cUxOd2NwZG1ibXVDSjRkcmdtbWtDbHNZMlcxZmZKTzR1NUVGY3lILVIxdW9BYkY2ZFdlZWFod3ZiMHE5Z0FCd0RkYzZDYmxMbVZfUmNLV0tQQVlHamJ1Vk9MUVlIUHU4UmVmUDZmZDBIYkNzckNKVy12LXNmb2Y2QjYwT0pR?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-26-tuc-calls-galamsey-a-national-emergency-and-says-it-must-be-",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "TUC calls galamsey a national emergency and says it must be defeated in 2027",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "TUC calls galamsey a national emergency and says it must be defeated in 2027 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GVlZ3N2N5Z1c3bVFBTk9kaW1fMXU4WG9zLUlOdFZxOW1lZ2Z2S3FDUmFXWVBKaVFxNHBRN01DamJYMGtRSnNBa0JUQm5DdzhOTy1rSHVneDJUVkpYQkNfQ1VIcnYwck9fN2dN?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMia0FVX3lxTE1GVlZ3N2N5Z1c3bVFBTk9kaW1fMXU4WG9zLUlOdFZxOW1lZ2Z2S3FDUmFXWVBKaVFxNHBRN01DamJYMGtRSnNBa0JUQm5DdzhOTy1rSHVneDJUVkpYQkNfQ1VIcnYwck9fN2dN?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-26-no-galamsey-case-from-western-region-forests-has-succeeded-s",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "No galamsey case from Western Region forests has succeeded since 2023, manager says",
+      "place": "Western Region",
+      "region": "Western",
+      "lat": 4.9,
+      "lon": -1.76,
+      "summary": "No galamsey case from Western Region forests has succeeded since 2023, manager says 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tT00yX2ZRbm1tbnpVZHRqbUhkc3ozMTRZak90dFFfZmJpRVNiM0hMaTJwbGZ2NzZNcTlueWJHMm04a2NITU95WGRhelJtRVZQWEl2TE5sSU1jVUs0UVdQZ3FDM05Ua3JWMWRvaER1REJ4QjJ2alBISVRKZw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMie0FVX3lxTE9tT00yX2ZRbm1tbnpVZHRqbUhkc3ozMTRZak90dFFfZmJpRVNiM0hMaTJwbGZ2NzZNcTlueWJHMm04a2NITU95WGRhelJtRVZQWEl2TE5sSU1jVUs0UVdQZ3FDM05Ua3JWMWRvaER1REJ4QjJ2alBISVRKZw?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-26-tuc-declares-galamsey-a-national-emergency-vows-decisive-act",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "TUC declares galamsey a national emergency, vows decisive action in 2027",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Trades Union Congress (TUC) has declared illegal mining, popularly known as galamsey, a national catastrophe and emergency, vowing to deploy every industrial relations tool at its disposal to end the menace in 2027.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/tuc-declares-galamsey-a-national-emergency-vows-decisive-action-in-2027/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/tuc-declares-galamsey-a-national-emergency-vows-decisive-action-in-2027/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-26-help-a-poor-person-outside-your-family-this-christmas-anglic",
+      "date": "2026-12-26",
+      "category": "policy",
+      "title": "Help a poor person outside your family this Christmas – Anglican Bishop",
+      "place": "Koforidua",
+      "region": "Eastern",
+      "lat": 6.09,
+      "lon": -0.26,
+      "summary": "The Bishop of the Koforidua Diocese of the Anglican Church, Rt Rev. Felix Odei Annancy, has urged Christians to go beyond the usual Christmas festivities and show practical love and kindness to the poor and vulnerable in society. He asked Christians to identify and support needy persons in their communities, including those outside their families and circles of friendship, saying such acts reflected the true meaning ",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/help-a-poor-person-outside-your-family-this-christmas-anglican-bishop.html"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.graphic.com.gh/news/general-news/help-a-poor-person-outside-your-family-this-christmas-anglican-bishop.html",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-07-anglican-church-calls-on-chiefs-to-reclaim-lands-leased-out-"
+    },
+    {
+      "id": "auto-2026-12-26-martyring-chairman-wontumi",
+      "date": "2026-12-26",
+      "category": "prosecution",
+      "title": "Martyring Chairman Wontumi",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Step by step, Chairman Wontumi's conviction is being retold as a crucifixion. The bill will go to the fight against galamsey and to the courts.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/opinion/martyring-chairman-wontumi"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/opinion/martyring-chairman-wontumi",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-26-playback-keypoints-ndc-s-new-leaders-baffoe-bonnie-s-time-as",
+      "date": "2026-12-26",
+      "category": "prosecution",
+      "title": "Playback- KeyPoints: NDC's new leaders, Baffoe-Bonnie's time as Chief Justice and galamsey bail",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Alfred Ocansey's panel on TV3's The KeyPoints debates the NDC's new leaders, Paul Baffoe-Bonnie's time as Chief Justice and why galamsey suspects keep getting bail.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/ndcs-new-executives-cj-baffoe-bonnie-retires-galamsey"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/ndcs-new-executives-cj-baffoe-bonnie-retires-galamsey",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-06-instil-justice-fairness-and-integrity-in-children-early-chie"
     },
     {
       "id": "auto-2026-12-25-galamsey-money-is-funding-political-campaigns-journalist",
@@ -164,6 +319,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-25-intensify-fight-against-galamsey-youth-unemployment-ame-zion",
+      "date": "2026-12-25",
+      "category": "forest",
+      "title": "Intensify fight against galamsey, youth unemployment – AME Zion Church urges Mahama",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Intensify fight against galamsey, youth unemployment – AME Zion Church urges Mahama CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU1VFLWFhYV9saVZGM3BycmdfX3U3WUxseVpfa1hBbnVBdVVocWwwd2Y4bVFHeTdicWwwV0V3cFRvMktBalk4Q2cyb21Pa3JWaGl1RUFkWFVRSEdhMHZNaGl6LVJBalY5NHdtM2dEVHl2RFFFcmVma3JKZURmb2xheGlaV0gyMm5lTDhUMHZtc2tEeGg2UV9ZT0dvWGFhUmVWS3lxNHNEMW1sZUFqTzVLTC1FdDdRWTBkQmc?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiugFBVV95cUxNU1VFLWFhYV9saVZGM3BycmdfX3U3WUxseVpfa1hBbnVBdVVocWwwd2Y4bVFHeTdicWwwV0V3cFRvMktBalk4Q2cyb21Pa3JWaGl1RUFkWFVRSEdhMHZNaGl6LVJBalY5NHdtM2dEVHl2RFFFcmVma3JKZURmb2xheGlaV0gyMm5lTDhUMHZtc2tEeGg2UV9ZT0dvWGFhUmVWS3lxNHNEMW1sZUFqTzVLTC1FdDdRWTBkQmc?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-19-methodist-church-ghana-calls-for-stronger-action-on-environm"
     },
     {
       "id": "auto-2026-12-24-galamsey-s-impact-deadly-mining-pits-dying-farms-in-okroase",
@@ -8122,7 +8297,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0hTX0l0eDNZejYwaHY3WmxqdjVyajE5VDQ4N2tFdFNaZHZCaFR6QUJrRENWWG1FLWY0M1YtRkhOSnJ1ZkNuVjRGT0x0cmpzc2FDRWZ0T1dUMlVDaEdfcjk1VEdTX2pjM0p5bDdXNkY0UlBPQzFGdlpUSjBjNGlCM01KdEVPdmp2THRyWmhLSTN4aXA0SE1V0gGWAUFVX3lxTFBmSlFSRl8tZ0ZITUw4M0Z3dF9VNnNXU3lGZFFvQVJiemgyTUxsWmJTR3ZYSkxpcDRENXppM2tOX05LaWRrcUJidXV4QzUxV1VnbTR6TTliay1tdXo3cExVU2RGZ3FKa2h1RTZOdnJENnNOWm9qNVV5SnRKa0VubXJxUnFWWjg1RllwMHJscWZZUXlpRTFsQQ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-28-galamsey-mpohor-fiase-dce-police-commander-must-be-sentenced"
+      "thread": "t-auto-2026-11-30-failure-is-not-an-option-lands-minister-charges-naimos-to-in"
     },
     {
       "id": "auto-2026-11-30-reflections-by-s-m-a-galamsey-we-cannot-afford-this-politica",
@@ -8317,7 +8492,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmtFYWdvR3JXUkxUZml2T0o4NDdGdHZYMXVqaUxpMUw4amRSXzU4VTBVMFhnNTdvaGkybzAxTmxEc0RLaEk5Ylkwb09yRmkzQU1xNTNmUzBtYlQ4X05icHFlV2FRYXNBeDd0Vk05eGYtTWNCd3J2YWJoT0Nmd0NOWHdCckU?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-28-galamsey-mpohor-fiase-dce-police-commander-must-be-sentenced"
+      "thread": "t-auto-2026-11-30-failure-is-not-an-option-lands-minister-charges-naimos-to-in"
     },
     {
       "id": "auto-2026-11-30-kofi-bentil-calls-for-dismissal-of-lands-minister-minerals-c",
@@ -8414,7 +8589,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHlyV0RxdU1SVWNZMzJjS2Q4cDFxUHJsUEJtbW5PelVqTDNUdXFaM3p0bGJlajB4RDJNd3dPcU5TQ1RxQ0NxcUdzTGJxcTdYclpQV0Zqa3Y0X05wTkE4VTNmcGtkT252b1VxMEMyaUlkcmgwYTlpcUZpenhSNXRzZXZxSWgyd3I0Wm45clBPQkVjNXFXWTZjcGxSV3pqRFZTbW5jT05MTlZNUUUx?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-28-galamsey-mpohor-fiase-dce-police-commander-must-be-sentenced"
+      "thread": "t-auto-2026-11-30-failure-is-not-an-option-lands-minister-charges-naimos-to-in"
     },
     {
       "id": "auto-2026-11-30-sack-lands-minister-minerals-commission-ceo-over-galamsey-fi",
@@ -17834,7 +18009,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFZSWnpIbXVORnJta2xoRzA5NjZKVnNqVXY4bkY4V1hqMTA5YlMxRmVQYTBmTEZtZGJ4bXZDSzZWaDkyaGZjbHdrbkEtZ24yT3lFMkdvQ3lTc2plcWZIM1I2NnR3cXQ4R1R1aEpoOFJXTE5WN09yU3RGTHFuSlBtQkFuODlQbE5uemhJUFNFb2ticW1LYndQa3Z6cDVmM0U?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-07T21:46:49.596Z"
+      "archivedAt": "2026-11-07T21:46:49.596Z",
+      "thread": "t-auto-2026-11-07-anglican-church-calls-on-chiefs-to-reclaim-lands-leased-out-"
     },
     {
       "id": "auto-2026-11-06-eu-says-galamsey-is-eroding-gains-from-development-projects-",
