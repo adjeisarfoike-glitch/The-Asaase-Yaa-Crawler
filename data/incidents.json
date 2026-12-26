@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26T13:01:56.046Z",
+  "updated": "2026-12-26T21:51:16.800Z",
   "counts": {
-    "total": 2619,
+    "total": 2623,
     "verified": 28,
-    "automated": 2591,
+    "automated": 2595,
     "earliest": "2024-07-01",
     "latest": "2026-12-26"
   },
@@ -183,6 +183,65 @@
       "thread": "t-auto-2026-11-06-instil-justice-fairness-and-integrity-in-children-early-chie"
     },
     {
+      "id": "auto-2026-12-26-ghana-has-lost-the-galamsey-fight-kofi-bentil",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "Ghana has lost the galamsey fight – Kofi Bentil",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana has lost the galamsey fight – Kofi Bentil 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zUEt0dHQzMUd1ejRReVZxcFk5dFRLdksybDlxZEZacXR6dkRzbHZHWXNIQ1hZS3FIMlh6eVBvaVlVVnVhaVk4ZllkYmFkLVhyVGFYQ3FxLWtlUHo5aDdGZHkwUVhOOUdiT19Uag?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMibEFVX3lxTE8zUEt0dHQzMUd1ejRReVZxcFk5dFRLdksybDlxZEZacXR6dkRzbHZHWXNIQ1hZS3FIMlh6eVBvaVlVVnVhaVk4ZllkYmFkLVhyVGFYQ3FxLWtlUHo5aDdGZHkwUVhOOUdiT19Uag?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-22-galamsey-akufo-addo-s-gov-t-tried-and-failed-ndc-gov-t-is-no"
+    },
+    {
+      "id": "auto-2026-12-26-tuc-declares-galamsey-a-national-emergency-plans-renewed-cam",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "TUC Declares Galamsey a National Emergency, Plans Renewed Campaign in 2027 | Ghana News",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "TUC Declares Galamsey a National Emergency, Plans Renewed Campaign in 2027 | Ghana News Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wdTQ5ajhvYmJuQWNPQzRUS19nYkJNdTNzam8yMHkzV3dwdUVXck9Wa0N4TlJrQVBQbFROMHZkN2VWU25ObGpkT0ttcGJLWTVlc2ZpNlBJVVlrcm5yeDFsUDJMRdIBXEFVX3lxTE1YUm5TUzEtZF8xeHpzNXBNTmxBM1pTdHFxTV91SjhWbWRWd21qaW5lcS1jUHY5U1k1RTFvWG5pUlBCYlJqVEk0NnlwR0s1UFlSY0ZqWHZWOGo4UGNv?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wdTQ5ajhvYmJuQWNPQzRUS19nYkJNdTNzam8yMHkzV3dwdUVXck9Wa0N4TlJrQVBQbFROMHZkN2VWU25ObGpkT0ttcGJLWTVlc2ZpNlBJVVlrcm5yeDFsUDJMRdIBXEFVX3lxTE1YUm5TUzEtZF8xeHpzNXBNTmxBM1pTdHFxTV91SjhWbWRWd21qaW5lcS1jUHY5U1k1RTFvWG5pUlBCYlJqVEk0NnlwR0s1UFlSY0ZqWHZWOGo4UGNv?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-26-mahama-keeps-galamsey-emergency-as-last-resort-plans-more-gu"
+    },
+    {
+      "id": "auto-2026-12-26-tony-aidoo-wants-two-battalions-in-the-forests-for-three-wee",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "Tony Aidoo wants two battalions in the forests for three weeks to clear out galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Tony Aidoo wants two battalions in the forests for three weeks to clear out galamsey 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aYTk2ODRqMGd1VjhUcGFKdUM2ZGxVczBYcWZFa0h2UDRnT1NzVEp4eV9td1IxY0c0NDRBSFlSTzhaUFVYN1NIalRUdEctTXFGOThZcTBVZ2FqbzFlQm54V0ZsNzVoM3VvM0hVT09TRUNjNTg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMic0FVX3lxTE1aYTk2ODRqMGd1VjhUcGFKdUM2ZGxVczBYcWZFa0h2UDRnT1NzVEp4eV9td1IxY0c0NDRBSFlSTzhaUFVYN1NIalRUdEctTXFGOThZcTBVZ2FqbzFlQm54V0ZsNzVoM3VvM0hVT09TRUNjNTg?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
       "id": "auto-2026-12-25-galamsey-money-is-funding-political-campaigns-journalist",
       "date": "2026-12-25",
       "category": "policy",
@@ -339,6 +398,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-19-methodist-church-ghana-calls-for-stronger-action-on-environm"
+    },
+    {
+      "id": "auto-2026-12-25-tuc-declares-2027-watershed-year-to-defeat-galamsey",
+      "date": "2026-12-25",
+      "category": "forest",
+      "title": "TUC declares 2027 watershed year to defeat galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "TUC declares 2027 watershed year to defeat galamsey CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEtDdXVwcmVGcU9DWnptN19xSVBDa3hlX0dqLXQ1RFFWV0VscWFyWXROX0UtUHJaWEFZUlZ1cnVnZjE0WjBhWGVSVnlFZ0taWXEzMHkyaVhfa3BNNElMOHAxbnVDNzlXRzktSVczWnFJNWwtdkxnWVJUQlh1YlpoOExfa0ExSXVyWm9YWnVxNDVGclk?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEtDdXVwcmVGcU9DWnptN19xSVBDa3hlX0dqLXQ1RFFWV0VscWFyWXROX0UtUHJaWEFZUlZ1cnVnZjE0WjBhWGVSVnlFZ0taWXEzMHkyaVhfa3BNNElMOHAxbnVDNzlXRzktSVczWnFJNWwtdkxnWVJUQlh1YlpoOExfa0ExSXVyWm9YWnVxNDVGclk?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-12-24-galamsey-s-impact-deadly-mining-pits-dying-farms-in-okroase",
@@ -34186,7 +34264,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEdKTEU3QVNzYXJBNGloeFNjcHVHNUVfcUFJa1JKem9scmY1Qml5dUh5N25IbmdoN18wd0prOXJ5Q1VpQkY3LWtRcXZsNXpobG9xRHo1YVRueFZzTkRVUE9RaDJxeWlXbUhGWlFpdy1rdzNBV1dBdi1QYkNCdDdVcVVERlpaSkFvcUg5Rl9feDlFR2hm?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-09-26-mahama-keeps-galamsey-emergency-as-last-resort-plans-more-gu"
     },
     {
       "id": "auto-2026-09-26-stakeholders-demand-action-against-foreign-led-illegal-minin",
