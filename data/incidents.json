@@ -1,13 +1,32 @@
 {
-  "updated": "2026-12-25T22:54:22.582Z",
+  "updated": "2026-12-26T05:51:34.996Z",
   "counts": {
-    "total": 2609,
+    "total": 2610,
     "verified": 28,
-    "automated": 2581,
+    "automated": 2582,
     "earliest": "2024-07-01",
-    "latest": "2026-12-25"
+    "latest": "2026-12-26"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-26-eastern-region-chiefs-resolved-seven-chieftaincy-cases-this-",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "Eastern Region chiefs resolved seven chieftaincy cases this year but say money is short",
+      "place": "Eastern Region",
+      "region": "Eastern",
+      "lat": 6.09,
+      "lon": -0.26,
+      "summary": "Nene Sakite II says slow cases, illegal mining and a lack of money are the main problems facing the Eastern Regional House of Chiefs.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/eastern-regional-house-chiefs-seven-cases-2026"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/eastern-regional-house-chiefs-seven-cases-2026",
+      "via": "rss",
+      "verified": false
+    },
     {
       "id": "auto-2026-12-25-galamsey-money-is-funding-political-campaigns-journalist",
       "date": "2026-12-25",
