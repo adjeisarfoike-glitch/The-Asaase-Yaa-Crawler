@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27T05:43:17.007Z",
+  "updated": "2026-12-27T13:12:01.192Z",
   "counts": {
-    "total": 2624,
+    "total": 2627,
     "verified": 28,
-    "automated": 2596,
+    "automated": 2599,
     "earliest": "2024-07-01",
     "latest": "2026-12-27"
   },
@@ -24,6 +24,44 @@
         "url": "https://www.adomonline.com/democracy-hub-to-embark-on-galamsey-tour-on-december-30/"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/democracy-hub-to-embark-on-galamsey-tour-on-december-30/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-27-democracy-hub-to-take-citizens-to-see-galamsey-damage-in-eas",
+      "date": "2026-12-27",
+      "category": "forest",
+      "title": "Democracy Hub to take citizens to see galamsey damage in Eastern Region on 30 December",
+      "place": "Eastern Region",
+      "region": "Eastern",
+      "lat": 6.09,
+      "lon": -0.26,
+      "summary": "Democracy Hub to take citizens to see galamsey damage in Eastern Region on 30 December 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FWDc5WVVGeUhZczBrYkJ2bTZGc1UxZ3FPNnpRLXN0SXczNURLcXlCZjNidTI4aVZacW5wM0hiXzBJaFA3TnFWOXRKQWNhd09zVEZ0d1lsY1Nyc2dISTNUUld4SmNtQVdkTDJHNW1GM01iRFU?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMic0FVX3lxTE5FWDc5WVVGeUhZczBrYkJ2bTZGc1UxZ3FPNnpRLXN0SXczNURLcXlCZjNidTI4aVZacW5wM0hiXzBJaFA3TnFWOXRKQWNhd09zVEZ0d1lsY1Nyc2dISTNUUld4SmNtQVdkTDJHNW1GM01iRFU?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-27-democracy-hub-announces-december-30-tour-of-galamsey-affecte",
+      "date": "2026-12-27",
+      "category": "water",
+      "title": "Democracy Hub announces December 30 tour of galamsey-affected communities",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Democracy Hub will on December 30 embark on a tour of communities affected by illegal mining to assess the destruction of water bodies and farmlands and engage residents on the impact of the activities on their livelihoods. The exercise, which forms part of the organisation’s #StopGalamseyNow campaign, is intended to give participants first-hand insight into […]",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/democracy-hub-announces-december-30-tour-of-galamsey-affected-communities/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/democracy-hub-announces-december-30-tour-of-galamsey-affected-communities/",
       "via": "rss",
       "verified": false
     },
@@ -8314,6 +8352,25 @@
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3pCaFBjZ09Wa2kzQkQ0cFVFVUlaVGc5Z19qUUJnc3MtRzB0azNobmI3OGg5aGpPaEZqQ1FCYVZtV1FMUXlXY1hBaENIa2EwN3NmTTE5WEFqQVd2T3NGeUlDSkZjSWhHeUZIT3FSUWY4cGs5SjM2ai12Zm55bEQzd3lkWE41dVYwXzJlaUUzLTlCYzl0cGZBOXZQczBwOXd4S0tzRXpvTF9zd2RocndDd2FSRkFZR2szUnE3Qk91M1FBVzl3NnhGQzJMVDdwU2psNGdQUnU4N1RaTEVk?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ3pCaFBjZ09Wa2kzQkQ0cFVFVUlaVGc5Z19qUUJnc3MtRzB0azNobmI3OGg5aGpPaEZqQ1FCYVZtV1FMUXlXY1hBaENIa2EwN3NmTTE5WEFqQVd2T3NGeUlDSkZjSWhHeUZIT3FSUWY4cGs5SjM2ai12Zm55bEQzd3lkWE41dVYwXzJlaUUzLTlCYzl0cGZBOXZQczBwOXd4S0tzRXpvTF9zd2RocndDd2FSRkFZR2szUnE3Qk91M1FBVzl3NnhGQzJMVDdwU2psNGdQUnU4N1RaTEVk?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-01-ghana-s-gold-is-saving-its-economy-who-will-save-its-rivers-",
+      "date": "2026-12-01",
+      "category": "water",
+      "title": "Ghana’s gold is saving its economy. Who will save its rivers from illegal mining?",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Ghana’s gold is saving its economy. Who will save its rivers from illegal mining? The Africa Report",
+      "metrics": {},
+      "source": {
+        "name": "The Africa Report",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWoxVTF4WDl5Y1MzTVFvbktDeXByc2p0QUhoazlOOEJ3VWdUNnZEcHFBZlVDM050YjdHUmxEd1FlSWMwRmhHTTVlYWRsU0pjejBKQThra2J6NVRjOFItdjhhd25raGh4WmRxODVraHJsN0VveFVxWm9jQTlqeG5IZlNPZVdGLUZaeTlZUWFMdlBJSTNHSW1mRWxBTTl0SjlEel8yeld2V3RUNWRmUEZSdXVpX2ZKbFlZSlE?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWoxVTF4WDl5Y1MzTVFvbktDeXByc2p0QUhoazlOOEJ3VWdUNnZEcHFBZlVDM050YjdHUmxEd1FlSWMwRmhHTTVlYWRsU0pjejBKQThra2J6NVRjOFItdjhhd25raGh4WmRxODVraHJsN0VveFVxWm9jQTlqeG5IZlNPZVdGLUZaeTlZUWFMdlBJSTNHSW1mRWxBTTl0SjlEel8yeld2V3RUNWRmUEZSdXVpX2ZKbFlZSlE?oc=5",
       "via": "rss",
       "verified": false
     },
