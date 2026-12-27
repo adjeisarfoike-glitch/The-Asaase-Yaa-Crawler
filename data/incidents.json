@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27T13:12:01.192Z",
+  "updated": "2026-12-27T22:16:15.312Z",
   "counts": {
-    "total": 2627,
+    "total": 2631,
     "verified": 28,
-    "automated": 2599,
+    "automated": 2603,
     "earliest": "2024-07-01",
     "latest": "2026-12-27"
   },
@@ -62,6 +62,84 @@
         "url": "https://www.myjoyonline.com/democracy-hub-announces-december-30-tour-of-galamsey-affected-communities/"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/democracy-hub-announces-december-30-tour-of-galamsey-affected-communities/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-27-democracy-hub-mobilises-citizens-for-december-30-galamsey-fa",
+      "date": "2026-12-27",
+      "category": "forest",
+      "title": "Democracy Hub Mobilises Citizens for December 30 Galamsey Fact-Finding Tour | Ghana News",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Democracy Hub Mobilises Citizens for December 30 Galamsey Fact-Finding Tour | Ghana News Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13RTI5Ni10dzBUZlVxNjFIcVU4RXpqTngtSUtrYkhnR3BZQjYyUWk5RnhqYWhtakIxTVpuNFJ5QkwzTG90RUVsQlJhSjBVTmIzc0F6RFNDZGhmYnJwUTdlWURhONIBXEFVX3lxTFBDZDhlSXNVcjhjRXZLdEtMZ2Yxc0ZfQjBmQmsybXZwMjhiUFgtaVVFMEdjUDB4UFZvS0FTQmhtbnlnREhwblpWNGEyWGV5aGNfZjZUSFVTY014c3VT?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE13RTI5Ni10dzBUZlVxNjFIcVU4RXpqTngtSUtrYkhnR3BZQjYyUWk5RnhqYWhtakIxTVpuNFJ5QkwzTG90RUVsQlJhSjBVTmIzc0F6RFNDZGhmYnJwUTdlWURhONIBXEFVX3lxTFBDZDhlSXNVcjhjRXZLdEtMZ2Yxc0ZfQjBmQmsybXZwMjhiUFgtaVVFMEdjUDB4UFZvS0FTQmhtbnlnREhwblpWNGEyWGV5aGNfZjZUSFVTY014c3VT?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-27-democracy-hub-mobilises-citizens-for-december-30-galamsey-fa"
+    },
+    {
+      "id": "auto-2026-12-27-too-much-dishonesty-in-ghana-fr-campbell-tackles-galamsey-mo",
+      "date": "2026-12-27",
+      "category": "forest",
+      "title": "'Too much dishonesty in Ghana’ – Fr Campbell tackles galamsey, moral decadence",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "'Too much dishonesty in Ghana’ – Fr Campbell tackles galamsey, moral decadence GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTHBGWWNQOWdiNXBkc3FVMzVaQU16aEJoVkZmelBtWFhvSl9IaWdudW96d3ROOGRVb1Y5UjhZNUNYdkItNjJTNHhjdl94cnhUYS1TeE5tQ0o2a2lOdTYySkxFWW8xUGZxZ3lOSXlxV1M4azZLR1puMWVKUlN6S3g3Vzd2S2ZIVmhmYk1YeFVHOTVtRThYNzlyVVRwa21uZW92c2JWNTR5b19ZYjRKN3doTkMwTV9JUmRhOU1xdUMyU1ZLeXlheUozdHpLT3Q?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMizAFBVV95cUxPTHBGWWNQOWdiNXBkc3FVMzVaQU16aEJoVkZmelBtWFhvSl9IaWdudW96d3ROOGRVb1Y5UjhZNUNYdkItNjJTNHhjdl94cnhUYS1TeE5tQ0o2a2lOdTYySkxFWW8xUGZxZ3lOSXlxV1M4azZLR1puMWVKUlN6S3g3Vzd2S2ZIVmhmYk1YeFVHOTVtRThYNzlyVVRwa21uZW92c2JWNTR5b19ZYjRKN3doTkMwTV9JUmRhOU1xdUMyU1ZLeXlheUozdHpLT3Q?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-27-democracy-hub-plans-fact-finding-tour-of-illegal-mining-site",
+      "date": "2026-12-27",
+      "category": "forest",
+      "title": "Democracy Hub Plans Fact-Finding Tour of Illegal Mining Sites in Ghana’s Eastern Region: 5 outlets compared",
+      "place": "Eastern Region",
+      "region": "Eastern",
+      "lat": 6.09,
+      "lon": -0.26,
+      "summary": "Democracy Hub Plans Fact-Finding Tour of Illegal Mining Sites in Ghana’s Eastern Region: 5 outlets compared NewsCord",
+      "metrics": {},
+      "source": {
+        "name": "NewsCord",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeTFjNl9ic1M1LVdzUWlLcTZRdEljVkZaMUZUUWFtOFlaTzVueGplZUtpQmUtdGszX0NoVF9ES21QNWxHX3J0dFNPX1dJRFo1anl6dXBlNFhqRGFYOE5Sdk4xOWc0NktZbHNkYmZEcGs3dVJLZWQtbldZYmVwWUFtNklITlNRRDI3ZHB5Mmt1bUtHVWNQWFBMUGYyb2x1dDhSQ3p6cE02YXYwYXAtaWRrdGhqdEZTcmtVYUUtLW9vMXJXaGRfN3dhQXJmYlZDME9tSGR4Z3hiYnVJWXc4TWl5Qm9MMWMwOVBx?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeTFjNl9ic1M1LVdzUWlLcTZRdEljVkZaMUZUUWFtOFlaTzVueGplZUtpQmUtdGszX0NoVF9ES21QNWxHX3J0dFNPX1dJRFo1anl6dXBlNFhqRGFYOE5Sdk4xOWc0NktZbHNkYmZEcGs3dVJLZWQtbldZYmVwWUFtNklITlNRRDI3ZHB5Mmt1bUtHVWNQWFBMUGYyb2x1dDhSQ3p6cE02YXYwYXAtaWRrdGhqdEZTcmtVYUUtLW9vMXJXaGRfN3dhQXJmYlZDME9tSGR4Z3hiYnVJWXc4TWl5Qm9MMWMwOVBx?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-27-democracy-hub-mobilises-citizens-for-december-30-galamsey-fa"
+    },
+    {
+      "id": "auto-2026-12-27-drug-abuse-illegal-firearms-fuelling-galamsey-related-violen",
+      "date": "2026-12-27",
+      "category": "forest",
+      "title": "Drug abuse, illegal firearms fuelling galamsey-related violence – National Peace Council",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The National Peace Council has identified drug abuse and the proliferation of illicit firearms among illegal miners as major factors contributing to violent confrontations between galamsey operators and security personnel in mining communities.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/drug-abuse-illegal-firearms-fuelling-galamsey-related-violence-national-peace-council/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/drug-abuse-illegal-firearms-fuelling-galamsey-related-violence-national-peace-council/",
       "via": "rss",
       "verified": false
     },
