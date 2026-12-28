@@ -1,13 +1,53 @@
 {
-  "updated": "2026-12-27T22:16:15.312Z",
+  "updated": "2026-12-28T06:22:38.675Z",
   "counts": {
-    "total": 2631,
+    "total": 2635,
     "verified": 28,
-    "automated": 2603,
+    "automated": 2607,
     "earliest": "2024-07-01",
-    "latest": "2026-12-27"
+    "latest": "2026-12-28"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-28-stop-the-succession-noise-and-fight-galamsey-tony-aidoo-to-n",
+      "date": "2026-12-28",
+      "category": "policy",
+      "title": "Stop the succession noise and fight galamsey – Tony Aidoo to NDC executives",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has urged the party’s new national executives to prioritise the fight against illegal mining rather than engage in premature succession politics.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/stop-the-succession-noise-and-fight-galamsey-tony-aidoo-to-ndc-executives/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/stop-the-succession-noise-and-fight-galamsey-tony-aidoo-to-ndc-executives/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-26-tony-aidoo-wants-two-battalions-in-the-forests-for-three-wee"
+    },
+    {
+      "id": "auto-2026-12-28-ghana-is-battling-galamsey-not-a-succession-crisis-tony-aido",
+      "date": "2026-12-28",
+      "category": "forest",
+      "title": "Ghana is battling galamsey, not a succession crisis – Tony Aidoo tells NDC leaders",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Dr Tony Aidoo, a leading member of the National Democratic Congress (NDC), has urged the party’s new national executives to prioritise the fight against illegal mining rather than engage in premature discussions about who succeeds President John Mahama.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/ghana-is-battling-galamsey-not-a-succession-crisis-tony-aidoo-tells-ndc-leaders/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/ghana-is-battling-galamsey-not-a-succession-crisis-tony-aidoo-tells-ndc-leaders/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-26-tony-aidoo-wants-two-battalions-in-the-forests-for-three-wee"
+    },
     {
       "id": "auto-2026-12-27-democracy-hub-to-embark-on-galamsey-tour-on-december-30",
       "date": "2026-12-27",
@@ -374,7 +414,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMic0FVX3lxTE1aYTk2ODRqMGd1VjhUcGFKdUM2ZGxVczBYcWZFa0h2UDRnT1NzVEp4eV9td1IxY0c0NDRBSFlSTzhaUFVYN1NIalRUdEctTXFGOThZcTBVZ2FqbzFlQm54V0ZsNzVoM3VvM0hVT09TRUNjNTg?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-26-tony-aidoo-wants-two-battalions-in-the-forests-for-three-wee"
     },
     {
       "id": "auto-2026-12-25-galamsey-money-is-funding-political-campaigns-journalist",
@@ -963,6 +1004,26 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-02-atiwa-west-se-community-demands-prosecution-of-galamsey-king"
+    },
+    {
+      "id": "auto-2026-12-24-galamsey-fight-will-fail-if-left-to-politicians-samson-lardy",
+      "date": "2026-12-24",
+      "category": "policy",
+      "title": "Galamsey fight will fail if left to politicians – Samson Lardy",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey fight will fail if left to politicians – Samson Lardy Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFByTjJzVzEzbGVaQTRfTXVjYzRYSjZhcnRnN3FONm55d1RNQlBlOFZwbkF6MEhNUU5xRmtBX09UYVpZdHBqRXJxcTZYNWlXMTNacmdwQVZJVEZYXzBuWVdTS1RMS0E0X1RueTJUVWZYcldLWGRCOGh2Mm4wOG1XVlhVc25JZldCTnFEal9xS2dHZlMtaGk2Z9IBlwFBVV95cUxNSDdNSndOTzNnbkdwaFNEa3BKeGp3b2ZHeGtBbzZLSGVlbXZiNkplLUR1dXQ3b1RnbmphZUFnZWdESHFDYXk1RHFMeGF2RlotRElpcDd5UXl1Mk9TS2pMWEVNVG04WmVzV3E4dTVoVnc1LWhQM1FmazhsREpvaTVXV1Q1cHJFTmhWdE9mUzByOTRrenFwRUlr?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFByTjJzVzEzbGVaQTRfTXVjYzRYSjZhcnRnN3FONm55d1RNQlBlOFZwbkF6MEhNUU5xRmtBX09UYVpZdHBqRXJxcTZYNWlXMTNacmdwQVZJVEZYXzBuWVdTS1RMS0E0X1RueTJUVWZYcldLWGRCOGh2Mm4wOG1XVlhVc25JZldCTnFEal9xS2dHZlMtaGk2Z9IBlwFBVV95cUxNSDdNSndOTzNnbkdwaFNEa3BKeGp3b2ZHeGtBbzZLSGVlbXZiNkplLUR1dXQ3b1RnbmphZUFnZWdESHFDYXk1RHFMeGF2RlotRElpcDd5UXl1Mk9TS2pMWEVNVG04WmVzV3E4dTVoVnc1LWhQM1FmazhsREpvaTVXV1Q1cHJFTmhWdE9mUzByOTRrenFwRUlr?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-24-galamsey-fight-will-fail-if-left-to-politicians-samson-lardi"
     },
     {
       "id": "auto-2026-12-23-armah-buah-calls-on-zongo-leaders-to-lead-fight-against-gala",
@@ -2166,6 +2227,25 @@
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcXpvUHVpQ1BzcWpDeC14SURQUjB2U21iTHBiUmRlME5raDljYW5iZ0cwVHc4QXpQMC1CNFZ1R0w0RHJ1V20zc202cmpfQXJkWVIwaXo5bWt5QkV4V25DRUY1SkVrUWhYSUh4TmdYUXUzZ2JnNlNSYlhlLUR0Z1BrWVJaVjFpblFuQlhzNVpJZHl3dzQ2QXROY0V1ckdGSndHY1BMa2tMdGdXNklkbE1YNUU5b08tVXA2cDFUV3BXajdZYmswVTNvZ3NkZjVaQjA0cVNBb1YxZG8?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcXpvUHVpQ1BzcWpDeC14SURQUjB2U21iTHBiUmRlME5raDljYW5iZ0cwVHc4QXpQMC1CNFZ1R0w0RHJ1V20zc202cmpfQXJkWVIwaXo5bWt5QkV4V25DRUY1SkVrUWhYSUh4TmdYUXUzZ2JnNlNSYlhlLUR0Z1BrWVJaVjFpblFuQlhzNVpJZHl3dzQ2QXROY0V1ckdGSndHY1BMa2tMdGdXNklkbE1YNUU5b08tVXA2cDFUV3BXajdZYmswVTNvZ3NkZjVaQjA0cVNBb1YxZG8?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-22-intensify-galamsey-fight-strengthen-cybersecurity-in-2027-fr",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "Intensify galamsey fight, strengthen cybersecurity in 2027-Frimpong-Manso Institute Christmas Message",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Intensify galamsey fight, strengthen cybersecurity in 2027-Frimpong-Manso Institute Christmas Message Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVpOV0tiNDdLNnVvZHBiWGpiazZtUlJRZWdlM0JDSW5YT0pGTGhPODBCVnZUOG8yeHNYMlNUazdZZnJWdVI2Q0JJUHB5TFNEUWthN21JbFVmX1JTeHdHWVMyWEl4ekNYYTdQeHd0cUhZQWJ3dnFWSW5LRWJWNjZPZjZTRko4Q1lSb19UTDQzazZ6Q0ZvbmE1S2VOd9IBmgFBVV95cUxNTGo2QTVBelR0a1VIbDdSeTZNa1VkTnF0MjRYUHh2RzZRbC1LRmk1YlY4VkNvV1RsMVA0WkVPZUNXeHVKUkxXbTl6LTZ4cWN0aTM2ZVBJeVlMWjM1UTdfVzFaMlRnak5JMDN0bDFKZE5pWWdGZ1pPVUJMYlkwT1dNVXhLTjJRdTZva1BqNUdvd19CVFNzOUhaVVNB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVpOV0tiNDdLNnVvZHBiWGpiazZtUlJRZWdlM0JDSW5YT0pGTGhPODBCVnZUOG8yeHNYMlNUazdZZnJWdVI2Q0JJUHB5TFNEUWthN21JbFVmX1JTeHdHWVMyWEl4ekNYYTdQeHd0cUhZQWJ3dnFWSW5LRWJWNjZPZjZTRko4Q1lSb19UTDQzazZ6Q0ZvbmE1S2VOd9IBmgFBVV95cUxNTGo2QTVBelR0a1VIbDdSeTZNa1VkTnF0MjRYUHh2RzZRbC1LRmk1YlY4VkNvV1RsMVA0WkVPZUNXeHVKUkxXbTl6LTZ4cWN0aTM2ZVBJeVlMWjM1UTdfVzFaMlRnak5JMDN0bDFKZE5pWWdGZ1pPVUJMYlkwT1dNVXhLTjJRdTZva1BqNUdvd19CVFNzOUhaVVNB?oc=5",
       "via": "rss",
       "verified": false
     },
