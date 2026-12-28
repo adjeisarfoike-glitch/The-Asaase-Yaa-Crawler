@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28T06:22:38.675Z",
+  "updated": "2026-12-28T16:53:21.022Z",
   "counts": {
-    "total": 2635,
+    "total": 2639,
     "verified": 28,
-    "automated": 2607,
+    "automated": 2611,
     "earliest": "2024-07-01",
     "latest": "2026-12-28"
   },
@@ -44,6 +44,86 @@
         "url": "https://www.myjoyonline.com/ghana-is-battling-galamsey-not-a-succession-crisis-tony-aidoo-tells-ndc-leaders/"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/ghana-is-battling-galamsey-not-a-succession-crisis-tony-aidoo-tells-ndc-leaders/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-26-tony-aidoo-wants-two-battalions-in-the-forests-for-three-wee"
+    },
+    {
+      "id": "auto-2026-12-28-felix-kwakye-ofosu-on-ghana-s-economy-galamsey-mahama-s-thir",
+      "date": "2026-12-28",
+      "category": "forest",
+      "title": "Felix Kwakye Ofosu on Ghana’s Economy, Galamsey, Mahama’s Third Term and 2028 NDC Race",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Felix Kwakye Ofosu on Ghana’s Economy, Galamsey, Mahama’s Third Term and 2028 NDC Race Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdllZMG80WDlOZ09vYjY2Rld5Q3J1ZkYtTklPRkxDWGlBZzBmT1dmZmFaWmI3Y1lzWlRnNmtKNlJtcVJVekRWNWVYMm5qVjBLM1cyUU9vY2c4TDI0SzQzSEFEONIBXEFVX3lxTE9lakJjdzYzbTRIQ2ZaWEtjeDBWSDRTM3ZGd0dFUnB1T1N0ekE5b1lBWGxYMmhuTDVDT29JRkFiWVBzaUlNSnl3VUtRVkIycGFFdS10V2VUT2V1eVZ4?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdllZMG80WDlOZ09vYjY2Rld5Q3J1ZkYtTklPRkxDWGlBZzBmT1dmZmFaWmI3Y1lzWlRnNmtKNlJtcVJVekRWNWVYMm5qVjBLM1cyUU9vY2c4TDI0SzQzSEFEONIBXEFVX3lxTE9lakJjdzYzbTRIQ2ZaWEtjeDBWSDRTM3ZGd0dFUnB1T1N0ekE5b1lBWGxYMmhuTDVDT29JRkFiWVBzaUlNSnl3VUtRVkIycGFFdS10V2VUT2V1eVZ4?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-15-kwakye-ofosu-rebuts-boako-over-16bn-debt-claim-accuses-npp-o"
+    },
+    {
+      "id": "auto-2026-12-28-district-assemblies-cannot-lead-galamsey-fight-while-complic",
+      "date": "2026-12-28",
+      "category": "policy",
+      "title": "District assemblies cannot lead galamsey fight while complicit in illegal mining – Samuel Jinapor",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Former Lands and Natural Resources Minister Samuel A. Jinapor has questioned the government's decision to place district assemblies at the centre of efforts to combat illegal small-scale mining, arguing that some local authorities are themselves implicated in the menace.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/district-assemblies-cannot-lead-galamsey-fight-while-complicit-in-illegal-mining-samuel-jinapor/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/district-assemblies-cannot-lead-galamsey-fight-while-complicit-in-illegal-mining-samuel-jinapor/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-25-samuel-abu-jinapor-proposes-independent-body-to-fight-galams"
+    },
+    {
+      "id": "auto-2026-12-28-gov-t-considers-ai-to-identify-gold-deposits-regulate-mining",
+      "date": "2026-12-28",
+      "category": "policy",
+      "title": "Gov’t considers AI to identify gold deposits, regulate mining – Kwakye Ofosu",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Minister of State in charge of Government Communications, Felix Kwakye Ofosu, says the government is considering the use of artificial intelligence (AI) to identify gold deposits and regulate mining activities as part of efforts to tackle illegal mining, popularly known as galamsey. He said the proposed intervention would help identify areas with mineral deposits and […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/govt-considers-ai-to-identify-gold-deposits-regulate-mining-kwakye-ofosu/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/govt-considers-ai-to-identify-gold-deposits-regulate-mining-kwakye-ofosu/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-15-kwakye-ofosu-rebuts-boako-over-16bn-debt-claim-accuses-npp-o"
+    },
+    {
+      "id": "auto-2026-12-28-there-is-too-much-talk-keep-your-mouth-shut-fight-galamsey-t",
+      "date": "2026-12-28",
+      "category": "policy",
+      "title": "There is too much talk; keep your mouth shut, fight galamsey – Tony Aidoo to NDC",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "A leading member of the National Democratic Congress (NDC), Dr Tony Aidoo, has urged the party’s new national executives to prioritise the fight against illegal mining rather than engage in premature succession politics. The former Ghanaian Ambassador to the Netherlands expressed concern that discussions surrounding the reorganisation of the governing party were increasingly shifting towards […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/there-is-too-much-talk-keep-your-mouth-shut-fight-galamsey-tony-aidoo-to-ndc/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/there-is-too-much-talk-keep-your-mouth-shut-fight-galamsey-tony-aidoo-to-ndc/",
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-26-tony-aidoo-wants-two-battalions-in-the-forests-for-three-wee"
@@ -1458,7 +1538,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiekFVX3lxTE9xVnpHMzFmQXlGblAzX2ZldHhqS3o2Mk0yQkFBN1ZRUlllc2JjRExiZjZOdWZLbXpIbWpTeUhCbXByRFRDSW5iY0M0MG45WlhjbVlkejgtTXVHdnBhc1IzUG1LaFo5dkNhckx5c3hqYUNvT3dVRHl0VDl3?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-15-kwakye-ofosu-rebuts-boako-over-16bn-debt-claim-accuses-npp-o"
+      "thread": "t-auto-2026-11-17-galamsey-naimos-doesn-t-inform-mces-dces-about-operations-du"
     },
     {
       "id": "auto-2026-12-23-police-find-nine-bodies-in-randfontein-illegal-mining-shooti",
@@ -13821,7 +13901,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeVhzRm9BU2RZUjR5VjJ2VVY2S2dOazBkYTBFTGpzTzlOOXR6S1pUMzlrbElycXEtdkRKeDQwRDBzQUEyZktDT0puUk0tMDJDME1RVERlT3BCT2Z6N1JhX19SSGpSSndaUzFwQzVkRVBpR1F3YnJEXzFPWXlmM1lHNTk0SF85Q3VUaURVbnd1VEZEcGY1UUhwenZuekJFTDY4YXE4cnZxU0dqRHVRSDlNY05Ob1dIUl9MRjdvZWdtMTJlYnVNcEU2dEdDTHlnLXBZUzVr?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-11-17-galamsey-naimos-doesn-t-inform-mces-dces-about-operations-du"
     },
     {
       "id": "auto-2026-11-17-galamsey-awula-serwaa-wants-ashanti-regional-minister-sacked",
