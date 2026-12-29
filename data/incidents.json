@@ -1,13 +1,147 @@
 {
-  "updated": "2026-12-29T01:56:55.551Z",
+  "updated": "2026-12-29T15:06:16.880Z",
   "counts": {
-    "total": 2642,
+    "total": 2650,
     "verified": 28,
-    "automated": 2614,
+    "automated": 2622,
     "earliest": "2024-07-01",
-    "latest": "2026-12-28"
+    "latest": "2026-12-29"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-29-two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-7",
+      "date": "2026-12-29",
+      "category": "prosecution",
+      "title": "Two forest guards shot dead by poachers in 2026, only 28 of 722 galamsey suspects prosecuted",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Two forest guards shot dead by poachers in 2026, only 28 of 722 galamsey suspects prosecuted Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFhSRjh3SDVUT0l4RXVUelltb3h3ZmdRU0d4MVlOS3h5N1NRX0UyZmVBenphODdKb05oQURRQWlRZHEtcDRvZHMxbWxWMHE3NjVGbmpPQ24xcGZqQzQzUXR0ZjEydC1XSUNTazJPMlZpM1pLLWNKMkhFalA2dHdhUm1zUmJXVWN1dC1WbVZmY29MYlhFS3lCSFI4SEpPTzZGZHZPcHo2bUJKODdWUmRudzFIc3ByWm1mSk4yUzZVcUEtekY4akc3cHd6NkowTDJOY3hPWm1tY0c?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFhSRjh3SDVUT0l4RXVUelltb3h3ZmdRU0d4MVlOS3h5N1NRX0UyZmVBenphODdKb05oQURRQWlRZHEtcDRvZHMxbWxWMHE3NjVGbmpPQ24xcGZqQzQzUXR0ZjEydC1XSUNTazJPMlZpM1pLLWNKMkhFalA2dHdhUm1zUmJXVWN1dC1WbVZmY29MYlhFS3lCSFI4SEpPTzZGZHZPcHo2bUJKODdWUmRudzFIc3ByWm1mSk4yUzZVcUEtekY4akc3cHd6NkowTDJOY3hPWm1tY0c?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-29-galamsey-fight-mmdces-risk-reshuffling-over-failure-to-tackl",
+      "date": "2026-12-29",
+      "category": "policy",
+      "title": "Galamsey fight: MMDCEs risk reshuffling over failure to tackle illegal mining",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "He said the fight against galamsey had been introduced as one of the key performance indicators (KPIs) used to assess the work of MMDCEs, making it a new requirement under the current government.",
+      "metrics": {},
+      "source": {
+        "name": "Wonder Kutor",
+        "url": "https://3news.com/news/galamsey-fight-mmdces-risk-reshuffling-over-failure-tackle"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/galamsey-fight-mmdces-risk-reshuffling-over-failure-tackle",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-29-war-on-galamsey-abu-jinapor-warns-gov-t-galamsey-strategy-ri",
+      "date": "2026-12-29",
+      "category": "forest",
+      "title": "War on galamsey: Abu Jinapor warns gov't galamsey strategy risks failure | AM News",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "War on galamsey: Abu Jinapor warns gov't galamsey strategy risks failure | AM News Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWjBweEk1Y1hXdE1BSlBRSGZBR0I5TEZSNXV2NW16bHh6aGlPbDhmQjZmM0FLZlZ4VWE4MTZqQzZxTzg0NDlVYS1QUTRZRWZia2VmVEk4MWtEX0JvR2U0SlFNODXSAVxBVV95cUxQY1gyOVJtSXRCTkpDeUVST282Nk5XS2ltVzFSVDVLcjVYZWNld0NSekYzbU03TnZRVjVvT0llU09KRkZNa0FjS2FaWG84ZW1XOVpVTGdnUnVEQzBsag?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWjBweEk1Y1hXdE1BSlBRSGZBR0I5TEZSNXV2NW16bHh6aGlPbDhmQjZmM0FLZlZ4VWE4MTZqQzZxTzg0NDlVYS1QUTRZRWZia2VmVEk4MWtEX0JvR2U0SlFNODXSAVxBVV95cUxQY1gyOVJtSXRCTkpDeUVST282Nk5XS2ltVzFSVDVLcjVYZWNld0NSekYzbU03TnZRVjVvT0llU09KRkZNa0FjS2FaWG84ZW1XOVpVTGdnUnVEQzBsag?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-29-galamsey-kingpins-and-others-allegedly-involved-will-be-brou",
+      "date": "2026-12-29",
+      "category": "forest",
+      "title": "Galamsey kingpins and others allegedly involved will be brought to book in due time – Schandorf",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey kingpins and others allegedly involved will be brought to book in due time – Schandorf Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84ZWpyRGhsUGljMXphczlNemF5ZGhrTDFnczRDWnBfRWYyeWVoZ19DZnV3UWNtRlZoN0w0T1JhMWx3U0dOWTdWdndKVTlUbUtPNEtkd2FVSVllVUhvQllDcmd0TTnSAVxBVV95cUxPZmFXdnM1V1V2NGpSSmtkWG13eGdzQTNUM2w3YUwyd0dQLTVaLVc5NWc2aC1zZGJOYU1sY0pjbDFSSElNUXdVRm1PWTBTTWJhS2gwQzlpQ2h4cGxaLQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE84ZWpyRGhsUGljMXphczlNemF5ZGhrTDFnczRDWnBfRWYyeWVoZ19DZnV3UWNtRlZoN0w0T1JhMWx3U0dOWTdWdndKVTlUbUtPNEtkd2FVSVllVUhvQllDcmd0TTnSAVxBVV95cUxPZmFXdnM1V1V2NGpSSmtkWG13eGdzQTNUM2w3YUwyd0dQLTVaLVc5NWc2aC1zZGJOYU1sY0pjbDFSSElNUXdVRm1PWTBTTWJhS2gwQzlpQ2h4cGxaLQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-29-galamsey-fight-government-spending-on-blue-water-guards-yiel",
+      "date": "2026-12-29",
+      "category": "policy",
+      "title": "Galamsey fight: Government spending on Blue Water Guards yielding no results",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "He says despite the recruitment of 2,071 people under the programme, galamsey activities continue across the country, with mining operations still taking place in communities and forest reserves.",
+      "metrics": {},
+      "source": {
+        "name": "Kwadwo Poku",
+        "url": "https://3news.com/news/politics/galamsey-fight-government-spending-blue-water-guards"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/politics/galamsey-fight-government-spending-blue-water-guards",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2026-04-30-mpatasie"
+    },
+    {
+      "id": "auto-2026-12-29-722-arrests-28-prosecutions-ghana-s-galamsey-enforcement-wor",
+      "date": "2026-12-29",
+      "category": "prosecution",
+      "title": "722 Arrests, 28 Prosecutions: Ghana's Galamsey Enforcement Works Everywhere Except in Court",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "722 Arrests, 28 Prosecutions: Ghana's Galamsey Enforcement Works Everywhere Except in Court Development Diaries",
+      "metrics": {},
+      "source": {
+        "name": "Development Diaries",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDUzc2tkb3lwcUlxQ1ZJRGFqOXVHNmUwcXpRTllLdEdGRmVaZnBVcmFoVkZCcmNSZV91dWhyUW9lY3I1WmFUZWk0S3VtaTdzcFFkWm1DVDRBZm44ODZEMnNMbWlOMndya2hZeHd0cHNqT1NoUTZoaUhZVlpEbkRMV3NuTFVfQ0ZKeFI3dm12N2pwZWpRUEJKWFRFdGJPeTk5VFlzMEZZUDBaRGs5QlVEVGdPc3JqNU9iM0luUQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDUzc2tkb3lwcUlxQ1ZJRGFqOXVHNmUwcXpRTllLdEdGRmVaZnBVcmFoVkZCcmNSZV91dWhyUW9lY3I1WmFUZWk0S3VtaTdzcFFkWm1DVDRBZm44ODZEMnNMbWlOMndya2hZeHd0cHNqT1NoUTZoaUhZVlpEbkRMV3NuTFVfQ0ZKeFI3dm12N2pwZWpRUEJKWFRFdGJPeTk5VFlzMEZZUDBaRGs5QlVEVGdPc3JqNU9iM0luUQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-29-illegal-mining-proceeds-dispute-turns-deadly-as-troops-arres",
+      "date": "2026-12-29",
+      "category": "arrest",
+      "title": "Illegal mining proceeds dispute turns deadly as troops arrest three in Plateau",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Illegal mining proceeds dispute turns deadly as troops arrest three in Plateau Business News Nigeria",
+      "metrics": {},
+      "source": {
+        "name": "Business News Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHFzTVNCcnl3VDhldnhmYzE0NXgyQUlTY2NLdnVWLVpEUDVhTDVoZGc4SkI1VkQ3cXpOLW9reW1IbVFLdkRkOHI3VDd3Q29Od1NublQyV09neWRySmstNWc3VG1Tbm1MUWpVY2lmcnFKeW5hVi1EYWFVZDh2VEpaN3UtNlZ1VEIxNFEtd1VlaV9xZUZ2U0QxNHRkWU9VYmQ1V2UtV25EcGhlcENabzZrY0paanF4dzZr?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHFzTVNCcnl3VDhldnhmYzE0NXgyQUlTY2NLdnVWLVpEUDVhTDVoZGc4SkI1VkQ3cXpOLW9reW1IbVFLdkRkOHI3VDd3Q29Od1NublQyV09neWRySmstNWc3VG1Tbm1MUWpVY2lmcnFKeW5hVi1EYWFVZDh2VEpaN3UtNlZ1VEIxNFEtd1VlaV9xZUZ2U0QxNHRkWU9VYmQ1V2UtV25EcGhlcENabzZrY0paanF4dzZr?oc=5",
+      "via": "rss",
+      "verified": false
+    },
     {
       "id": "auto-2026-12-28-stop-the-succession-noise-and-fight-galamsey-tony-aidoo-to-n",
       "date": "2026-12-28",
@@ -187,6 +321,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-08-25-samuel-abu-jinapor-proposes-independent-body-to-fight-galams"
+    },
+    {
+      "id": "auto-2026-12-28-rev-wengam-demands-stronger-political-will-to-fight-galamsey",
+      "date": "2026-12-28",
+      "category": "policy",
+      "title": "Rev Wengam demands stronger political will to fight galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Rev Wengam demands stronger political will to fight galamsey CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMjJBSnFFMkZxSjRJdzNSRldZeUpULVdWQ21reDhuaGhCNkhNakVVOXZpa1ZVU19XVXZ4WEZqZkI4aFh1WDB5aEptdU1TOVdtbDgxZ19XZ0ZIYzBrc0xHNEItdENCanBlT2tRZV82dS10VFloaFZ2V2lJZ1ZfT3FrUjBwTnp0dmdFS042VkZyRWY4X0hhenFzZ3o2bFNPb0k?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinwFBVV95cUxPMjJBSnFFMkZxSjRJdzNSRldZeUpULVdWQ21reDhuaGhCNkhNakVVOXZpa1ZVU19XVXZ4WEZqZkI4aFh1WDB5aEptdU1TOVdtbDgxZ19XZ0ZIYzBrc0xHNEItdENCanBlT2tRZV82dS10VFloaFZ2V2lJZ1ZfT3FrUjBwTnp0dmdFS042VkZyRWY4X0hhenFzZ3o2bFNPb0k?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-12-27-democracy-hub-to-embark-on-galamsey-tour-on-december-30",
