@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28T16:53:21.022Z",
+  "updated": "2026-12-29T01:56:55.551Z",
   "counts": {
-    "total": 2639,
+    "total": 2642,
     "verified": 28,
-    "automated": 2611,
+    "automated": 2614,
     "earliest": "2024-07-01",
     "latest": "2026-12-28"
   },
@@ -127,6 +127,66 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-26-tony-aidoo-wants-two-battalions-in-the-forests-for-three-wee"
+    },
+    {
+      "id": "auto-2026-12-28-cocaine-probe-kpeshie-lagoon-tragedy-strike-suspended-and-ga",
+      "date": "2026-12-28",
+      "category": "forest",
+      "title": "Cocaine Probe, Kpeshie Lagoon Tragedy, Strike Suspended and Galamsey Concerns | 28-12-2026",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Cocaine Probe, Kpeshie Lagoon Tragedy, Strike Suspended and Galamsey Concerns | 28-12-2026 Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxWTk0M0Y1a2ZSOEJTOE9GNHlqTUMwT29DR2s1cVRSOEVEdGcwTGVsY2FaVDVHYlBicW9HWExadjhIMzBCM3loTzdTSzZMc2l4MnV1cEtQdzM2c0xNa2xBSVBqNGPSAVxBVV95cUxNSzRXMDRIWDY4Qk5TaEVCOGZUa2JHakNHeWlHTXJ4ejlrRnA1VjZxMk93TFBGbVNIckV1dnFHV2R2QkN0TXJwb0dKX0ZGSG1ydmdFY2d1SEM4eDdvSQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxWTk0M0Y1a2ZSOEJTOE9GNHlqTUMwT29DR2s1cVRSOEVEdGcwTGVsY2FaVDVHYlBicW9HWExadjhIMzBCM3loTzdTSzZMc2l4MnV1cEtQdzM2c0xNa2xBSVBqNGPSAVxBVV95cUxNSzRXMDRIWDY4Qk5TaEVCOGZUa2JHakNHeWlHTXJ4ejlrRnA1VjZxMk93TFBGbVNIckV1dnFHV2R2QkN0TXJwb0dKX0ZGSG1ydmdFY2d1SEM4eDdvSQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-10-galamsey-atronie-residents-block-sunyani-ntrotroso-route-in-"
+    },
+    {
+      "id": "auto-2026-12-28-rising-betting-and-galamsey-drive-school-dropouts-in-norther",
+      "date": "2026-12-28",
+      "category": "forest",
+      "title": "Rising betting and galamsey drive school dropouts in Northern Ghana - Eduwatch",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Rising betting and galamsey drive school dropouts in Northern Ghana - Eduwatch GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0tNWGQ5MUxpdGt2YXJ1Q1IxVk9FNno1bWpvSlZfdDFqNGxkVkY5WjZ4VG40S1ZtcVQxWkZVNlQ3Vnp3X29RRno4bmFNTEQ1YlNfeGcyTGFCdVNwSTVwVDN3M1FOeGVhSko1N3VNZTY0aTY1Q3hmLWwyWXpmcWV6VnVIQVlvZzZJbDZ5RlRlZ3Q5Y3l5Q3J1TjNQV0tnNG5hMWhyelU4b3VvbXU5WFgxVlF5Zk4tczNkQkxLXzZIc3VDSGJ6b2NvbTJmUnBYdldiQnlYdENGS184RHNrRnc?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0tNWGQ5MUxpdGt2YXJ1Q1IxVk9FNno1bWpvSlZfdDFqNGxkVkY5WjZ4VG40S1ZtcVQxWkZVNlQ3Vnp3X29RRno4bmFNTEQ1YlNfeGcyTGFCdVNwSTVwVDN3M1FOeGVhSko1N3VNZTY0aTY1Q3hmLWwyWXpmcWV6VnVIQVlvZzZJbDZ5RlRlZ3Q5Y3l5Q3J1TjNQV0tnNG5hMWhyelU4b3VvbXU5WFgxVlF5Zk4tczNkQkxLXzZIc3VDSGJ6b2NvbTJmUnBYdldiQnlYdENGS184RHNrRnc?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-29-rising-neurological-symptoms-nurse-links-cases-to-illegal-mi"
+    },
+    {
+      "id": "auto-2026-12-28-galamsey-district-assemblies-cannot-lead-fight-while-complic",
+      "date": "2026-12-28",
+      "category": "policy",
+      "title": "Galamsey: District assemblies cannot lead fight while complicit – Abu Jinapor",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Former Lands and Natural Resources Minister Samuel A. Jinapor has questioned the government’s decision to place district assemblies at the centre of efforts to combat illegal small-scale mining, arguing that some local authorities are themselves implicated in the menace. He says the strategy is unlikely to yield the desired results because district-level administrations, which are […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/galamsey-district-assemblies-cannot-lead-fight-while-complicit-abu-jinapor/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/galamsey-district-assemblies-cannot-lead-fight-while-complicit-abu-jinapor/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-25-samuel-abu-jinapor-proposes-independent-body-to-fight-galams"
     },
     {
       "id": "auto-2026-12-27-democracy-hub-to-embark-on-galamsey-tour-on-december-30",
@@ -33906,7 +33966,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVdmczBRZllObFdWZTdzMlpuVXVQSkgyUkVNMjBUbTNocnRSWVAtZDYxUEE0WWRweUNwQlJaN1dleVFwOWttZk15TWxQS1hCcmkzOFkzSzg0WjNMN0xSLUpRRThma1pra1ZENExxUktieWR0WGVNaGRpdk02Q3lXZm5iM1kxVHVSaktIUlhocE44UGw0SWZMS2ItZ1E2MzE5dUFXYmVJOXBaLWJhRERmYU5zN01Ob3drb2pfV0U0Nl80S0pra1RCYlM0M05XZHZGdUE?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-09-29-rising-neurological-symptoms-nurse-links-cases-to-illegal-mi"
     },
     {
       "id": "auto-2026-09-28-galamsey-mahama-s-denial-on-state-of-emergency-insincere-ibr",
