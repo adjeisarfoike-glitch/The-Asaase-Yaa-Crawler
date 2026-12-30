@@ -1,13 +1,149 @@
 {
-  "updated": "2026-12-30T06:17:53.907Z",
+  "updated": "2026-12-30T14:20:41.949Z",
   "counts": {
-    "total": 2659,
+    "total": 2666,
     "verified": 28,
-    "automated": 2631,
+    "automated": 2638,
     "earliest": "2024-07-01",
-    "latest": "2026-12-29"
+    "latest": "2026-12-30"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-30-galamsey-can-fall-by-90-under-cooperative-mining-model-says-",
+      "date": "2026-12-30",
+      "category": "forest",
+      "title": "Galamsey can fall by 90% under cooperative mining model, says rCOMSDEP coordinator",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey can fall by 90% under cooperative mining model, says rCOMSDEP coordinator Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaXpzdUNNSnAyeE5JMzQ3VExDV0VwRWhubzFKdVFmOVFHRUxLWjFSZ3NjQWRPUlRiRkZxeEstdGVIRGZqc2JHaWV3Zm03QkRGOE1zS1BfNXFnLVZGLWdzRnlpLWF0cUxWdGN6cElkRlVSdHhfc2ZnakZ6Wnp4VlBpbW1lVEJka0FObEZPaWk0UnR2UHhENXhJOHl6cm5kbVRhUk1NekJYS1dEbGZfT29GLXdTUVhFd3hQdE9hVlNnd1owbGRUaUUwbEdB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiygFBVV95cUxPaXpzdUNNSnAyeE5JMzQ3VExDV0VwRWhubzFKdVFmOVFHRUxLWjFSZ3NjQWRPUlRiRkZxeEstdGVIRGZqc2JHaWV3Zm03QkRGOE1zS1BfNXFnLVZGLWdzRnlpLWF0cUxWdGN6cElkRlVSdHhfc2ZnakZ6Wnp4VlBpbW1lVEJka0FObEZPaWk0UnR2UHhENXhJOHl6cm5kbVRhUk1NekJYS1dEbGZfT29GLXdTUVhFd3hQdE9hVlNnd1owbGRUaUUwbEdB?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-30-galamsey-the-rivers-we-are-killing-and-who-is-really-protect",
+      "date": "2026-12-30",
+      "category": "water",
+      "title": "Galamsey: The Rivers We Are Killing, and Who Is Really Protecting the Miners",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey: The Rivers We Are Killing, and Who Is Really Protecting the Miners Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGJXNlJVQ2JGQjBHdXUycE9zNFM4OC1RUE5VSGhsdnlieldXSVE0SDJHUmNxUURCeFhzcmJRRHZMQm9BeTUtV0k5bmliYzAta1BsdGM5UjRFVkdlN2h1Q28zaHR6V0QwS2hfVXdXb21qOWdBTFZtOGtXN3R1QkdfYzJvbTVENmV4X2lSRjBjUl9xaXBrc2fSAZQBQVVfeXFMUGhpMUxEdG9tbXV0Z00zTzVTc0tnMkdjU2g5SElfZi1fbUpfZmJHcVEtcU5zcHpIRmp1R1dyekpvUEZ1aVFlXzlFdnJNdmFHVmdvaTN4VGRBVXF3UjNsWlV6NUN0QVQweUk4clpfekJXMUZZWW5FSDhwMG5qdk5YSnhTZ0dSODc1Y2ZmMWIzR25qc1FaUQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGJXNlJVQ2JGQjBHdXUycE9zNFM4OC1RUE5VSGhsdnlieldXSVE0SDJHUmNxUURCeFhzcmJRRHZMQm9BeTUtV0k5bmliYzAta1BsdGM5UjRFVkdlN2h1Q28zaHR6V0QwS2hfVXdXb21qOWdBTFZtOGtXN3R1QkdfYzJvbTVENmV4X2lSRjBjUl9xaXBrc2fSAZQBQVVfeXFMUGhpMUxEdG9tbXV0Z00zTzVTc0tnMkdjU2g5SElfZi1fbUpfZmJHcVEtcU5zcHpIRmp1R1dyekpvUEZ1aVFlXzlFdnJNdmFHVmdvaTN4VGRBVXF3UjNsWlV6NUN0QVQweUk4clpfekJXMUZZWW5FSDhwMG5qdk5YSnhTZ0dSODc1Y2ZmMWIzR25qc1FaUQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-28-naimos-security-agencies-raid-illegal-mining-camps-threateni"
+    },
+    {
+      "id": "auto-2026-12-30-2026-in-review-the-economy-galamsey",
+      "date": "2026-12-30",
+      "category": "forest",
+      "title": "2026 In Review: The Economy & Galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "2026 In Review: The Economy & Galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ra2tOdERRM0ljZTJCd2tEa1dHM0NFNnZjMmUwRk40eTlKblJBaTZBbzR2S2kya1pzbmRsWFF4b295S1RaRUExeDF1TW1WU1A4NVpDNjY2M0FPUnVCejhyd3Y2TDjSAVxBVV95cUxPRVhYZlhoZVhycmM3WWk1SWhBalB6Yl9udm41STNHZG9hSm5ORl9IZHdxX01OZjdVUjl2Z3I0ZXJUVHloRE94aU1SZk5fdTJBWVMyZkpTVl94SUZsVA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ra2tOdERRM0ljZTJCd2tEa1dHM0NFNnZjMmUwRk40eTlKblJBaTZBbzR2S2kya1pzbmRsWFF4b295S1RaRUExeDF1TW1WU1A4NVpDNjY2M0FPUnVCejhyd3Y2TDjSAVxBVV95cUxPRVhYZlhoZVhycmM3WWk1SWhBalB6Yl9udm41STNHZG9hSm5ORl9IZHdxX01OZjdVUjl2Z3I0ZXJUVHloRE94aU1SZk5fdTJBWVMyZkpTVl94SUZsVA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-30-three-fake-naimos-operatives-arrested-at-enchi-suspected-wee",
+      "date": "2026-12-30",
+      "category": "arrest",
+      "title": "Three ‘fake’ NAIMOS operatives arrested at Enchi, suspected ‘wee’ retrieved from them",
+      "place": "Enchi",
+      "region": "Western North",
+      "lat": 5.82,
+      "lon": -2.82,
+      "summary": "Three ‘fake’ NAIMOS operatives arrested at Enchi, suspected ‘wee’ retrieved from them Adomonline.com",
+      "metrics": {},
+      "source": {
+        "name": "Adomonline.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnVCRnZSRkpOdmdLZ0p2WU9TbU1CTnRreXp4WVNnc0xMOUdsbng5YWZoYlZXaldYeENHRVRGNk1kb21WZnd3MlVmYzFmaHRFc3RkQ1V1NDFRTlZibEF1RkFUNVhRQnFNMlViV0xvY3Axd08yUWtUME42WFFYeG93RWx0WWR4WjRqLXJRQnpuT19oZmM2SXo4dmZpZXQ5VUt5MUU4NF9ieGFCdE1q?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnVCRnZSRkpOdmdLZ0p2WU9TbU1CTnRreXp4WVNnc0xMOUdsbng5YWZoYlZXaldYeENHRVRGNk1kb21WZnd3MlVmYzFmaHRFc3RkQ1V1NDFRTlZibEF1RkFUNVhRQnFNMlViV0xvY3Axd08yUWtUME42WFFYeG93RWx0WWR4WjRqLXJRQnpuT19oZmM2SXo4dmZpZXQ5VUt5MUU4NF9ieGFCdE1q?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-19-jaga-patrols-forest-frontiers-to-keep-jema-galamsey-free"
+    },
+    {
+      "id": "auto-2026-12-30-galamsey-fight-must-involve-citizens-not-government-alone-in",
+      "date": "2026-12-30",
+      "category": "policy",
+      "title": "Galamsey fight must involve citizens, not government alone – Inusah Fuseini",
+      "place": "Tamale",
+      "region": "Northern",
+      "lat": 9.4,
+      "lon": -0.84,
+      "summary": "Former Tamale Central MP and Minister for Lands and Natural Resources, Inusah Fuseini, says the responsibility for ending illegal mining, popularly known as galamsey in the country, no longer rests solely on the government.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/galamsey-fight-must-involve-citizens-not-government-alone-inusah-fuseini/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-fight-must-involve-citizens-not-government-alone-inusah-fuseini/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2026-12-30-prof-prempeh-case-is-beneath-you-parliament-should-focus-on-",
+      "date": "2026-12-30",
+      "category": "policy",
+      "title": "Prof. Prempeh case is beneath you; Parliament should focus on serious matters",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "He argued that lawmakers had more urgent responsibilities, including addressing funding for offences related to domestic violence and taking action against illegal mining, popularly known as galamsey.",
+      "metrics": {},
+      "source": {
+        "name": "Franklin Cudjoe to Dafeamekpor",
+        "url": "https://3news.com/news/politics/prof-prempeh-case-beneath-parliament-should-focus-serious"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/politics/prof-prempeh-case-beneath-parliament-should-focus-serious",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-30-the-hypocrisy-of-the-illegal-mining-fight",
+      "date": "2026-12-30",
+      "category": "forest",
+      "title": "The hypocrisy of the illegal mining fight",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "There is a turnaround taking place in Ghana, and we must not allow it to pass without a record. Not long ago, some of the loudest voices in our national life insisted that the only serious way to fight illegal mining was to declare a state of emergency. Anything less, we were told, was weakness. […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/the-hypocrisy-of-the-illegal-mining-fight/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/the-hypocrisy-of-the-illegal-mining-fight/",
+      "via": "rss",
+      "verified": false
+    },
     {
       "id": "auto-2026-12-29-two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-7",
       "date": "2026-12-29",
@@ -25196,7 +25332,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOWhGak5aWjZNRDdpVWRhZjhCS3lpVmFmSm1tT0V1cXVvUkNnQW9HSEZqdlh2enRITjI0dm41U1NYNVZZTDVSMzRMQW5TVVV5X2I4aHJpeDB4eWxxUm9QTE5EYVFHTW92RzM4RnlWRnRLWmJVM281cjdpTm91aFh3UXNqN2pkS1phNVF4ZHNBQ1MwS1YydloxS2lpdXo4cmxlbVJJM0tEU1Zrdk0wMjM4dERqTXBZMWRyZ3A4UWwtSXFyZ1k?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-08-18-goldbod-has-plugged-gold-smuggling-leak-and-crowded-in-fx-bo"
     },
     {
       "id": "auto-2026-10-26-tell-everybody-to-cease-and-desist-a-rocha-ghana-on-galamsey",
