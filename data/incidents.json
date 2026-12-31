@@ -1,13 +1,32 @@
 {
-  "updated": "2026-12-31T00:19:25.880Z",
+  "updated": "2026-12-31T06:16:51.789Z",
   "counts": {
-    "total": 2668,
+    "total": 2671,
     "verified": 28,
-    "automated": 2640,
+    "automated": 2643,
     "earliest": "2024-07-01",
-    "latest": "2026-12-30"
+    "latest": "2026-12-31"
   },
   "incidents": [
+    {
+      "id": "auto-2026-12-31-central-region-leads-ghana-in-water-efficiency-but-galamsey-",
+      "date": "2026-12-31",
+      "category": "forest",
+      "title": "Central Region leads Ghana in water efficiency, but galamsey threatens supply - Report",
+      "place": "Central Region",
+      "region": "Central",
+      "lat": 5.11,
+      "lon": -1.25,
+      "summary": "Central Region leads Ghana in water efficiency, but galamsey threatens supply - Report GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdmF1cjJMTWl3a3Vlc0xFVHdkV1RkVTB4Uks1UVhmeW5DbHdodWpxQ3QyTExzQk5oem1pVWVyd2psY3RxOFk3TFB3eFhxTkJ6OTBRZDU1cmw4Q1RNQWxUc0Vjd1dRVFRMTVdyUTBLcFJBcElhTGM5MUd0V3Y0OGFvWkg0NTFubkZDYWctd3AyN1FMTUd4YU96N2lmeFhpbERJQk1QSlMwOGRkeFhvVUJXY3NoNkFUZ1BET1dXbUVYZzNUQXl1Um5SWFJiWFlDN3AzTkpFa2JoLU12QQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdmF1cjJMTWl3a3Vlc0xFVHdkV1RkVTB4Uks1UVhmeW5DbHdodWpxQ3QyTExzQk5oem1pVWVyd2psY3RxOFk3TFB3eFhxTkJ6OTBRZDU1cmw4Q1RNQWxUc0Vjd1dRVFRMTVdyUTBLcFJBcElhTGM5MUd0V3Y0OGFvWkg0NTFubkZDYWctd3AyN1FMTUd4YU96N2lmeFhpbERJQk1QSlMwOGRkeFhvVUJXY3NoNkFUZ1BET1dXbUVYZzNUQXl1Um5SWFJiWFlDN3AzTkpFa2JoLU12QQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
     {
       "id": "auto-2026-12-30-galamsey-can-fall-by-90-under-cooperative-mining-model-says-",
       "date": "2026-12-30",
@@ -1063,6 +1082,25 @@
       "via": "rss",
       "verified": false,
       "thread": "t-auto-2026-12-26-tony-aidoo-wants-two-battalions-in-the-forests-for-three-wee"
+    },
+    {
+      "id": "auto-2026-12-26-tuc-targets-2027-for-intensified-galamsey-fight",
+      "date": "2026-12-26",
+      "category": "forest",
+      "title": "TUC Targets 2027 for Intensified Galamsey Fight",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "TUC Targets 2027 for Intensified Galamsey Fight AtinkaOnline",
+      "metrics": {},
+      "source": {
+        "name": "AtinkaOnline",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1RWtNVG12T1dMT1k5eHJGaG5VWmlneHF5N1RwYkdhVzR5OEY2Qk15d0dzUi1kZDdOQ05wN0Rxc0pQSUNfOVlUdHJJblBFYWloaVpoV1JOM1B1U1NkcHlGdjl5Q0lLWVBRUmZqczdsVHhWSlVhUmozaWdaUENSdw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMifkFVX3lxTFA1RWtNVG12T1dMT1k5eHJGaG5VWmlneHF5N1RwYkdhVzR5OEY2Qk15d0dzUi1kZDdOQ05wN0Rxc0pQSUNfOVlUdHJJblBFYWloaVpoV1JOM1B1U1NkcHlGdjl5Q0lLWVBRUmZqczdsVHhWSlVhUmozaWdaUENSdw?oc=5",
+      "via": "rss",
+      "verified": false
     },
     {
       "id": "auto-2026-12-25-galamsey-money-is-funding-political-campaigns-journalist",
@@ -2898,6 +2936,26 @@
       "verified": false
     },
     {
+      "id": "auto-2026-12-22-galamsey-in-forests-some-of-our-guards-are-being-complicit-f",
+      "date": "2026-12-22",
+      "category": "forest",
+      "title": "Galamsey in forests: ‘Some of our Guards are being complicit’ – Forestry Commission Deputy CEO",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey in forests: ‘Some of our Guards are being complicit’ – Forestry Commission Deputy CEO GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMUg4c0QwZURHWmVHMTgybUtRcDFqTTZoVW1YOEp2ZzdsNXAwcExnOTlPT0JISVkySU1sSHpwQlIwbDVuQmFCc05NQU1iT1NORUtTTDNXV05kVUg4aVVQLUgzT2QtcVl0N21rMU1XR0lKOGloTXA4Q01VdDFNUUdHaTZyZVUzX1hGS2EzZXQ3N2pVcTJWX0NSRm0xY0V4NTJsTnpRcExkS2dOTHFRRzFucnBmajNBQm1IVE9jaTN0RW1nTFN6M19fY1NTeGdwdjVES2hObERVSXg3M01SQUMwR3NxYzhsR2VYSmZZRkI0WjRzN21meV9IMnpUT0Ezb2VUanhB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMigwJBVV95cUxNMUg4c0QwZURHWmVHMTgybUtRcDFqTTZoVW1YOEp2ZzdsNXAwcExnOTlPT0JISVkySU1sSHpwQlIwbDVuQmFCc05NQU1iT1NORUtTTDNXV05kVUg4aVVQLUgzT2QtcVl0N21rMU1XR0lKOGloTXA4Q01VdDFNUUdHaTZyZVUzX1hGS2EzZXQ3N2pVcTJWX0NSRm0xY0V4NTJsTnpRcExkS2dOTHFRRzFucnBmajNBQm1IVE9jaTN0RW1nTFN6M19fY1NTeGdwdjVES2hObERVSXg3M01SQUMwR3NxYzhsR2VYSmZZRkI0WjRzN21meV9IMnpUT0Ezb2VUanhB?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-31-ghana-on-the-right-path-in-fight-against-illegal-mining-fore"
+    },
+    {
       "id": "auto-2026-12-21-mahama-s-catastrophic-failure-on-galamsey",
       "date": "2026-12-21",
       "category": "forest",
@@ -4302,7 +4360,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitAFBVV95cUxNX2d5NElFcEttNndzZnVPQmIwMWNLNkdWajQ1Ym1iTlJLeDQ4OV9DazdkeWNjTmJNTHpzSDVuWTMzajVHcl9BNFBBME5Md0ZjTGN5ZEhVZWdnMkJmN3k2aWhkbld4Wi1lV2ltTUdBemNqb3B3aXE4VDRUb0hpQUJHZzBkNndfWEN2Y3pPTjFZTnJQUFFpNURjUmNsakdvRU93UEQ3WFk4RVRfS0FFbVhqMzZ6Mlk?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-11-28-ghana-navy-plans-river-bases-to-keep-galamsey-operators-at-b"
     },
     {
       "id": "auto-2026-12-16-naimos-raids-six-galamsey-sites-along-river-tano-arrests-for",
@@ -8546,7 +8605,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZUplNlUzT3BfUHREVkgtUU51bF9vLUI1NnEyYVRSbTJwVTY4dTJocF9pR3ZnN2NmT1hRWlBjd2pycVZkd2pyQUFwZGdadlAyVDRQdjJxdkdQWUdXTWozRmhzRHdfMi1Zc2xwdFlFMXp0REpIajJheTdqYUxBbjJXWng5Z183MXpvSWNsaHdVUXZpTFJhcXgwRVJRUEpQSnhubmE1UWhCRDNHV01zV0w5V0Z4SDZHZThWNGVOX3F2ZHlkQlU?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-02-wontumi-s-prosecution-appears-politically-motivated-not-driv"
     },
     {
       "id": "auto-2026-12-02-bgl-denies-involvement-in-illegal-mining-activities-at-gwira",
@@ -8625,7 +8685,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkJaQnFmb0dNTXpNSFo1QlVHTktoT21ZQjZ5RmwxZ25mdXE4QmFtTmd1Z1pYVkFaQkI2dkpVZG9SeW1rbFdEbFJUYXZ1VUoyd01jODdpZ3BvaEZiaklKbHA5Q1VhVXg1VGJ0SndhS2lNU241NXljRk5nZTJNNHdtcTB4S2dIYlY0WU5OV21oY0haekh6M19HTmxSSVRYbnRaa29KU3BDbWxiR19BZ3J5cA?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-02-wontumi-s-prosecution-appears-politically-motivated-not-driv"
     },
     {
       "id": "auto-2026-12-02-galamsey-will-persist-until-mahama-holds-mmdces-accountable-",
@@ -10208,7 +10269,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1ZrRGtMUUg1UC1iaEVYSEMtU1ZadVctM0xmLTJXNkkwMlY2aERKelAxNm9Ra05XbWxIVFdmTkVVaWNRTUtzMWdQbnhQa1ZGXzdEMmhIdkg1eVZ0bVBMN2R0NFZuYUdUU09CZFI1X0N1ZkotYi1YS2l2YVNNVTdQcnZ6SVcycFJ4ckV6TGZGdVYwd09WR1E?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-29T07:20:50.641Z"
+      "archivedAt": "2026-11-29T07:20:50.641Z",
+      "thread": "t-auto-2026-11-28-ghana-navy-plans-river-bases-to-keep-galamsey-operators-at-b"
     },
     {
       "id": "auto-2026-11-28-ken-ashigbey-urges-mining-industry-to-prioritise-integrity-s",
@@ -23305,7 +23367,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVEE4U0hlYU5QVTlwVm80WlJkTHozbFVEYzdKVm9TNHFYVUxIT1NtV05JdnVKcUlIOFZ5T0RzXy1qNTRBWHRES1pLWVlJSlhWZ0w5bzVIT2otV3pwTkg4dzhMUW0xT3U4a0Q5bXljOEpVZ0RmVTVubXBldXpCeG0ya1RHT3Nlbm02ejIxT2hjeUdYaFZ3bWxvNFlxc0RlTktaZnVGWUtvMG9aVGl3VEdOeEV4U3RXVEZuYWFHTHc0TzZlNmpyZkl0SjhpMDJ6M2NGa0VnUkhQTDdLcDUyN2xqY293TEw5WUd3Sm41S1Jn?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-08-21-newsfile-to-discuss-nationwide-blackouts-goldbod-controversy"
     },
     {
       "id": "auto-2026-10-30-jema-asemkrom-residents-allege-threats-over-efforts-to-expos",
@@ -41274,7 +41337,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/ghana-on-the-right-path-in-fight-against-illegal-mining-forestry-commission-deputy-ceo",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-08-31T22:49:23.857Z"
+      "archivedAt": "2026-08-31T22:49:23.857Z",
+      "thread": "t-auto-2026-08-31-ghana-on-the-right-path-in-fight-against-illegal-mining-fore"
     },
     {
       "id": "auto-2026-08-31-13-mining-blocks-secured-for-small-scale-miners-minerals-com",
