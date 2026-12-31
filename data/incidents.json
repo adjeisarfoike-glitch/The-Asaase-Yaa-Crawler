@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31T14:32:30.922Z",
+  "updated": "2026-12-31T23:35:48.135Z",
   "counts": {
-    "total": 2683,
+    "total": 2686,
     "verified": 28,
-    "automated": 2655,
+    "automated": 2658,
     "earliest": "2024-07-01",
     "latest": "2026-12-31"
   },
@@ -262,6 +262,65 @@
       "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/river-butre-crops-heavy-metals-ahanta-west",
       "via": "rss",
       "verified": false
+    },
+    {
+      "id": "auto-2026-12-31-small-scale-miners-seek-six-month-mandate-to-tackle-galamsey",
+      "date": "2026-12-31",
+      "category": "forest",
+      "title": "Small-scale miners seek six-month mandate to tackle galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Small-scale miners seek six-month mandate to tackle galamsey Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZC1jQVlTYTExeUJrSzVtS1Y3X09md3VydjQ4YUdtdFFiRTI2X28ydnFsOG1abDZLSVVpbEdtLVpmLWhscVRidUpGZnRtZm83bVdXQlJwMG5uSnVveVQ1amdfVm16bFB5REozZFo0VXNxMjNNZDRpVW43U1RLekk0dTM3NzRWbWNsSXB1Y2x3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMijgFBVV95cUxOZC1jQVlTYTExeUJrSzVtS1Y3X09md3VydjQ4YUdtdFFiRTI2X28ydnFsOG1abDZLSVVpbEdtLVpmLWhscVRidUpGZnRtZm83bVdXQlJwMG5uSnVveVQ1amdfVm16bFB5REozZFo0VXNxMjNNZDRpVW43U1RLekk0dTM3NzRWbWNsSXB1Y2x3?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-26-concerned-small-scale-miners-defend-goldbod-s-galamsey-forma"
+    },
+    {
+      "id": "auto-2026-12-31-galamsey-we-can-t-sacrifice-ghana-s-future-for-votes-zanetor",
+      "date": "2026-12-31",
+      "category": "forest",
+      "title": "Galamsey: We can’t sacrifice Ghana’s future for votes – Zanetor to NDC",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey: We can’t sacrifice Ghana’s future for votes – Zanetor to NDC CitiNewsroom.com",
+      "metrics": {},
+      "source": {
+        "name": "CitiNewsroom.com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQU95dW43TVVydFhQblI3RjNNakJwcEFBVjB1d1NoRmMzUlZmYTNjTEZoU1FvUUhybHE1MWxmZWZJdGlkMjBZYlRFQW1IalViR2tNanBUM05XaEoxZmNGN3dWdVk2V3lQRWpUdDNfWG5ZVU1sTHFXTjlDVTlKMk0wQWNCeDJ6WG5GaTJXeWUyMndxanBEbDB3SnBhc0pKVk92MlZuMUF3?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMipgFBVV95cUxOQU95dW43TVVydFhQblI3RjNNakJwcEFBVjB1d1NoRmMzUlZmYTNjTEZoU1FvUUhybHE1MWxmZWZJdGlkMjBZYlRFQW1IalViR2tNanBUM05XaEoxZmNGN3dWdVk2V3lQRWpUdDNfWG5ZVU1sTHFXTjlDVTlKMk0wQWNCeDJ6WG5GaTJXeWUyMndxanBEbDB3SnBhc0pKVk92MlZuMUF3?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-31-mifele-gbero-2026-lambussie-demands-action-on-roads-tourism-",
+      "date": "2026-12-31",
+      "category": "policy",
+      "title": "Mifele Gbero 2026: Lambussie demands action on roads, tourism and galamsey as Black Hunters stun crowds",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Traditional leaders, legislators and residents of the Lambussie Traditional Area have used the 26th anniversary of the Mifele Gbero Festival to call for increased investment in tourism, improved road infrastructure and healthcare, as well as stronger action against illegal mining and drug abuse among the youth",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/mifele-gbero-2026-lambussie-demands-action-on-roads-tourism-and-galamsey-as-black-hunters-stun-crowds/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/mifele-gbero-2026-lambussie-demands-action-on-roads-tourism-and-galamsey-as-black-hunters-stun-crowds/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-21-intensify-enforcement-coalition-against-galamsey-to-governme"
     },
     {
       "id": "auto-2026-12-30-galamsey-can-fall-by-90-under-cooperative-mining-model-says-",
@@ -25650,7 +25709,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMivwFBVV95cUxPQUFEMHB4Z1BhZ0wtZm1Wd2J2Q2N3U2o5WlZTaU11QU1veUZQc0x2OVB0QTRpRFpCYjlzTHJ3LVdMUEIxZWoxVmZmRXN5RTFCOTkwaEdXS1JocmRNODNmQ2FILUhZeTVTbk1LVlZFMjhDcmhLY2VTRWFncW01bGR1eUFrZEUtaTRQZjVUQzg4R0t6UkN1UTZGQnY1andMRi1TeFR1a0p6OXc0QzIyWGQzbm9CdXJ3X2FNYkNna3ZPMA?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-10-26-concerned-small-scale-miners-defend-goldbod-s-galamsey-forma"
     },
     {
       "id": "auto-2026-10-26-why-goldbod-ceo-s-galamsey-comments-could-expose-officials-t",
@@ -32637,7 +32697,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiswFBVV95cUxPdDZBMEllQjBPdEVVODZxRGdRQmJ0b2Jjc2t0SGJxWFdfejdOelpfNmdiQTNDUVZyVG5oek1LdFBPYXZpVUhlVGh2cmxrN3l6TS1QcW0tVTIwdThQZWc5NlJtRUZMYWVPSTV5T0hIbGplanM2a3RKanBfY0hNLUtXYVBmX21valdwcFdrQzdwZTVGTjlXUGp1T0dfYV9qNVNPRVBVNXRaUGdqVHBJamRVN2NIRQ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-08-28-naimos-security-agencies-raid-illegal-mining-camps-threateni"
+      "thread": "t-auto-2026-09-02-galamsey-threatens-volta-lake-as-npp-raises-alarm-over-water"
     },
     {
       "id": "auto-2026-10-08-illegal-mining-could-force-ghana-to-import-water-author-warn",
@@ -41034,7 +41094,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimwFBVV95cUxQUnNISjF0WTFSbXd4dnBHLWdhT3VYdEc5eVVFWXlvamdvN2pzZG4ydkt4VlVQSjYzZGtucnFfVUFHMTYtS0NJSmpzTEhxQ1lRMVZ5dExobTNGRTdFa0ZGU1RtSjE0SnoxYW9JT1RCVnlsbUpGN0FUeFJJLVdCczA1X0ZzSzJ1bW9XUTFXeDEtMlQ5NW5oN2FxcENfVQ?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-09-02T21:02:33.913Z"
+      "archivedAt": "2026-09-02T21:02:33.913Z",
+      "thread": "t-auto-2026-09-02-galamsey-threatens-volta-lake-as-npp-raises-alarm-over-water"
     },
     {
       "id": "auto-2026-09-02-2-chinese-nationals-arrested-for-illegal-mining-in-sulawesi",
