@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31T06:16:51.789Z",
+  "updated": "2026-12-31T14:32:30.922Z",
   "counts": {
-    "total": 2671,
+    "total": 2683,
     "verified": 28,
-    "automated": 2643,
+    "automated": 2655,
     "earliest": "2024-07-01",
     "latest": "2026-12-31"
   },
@@ -24,6 +24,242 @@
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdmF1cjJMTWl3a3Vlc0xFVHdkV1RkVTB4Uks1UVhmeW5DbHdodWpxQ3QyTExzQk5oem1pVWVyd2psY3RxOFk3TFB3eFhxTkJ6OTBRZDU1cmw4Q1RNQWxUc0Vjd1dRVFRMTVdyUTBLcFJBcElhTGM5MUd0V3Y0OGFvWkg0NTFubkZDYWctd3AyN1FMTUd4YU96N2lmeFhpbERJQk1QSlMwOGRkeFhvVUJXY3NoNkFUZ1BET1dXbUVYZzNUQXl1Um5SWFJiWFlDN3AzTkpFa2JoLU12QQ?oc=5"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdmF1cjJMTWl3a3Vlc0xFVHdkV1RkVTB4Uks1UVhmeW5DbHdodWpxQ3QyTExzQk5oem1pVWVyd2psY3RxOFk3TFB3eFhxTkJ6OTBRZDU1cmw4Q1RNQWxUc0Vjd1dRVFRMTVdyUTBLcFJBcElhTGM5MUd0V3Y0OGFvWkg0NTFubkZDYWctd3AyN1FMTUd4YU96N2lmeFhpbERJQk1QSlMwOGRkeFhvVUJXY3NoNkFUZ1BET1dXbUVYZzNUQXl1Um5SWFJiWFlDN3AzTkpFa2JoLU12QQ?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-31-galamsey-fight-sensitisation-key-to-curbing-menace-sustainab",
+      "date": "2026-12-31",
+      "category": "forest",
+      "title": "Galamsey fight: Sensitisation key to curbing menace — Sustainability Professional",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey fight: Sensitisation key to curbing menace — Sustainability Professional Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUp0OTB1VkhYVEdYaHp6ZHVWaGhsdkdWcGQ1Njl6OExIZWFsbHZnU2VfbHdmcjhLMW1FZGtBOU9FWnZodnhxSUdYazBSaEZXLWNHMFZTSV9sQlRCZXBnVVNqYWZtVWdScEs0VWhWUEhqNURTUjlXNWxQaE41T1g4U2ZoLUQxb3djUGxkWl9XVkNkdmJ1Z1g5NFB3b9IBmgFBVV95cUxNWlM1M0t5Mk9jTDd2WmlFbVhlQjg1NDJyV05GNExVLU1yb0wzSXhiUWpqVnhtOWIyWkN1VDdmUnJLbTB6bzBmN2VJX1VpMHlZMVQ0ZnM5UUJsNk11NHpNeE9qaVpXcmRvQi00VzVNMjdEUnVhSVhxdjlKeEFQUW1TLUJsYmRpOTVsYVZZdVdDYVVZb2ZvVmc2RDhB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUp0OTB1VkhYVEdYaHp6ZHVWaGhsdkdWcGQ1Njl6OExIZWFsbHZnU2VfbHdmcjhLMW1FZGtBOU9FWnZodnhxSUdYazBSaEZXLWNHMFZTSV9sQlRCZXBnVVNqYWZtVWdScEs0VWhWUEhqNURTUjlXNWxQaE41T1g4U2ZoLUQxb3djUGxkWl9XVkNkdmJ1Z1g5NFB3b9IBmgFBVV95cUxNWlM1M0t5Mk9jTDd2WmlFbVhlQjg1NDJyV05GNExVLU1yb0wzSXhiUWpqVnhtOWIyWkN1VDdmUnJLbTB6bzBmN2VJX1VpMHlZMVQ0ZnM5UUJsNk11NHpNeE9qaVpXcmRvQi00VzVNMjdEUnVhSVhxdjlKeEFQUW1TLUJsYmRpOTVsYVZZdVdDYVVZb2ZvVmc2RDhB?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-20-fight-galamsey-with-total-commitment-arise-ghana-to-gov-t"
+    },
+    {
+      "id": "auto-2026-12-31-jailing-wontumi-while-galamsey-continues-is-travesty-of-just",
+      "date": "2026-12-31",
+      "category": "prosecution",
+      "title": "Jailing Wontumi while galamsey continues is \"travesty of justice\", says Asare Donkor",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Jailing Wontumi while galamsey continues is \"travesty of justice\", says Asare Donkor Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM212bGlEa0k3WlVuODFSSGRnZ05wRHZ3SEczYWVpOFVnQXE5M0U2TmgxbTNWbjFoWnBmNlFIeHM5aE5NQ2lURnpwY2pseEY3anhQdEtSZGZSUUNpM0dVZDh6RWI4ZDAxMlQyQ1I5WkdOQXN3eFcweUFCcnR5ZUtSc1JoV1gwVkZ2ODRLdVVyNDdic0VKVXhJMy1fTkhTLXY3bUE5QVVUZFF6Zw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM212bGlEa0k3WlVuODFSSGRnZ05wRHZ3SEczYWVpOFVnQXE5M0U2TmgxbTNWbjFoWnBmNlFIeHM5aE5NQ2lURnpwY2pseEY3anhQdEtSZGZSUUNpM0dVZDh6RWI4ZDAxMlQyQ1I5WkdOQXN3eFcweUFCcnR5ZUtSc1JoV1gwVkZ2ODRLdVVyNDdic0VKVXhJMy1fTkhTLXY3bUE5QVVUZFF6Zw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-06-wilberforce-asare-mining-on-a-legally-acquired-concession-ca"
+    },
+    {
+      "id": "auto-2026-12-31-fear-of-losing-elections-should-not-undermine-the-fight-agai",
+      "date": "2026-12-31",
+      "category": "forest",
+      "title": "Fear of losing elections should not undermine the fight against galamsey — Kadiago Salman",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Fear of losing elections should not undermine the fight against galamsey — Kadiago Salman Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wX1lBalRKRlFnTUFBTmtlZE1HZXUyS1ExQzJMMkRJTF9qWE13WmxYSEhvUmlpS3NJNDJLZmEzTkhLU2E4UGREZmJQVlBNamRUS0gtVkRXQ0NjRlpKY29TeW5zN3DSAVxBVV95cUxPS0QwSDFDVjVSNzF6elU1WjRyVzBLWWhJUHNaYmJUdkc5UDlNTzJRQ1BzVmpDMTdWSE1zSTd5UXpwdVlxZmF6akFldXd5WjFsTklUck5Oa3pGczJVMw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wX1lBalRKRlFnTUFBTmtlZE1HZXUyS1ExQzJMMkRJTF9qWE13WmxYSEhvUmlpS3NJNDJLZmEzTkhLU2E4UGREZmJQVlBNamRUS0gtVkRXQ0NjRlpKY29TeW5zN3DSAVxBVV95cUxPS0QwSDFDVjVSNzF6elU1WjRyVzBLWWhJUHNaYmJUdkc5UDlNTzJRQ1BzVmpDMTdWSE1zSTd5UXpwdVlxZmF6akFldXd5WjFsTklUck5Oa3pGczJVMw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-31-fear-of-losing-elections-should-not-undermine-the-fight-agai"
+    },
+    {
+      "id": "auto-2026-12-31-the-fight-against-galamsey-in-2026",
+      "date": "2026-12-31",
+      "category": "forest",
+      "title": "The fight against galamsey in 2026.",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The fight against galamsey in 2026. Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qNGRidlJjV1J0cWdYWXFwcXItMnhJM2lENFBuM2F5akdrS2lBTm5NQ3VZNWtGWUhsWHlzal9tWUd2QXFUMFRzVjM5YzRwZjRKYUpfMVBkOV83XzdGVHQyemVRQXjSAVxBVV95cUxPVkl5N2laUWVobnBKc0NpUnh1TThEd05YMkM1ZERjSXlQZWN2Z3Y5emVQaERHdHlnNlNDV056cHpldkVtYkpCbDJ4SmxCZ01qNkdtSktGTWpUUWJpWA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qNGRidlJjV1J0cWdYWXFwcXItMnhJM2lENFBuM2F5akdrS2lBTm5NQ3VZNWtGWUhsWHlzal9tWUd2QXFUMFRzVjM5YzRwZjRKYUpfMVBkOV83XzdGVHQyemVRQXjSAVxBVV95cUxPVkl5N2laUWVobnBKc0NpUnh1TThEd05YMkM1ZERjSXlQZWN2Z3Y5emVQaERHdHlnNlNDV056cHpldkVtYkpCbDJ4SmxCZ01qNkdtSktGTWpUUWJpWA?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-31-war-on-galamsey-fear-of-losing-elections-should-not-undermin",
+      "date": "2026-12-31",
+      "category": "forest",
+      "title": "War on galamsey: Fear of losing elections should not undermine the fight - Kadiago Salman",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "War on galamsey: Fear of losing elections should not undermine the fight - Kadiago Salman Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ydEVtd2s3bGFuaVBOek1KemU1YldqTEN6N05DY0QwdWFIOElPQWZ6T0kwOGVJcjRJUEN1ekN0UHlrb0VkQVViY0RNek02dkd0cndXRHRCQllDZjZjWE1YTzd5RUTSAVxBVV95cUxNM2Y4OWY3MmItTF9jdXFRX3NmNm1qV1JLWHhOYjd2OVdEU0VCTWpYT1V6am8xR0pDc2pqblRMMm1KdXlValVHeVROZnhlMHdVXzJHVThFZVVObTFDdA?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ydEVtd2s3bGFuaVBOek1KemU1YldqTEN6N05DY0QwdWFIOElPQWZ6T0kwOGVJcjRJUEN1ekN0UHlrb0VkQVViY0RNek02dkd0cndXRHRCQllDZjZjWE1YTzd5RUTSAVxBVV95cUxNM2Y4OWY3MmItTF9jdXFRX3NmNm1qV1JLWHhOYjd2OVdEU0VCTWpYT1V6am8xR0pDc2pqblRMMm1KdXlValVHeVROZnhlMHdVXzJHVThFZVVObTFDdA?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-31-fear-of-losing-elections-should-not-undermine-the-fight-agai"
+    },
+    {
+      "id": "auto-2026-12-31-dormaa-east-assembly-members-call-for-police-probe-into-vira",
+      "date": "2026-12-31",
+      "category": "forest",
+      "title": "Dormaa East Assembly members call for police probe into viral galamsey video",
+      "place": "Dormaa",
+      "region": "Bono",
+      "lat": 7.28,
+      "lon": -2.88,
+      "summary": "Dormaa East Assembly members call for police probe into viral galamsey video GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFQ4cmNTdmdQYU5zb0gzTjVoMFJIbDJqaEZzOW9aSFRIaXBmRE95czd4V0xzV0VkTGsxM3BzUEx3QVg2RWdzbjdUSU9HN0Y1YTFPVmFXWG5sa21FY0l4RW5oTmZuUlpzeHdkVHlSXzdrNEFmWGF1TkR6QW9SYUlXRS11OHVkaUkxamxpNEItajFPRnNzQ1Nsdkh2NVM3X3JxRDh0NVExMmxnVkZ0LTY5SlpkdzBReWhMWHJBTmM4NFNJREN6a21HbE9qTWFWYU5L?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFQ4cmNTdmdQYU5zb0gzTjVoMFJIbDJqaEZzOW9aSFRIaXBmRE95czd4V0xzV0VkTGsxM3BzUEx3QVg2RWdzbjdUSU9HN0Y1YTFPVmFXWG5sa21FY0l4RW5oTmZuUlpzeHdkVHlSXzdrNEFmWGF1TkR6QW9SYUlXRS11OHVkaUkxamxpNEItajFPRnNzQ1Nsdkh2NVM3X3JxRDh0NVExMmxnVkZ0LTY5SlpkdzBReWhMWHJBTmM4NFNJREN6a21HbE9qTWFWYU5L?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-04-no-galamsey-on-densu-river-only-dredging-weija-gbawe-assembl"
+    },
+    {
+      "id": "auto-2026-12-31-galamsey-fight-government-launches-responsible-mining-cooper",
+      "date": "2026-12-31",
+      "category": "policy",
+      "title": "Galamsey Fight: Government launches responsible mining cooperatives in Bono Region",
+      "place": "Bono Region",
+      "region": "Bono",
+      "lat": 7.34,
+      "lon": -2.33,
+      "summary": "Galamsey Fight: Government launches responsible mining cooperatives in Bono Region GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdDVtM0FUTUIxR2VHNzhmY3hENGtZQS1VWGswdDVRbXJTNlNpcXl4bFFxU3R0SHV4Y2hlTi1oLU9iZU0yREN4RVlSNkNDMkpOYVRyR3llOXlqZXBMZjFlYzVnMzVWdEs2eVVOdW5CdVJTNjhtd3lOczl3Tk9TNHBUSnRRYnlyWTEwcUxDN0hzLUo5Tlg4SXVrb0tVTVYxcWlhRXhTZWNybGI5MGNIeGtBNWF4MUJRelFiQWFTbXNGN1lhYnhFWTQ4OHl3aDA2UjNuT0dR?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdDVtM0FUTUIxR2VHNzhmY3hENGtZQS1VWGswdDVRbXJTNlNpcXl4bFFxU3R0SHV4Y2hlTi1oLU9iZU0yREN4RVlSNkNDMkpOYVRyR3llOXlqZXBMZjFlYzVnMzVWdEs2eVVOdW5CdVJTNjhtd3lOczl3Tk9TNHBUSnRRYnlyWTEwcUxDN0hzLUo5Tlg4SXVrb0tVTVYxcWlhRXhTZWNybGI5MGNIeGtBNWF4MUJRelFiQWFTbXNGN1lhYnhFWTQ4OHl3aDA2UjNuT0dR?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-31-fake-naimos-operatives-accused-of-extorting-miners-arrested-",
+      "date": "2026-12-31",
+      "category": "arrest",
+      "title": "Fake NAIMOS Operatives accused of extorting miners arrested at Enchi",
+      "place": "Enchi",
+      "region": "Western North",
+      "lat": 5.82,
+      "lon": -2.82,
+      "summary": "Fake NAIMOS Operatives accused of extorting miners arrested at Enchi GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmNxWk9zbVZBLWIwVVo3Wi1Kb2NfNmlTODF6YkxybVNlVDU1VmdhQXlPUkktZ2dWNXpwRkVib3pCQnIzUDkyU0V2LTdRVFVLU2FDV0pUelZaeG1ZRDd4Ylp3S3VISUFUMWVrNXluNTU2clNodGRkODN2ZElILWlwUkQzaEUzVW81XzBHYWYxMnNMdWJfNFVrMEVtVDBpTkZFblA5aUczLUNLbVIxSXRsYlZXQXhSSE9HMmRYY05vODduQQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmNxWk9zbVZBLWIwVVo3Wi1Kb2NfNmlTODF6YkxybVNlVDU1VmdhQXlPUkktZ2dWNXpwRkVib3pCQnIzUDkyU0V2LTdRVFVLU2FDV0pUelZaeG1ZRDd4Ylp3S3VISUFUMWVrNXluNTU2clNodGRkODN2ZElILWlwUkQzaEUzVW81XzBHYWYxMnNMdWJfNFVrMEVtVDBpTkZFblA5aUczLUNLbVIxSXRsYlZXQXhSSE9HMmRYY05vODduQQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-07-19-jaga-patrols-forest-frontiers-to-keep-jema-galamsey-free"
+    },
+    {
+      "id": "auto-2026-12-31-galamsey-fight-arrest-the-big-boys-first-mahama-told",
+      "date": "2026-12-31",
+      "category": "arrest",
+      "title": "Galamsey Fight: Arrest The 'big Boys' First - Mahama Told",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey Fight: Arrest The 'big Boys' First - Mahama Told MyNewsGh",
+      "metrics": {},
+      "source": {
+        "name": "MyNewsGh",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlF1RE5USEVBdUsweTNJV090OEdYYlhzazZsd1hrVWRWQjNrbHNsdmM3U2F0cTZnSFhkMUNRZlZkMTA3RkdWSFQta1VSOENHWkVsa21zN3VOaDBGZFhUWHpRbjFJMU90eHlUUGVfa19nYml3UFcxaTVNZE1FRThuOXJYYTE?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlF1RE5USEVBdUsweTNJV090OEdYYlhzazZsd1hrVWRWQjNrbHNsdmM3U2F0cTZnSFhkMUNRZlZkMTA3RkdWSFQta1VSOENHWkVsa21zN3VOaDBGZFhUWHpRbjFJMU90eHlUUGVfa19nYml3UFcxaTVNZE1FRThuOXJYYTE?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2026-12-31-revealed-some-chiefs-and-politicians-are-secretly-involved-i",
+      "date": "2026-12-31",
+      "category": "policy",
+      "title": "Revealed: Some Chiefs And Politicians Are Secretly Involved In Galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Revealed: Some Chiefs And Politicians Are Secretly Involved In Galamsey MyNewsGh",
+      "metrics": {},
+      "source": {
+        "name": "MyNewsGh",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUNBNDF2R0pOakZZNWJIam1OX2p6aTFfSUtfMVNvY3pwMjE1dl9MYlgxeVBObWdURFc1NlVnVExtRTF0YlY1Y2s5YmlqRFh5c0ZHYmFjdWFIYzZLRElkSFcwOU51T0V0TXF5R2ZvLWU3R1htejlCVFNLTTdCangwR3Bydk5Ca2x6aV94OW4ybGNueHpGdWFrTmhpcmc?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUNBNDF2R0pOakZZNWJIam1OX2p6aTFfSUtfMVNvY3pwMjE1dl9MYlgxeVBObWdURFc1NlVnVExtRTF0YlY1Y2s5YmlqRFh5c0ZHYmFjdWFIYzZLRElkSFcwOU51T0V0TXF5R2ZvLWU3R1htejlCVFNLTTdCangwR3Bydk5Ca2x6aV94OW4ybGNueHpGdWFrTmhpcmc?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-23-ghana-should-regulate-galamsey-not-fight-it-campaigner-says"
+    },
+    {
+      "id": "auto-2026-12-31-support-us-we-ll-fight-galamsey-in-six-months-progressive-sm",
+      "date": "2026-12-31",
+      "category": "policy",
+      "title": "Support us, we’ll fight galamsey in six months – Progressive Small-Scale Miners to gov’t",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The ABA Progressive Small-Scale Miners has appealed to the government to support its proposed self-policing initiative to help tackle illegal mining, popularly known as galamsey, within six months.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/support-us-well-fight-galamsey-in-six-months-progressive-small-scale-miners-to-govt/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/support-us-well-fight-galamsey-in-six-months-progressive-small-scale-miners-to-govt/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-09-duncan-williams-calls-for-prayers-to-heal-ghana-s-land-and-w"
+    },
+    {
+      "id": "auto-2026-12-31-galamsey-water-may-be-putting-heavy-metals-in-ahanta-west-s-",
+      "date": "2026-12-31",
+      "category": "water",
+      "title": "Galamsey water may be putting heavy metals in Ahanta West's food, agric director warns",
+      "place": "Ahanta West",
+      "region": "Western",
+      "lat": 4.75,
+      "lon": -2.08,
+      "summary": "Denis Adjei Antwi says the few crops that survive along River Butre still go to market. At Ewusiejo, more than 3,000 people share one working borehole.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/river-butre-crops-heavy-metals-ahanta-west"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/river-butre-crops-heavy-metals-ahanta-west",
       "via": "rss",
       "verified": false
     },
@@ -5484,7 +5720,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVdFQWRCLTRENC1kd3Yya29UVHM2Y01JUEJaYTJ5WjhEcnFSTGJpSzAzQkEwZDhDVzBZbW5kQnlqZlNvUnFvRjMzam13ZXh2N2Y0S01CZXJxbElVU0dZemdLYnFhVGdpNVpIQTlVVmFzRGk4Yng0UG1VRTRVcW5ZQUpoU09fTjlza0IxMFZ5QUxmQlhJZUQ4OWRBN29hY1RwZEJ2NUQzeXBoZXJLVU9scHllWmw?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-11-police-must-investigate-manso-akataniase-chief-over-galamsey",
@@ -5857,7 +6093,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWlsRlFiNlFZVmczY1BybzNVR0k5VGZ3V3drRUdidEhTOVd4dVZQM3hzM01kYW5KR1ZzT1d0MnFCcldYOEJ5cVdlMUpGdTBQVnE3VDIzWnFnNHl6aEs2Z0dFamJYNnlocl8wRmk2UW1fXzBockFIUFh3Rjh2U25kV3AtWVU2eDI1ZzJmTlMzdmpWWnc1UEszbXcwTnY?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-i-m-also-involved-in-galamsey-if-we-stop-galamsey-ghana-will",
@@ -5877,7 +6113,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxNNkxIa1JXS080X0taQWJwV2I3bHlXZXFjQVh2Ml9oWGpHcXZiQWJJc1NEaGpKZHFpQkpaVUVDZk1FN2dyQkFaS3d3MnJmcFA2bjJBSTlaUjdzODBxd1VlSVVMdVhZNklSODlIWkpvZTlhOU5RLWRqbmlsWW9CTjBScDUwSW93SnRsYWg4TGUwbUUwamphY2JHZ9IBlwFBVV95cUxOaUZQZWVvYmVmU0JRd0d6TDJNQWhxQnZjRUgxMDlBek9QQkRjWjk2cG5mQmQxb3dYMVMzUldKM2stUnlXSzBzTGJJUldtMnpsOHpfMFAxeVZjZFVRVmcwcDZyb3M3OF9hVzVuaUVvWlNWVVFEZWo3dFpSQmRLNVk0dnJXSldHX2tkaC1KTnk1STQwQmpzbFRB?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-galamsey-activities-i-am-actively-involved-in-galamsey-manso",
@@ -5897,7 +6133,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WdWpmQlhHMU9ER09iYV9paklFZThXaGwwcGlwOHFIV3JxQzFJOFk0d19sRGVlQzJIeFd6YWZYY0p6bE95dXZJNzNsYnU3Z1pHZmRudnI1NDRBRXU5eUJab3NWSGnSAVxBVV95cUxQUGU4c2Y3ZFBlMmZvTU83RW5fWGVLczMwMTZYVHZLVlppaU1aMWRUbUFmdlA5X1h4UDV1MlJmMXpWWWNqdmJaUURwZFpLeDZvbURvZEJtVExWTXNPaA?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-fighting-galamsey-manso-akatanasie-chief-under-fire-after-co",
@@ -5956,7 +6192,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WaHkzeVJ4LUsyWS1iQW5zUm5rbTZLdjN3UUpGUF9jZ2lpRmVKenFxQUJ3U0ZKaHZ3NGxGWlVhNUNRN1htcFVEbmtHcmFmcmV3Zlo1YzRXRHJua2MwbVVKcnJCWTDSAVxBVV95cUxOSzI5RG5uZFJIWkNYVERCLW5WNmN0dFZJLTdqd2MxMG9LVXdDUEtFMWVkRnRXeEk2TEVXOVI5S1NCZHpkT3Rpc0NjMzNLb25vcWZXU21PM1pvOHlQMw?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-manso-akataniase-chief-says-he-is-involved-in-galamsey",
@@ -5976,7 +6212,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0RMeC1fcmNhbFRJbFJScHo1a0kzLUFCRTBmeE93ZzVjNGQ0TzUzWFB5T2lPcFFFM2dUbllTa2p3cHpsTGxpNU5JV0prOUN2aF9hUnl6TXlha3FxY08ycnVySmFFeGw2S2txUWtoWGxuRjlsbkZqZ2I4aFM4WmI4OVNqRQ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-manso-chief-admits-galamsey-role-gsa-new-vehicle-checks-and-",
@@ -6076,7 +6312,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/im-not-involved-in-galamsey-im-a-farmer-manso-akataniase-chief-makes-u-turn/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-galamsey-deal-ruthlessly-with-impersonators-armah-kofi-buah-",
@@ -6116,7 +6352,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiygFBVV95cUxQTmdCQkpiZHg4a01TektEbGl0cU9UZ3ZEQzlLQUZJZU9zQmk0NWdUZXVRSU5PS3hfQVE4MzZrX3MxajFHZ1NTelZhWG50SXJiNVN3VWZsT3NhOGJmTEhOcWV3TGdGa3RuaEhpRnhVbm1hRmdRa1VwYkRGU05GczBGa0p6WTBTTVNwclFKa3MxOE1zZEpYOTdsbkFlRTFQcGMzdW9fZUFwbGFSbXNkbjJpbXZENUp3RXdoeUZxa19WQWlMbVVBTzN2NFRn?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-fight-against-galamsey-the-state-must-act-swiftly-and-decisi",
@@ -6155,7 +6391,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzMkJINkl2aTg3YVhTRTlzWTkzU0hqNG43Y3gwTzhwRGJGdFB5VE12VGdZREY1ZG55YXVjVGJMY0E0NUt0ampRYnNOZlJlNHo1cFRkS1lXSE9qWV9vVmtLb05RVTfSAVxBVV95cUxPdlRRb0ZCd1UyaHJzVnVMbUxhdkFVY1p5bXVjT190Y3UxT3dyTjEzZGFYNlpJTmhNZ2xkMG1Oa0pFTVJOMmpzcEdwdmh6U09UVWpjbDgyUWlDdDhMMw?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-naimos-raids-asenanyo-forest-reserve-galamsey-destroys-land-",
@@ -6313,7 +6549,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY2tJZFluajQ1dDNHcGh0TldNamN4aWNSWHhxMFJNUmhYNFJBV0ZXZUJQNG82LVIzcVFycVBEM2Fjc3JaNTJpbTkyU3dxdFhPUEZHU1YxY2Z6R29aU0hfUlU4cV82ZFpNSEJxQnVKbUk4X3Bfamc?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-10-galamsey-where-is-the-courage-organised-labour-and-csos-show",
@@ -6568,7 +6804,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/im-actively-involved-in-galamsey-manso-akataniase-chief-admits/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-09-mineral-development-fund-supports-naimos-operations-with-fie",
@@ -6627,7 +6863,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/im-actively-involved-in-galamsey-manso-akataniase-chief-boldly-admits/",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-09-naimos-to-maintain-anti-illegal-mining-operations-through-ch",
@@ -6706,7 +6942,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNWtXeW1MTjh3eGYwci1pVHVuMnRIRUlIaGpna25FVF91dWZndnB2Vnd0cThJNkxZc1VNQ1hhQ1k5Z2x5NS0zUDVVUl9vdXQ3ZTdoVkZkR2phcjZOa2ZmOUM1b0tESlQyN1ZTdW5rWXZrc0h5dDR6Vjl5NjE4akhTN1pCb1dBSEZzUmVfN0tTQ05aODFfYUpyN1Q5eERtLV93bjBaaGcyMzFYb2JLWDNLVXJaemVQWTZiWlc1WG51UmlxQm4wVGl1NE9YdEZQOTY5Z3c?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-12-09-i-m-actively-involved-in-galamsey-manso-akataniase-chief-adm"
+      "thread": "t-auto-2026-10-26-northern-ashanti-mines-files-injunction-against-seizure-of-u"
     },
     {
       "id": "auto-2026-12-09-i-am-also-involved-notable-ashanti-chief-makes-bold-admissio",
