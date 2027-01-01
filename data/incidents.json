@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T06:50:17.690Z",
+  "updated": "2027-01-01T19:54:40.916Z",
   "counts": {
-    "total": 2690,
+    "total": 2707,
     "verified": 28,
-    "automated": 2662,
+    "automated": 2679,
     "earliest": "2024-07-01",
     "latest": "2027-01-01"
   },
@@ -63,6 +63,318 @@
         "url": "https://3news.com/news/politics/zanetor-ndc-galamsey-water-which-election"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/politics/zanetor-ndc-galamsey-water-which-election",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-bawumia-s-new-year-message-promises-failed-cocaine-and-galam",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "Bawumia's New Year Message: Promises failed, cocaine and galamsey now national emergencies",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Bawumia's New Year Message: Promises failed, cocaine and galamsey now national emergencies Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDdKbWo4c1JDQl9Uc3M1UkRTc3kxZ3VqWUVRUzZqM1pqeFVUZmhYcmZNeHpLMFNHTEZIdzFrZWxIbS1NNERlX0tLTXpMeHhkYmxNTzMyNDBjRE51UV9SVW5YOXYxYWc1T0pyZER1NllWSG8xaUN4am5YaGlydExyTUFhS0htQk1PRHhSWGxUSV95T1hFcEExYkpwSXJ5QTZVMWhBQjd1R2JoamRobUdPRGdaRE9MRldxWmN4LVhkV2dqUnd3QVd1SW5iSjQ0UQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDdKbWo4c1JDQl9Uc3M1UkRTc3kxZ3VqWUVRUzZqM1pqeFVUZmhYcmZNeHpLMFNHTEZIdzFrZWxIbS1NNERlX0tLTXpMeHhkYmxNTzMyNDBjRE51UV9SVW5YOXYxYWc1T0pyZER1NllWSG8xaUN4am5YaGlydExyTUFhS0htQk1PRHhSWGxUSV95T1hFcEExYkpwSXJ5QTZVMWhBQjd1R2JoamRobUdPRGdaRE9MRldxWmN4LVhkV2dqUnd3QVd1SW5iSjQ0UQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-fr-upper-east"
+    },
+    {
+      "id": "auto-2027-01-01-make-2027-a-year-of-decisive-action-against-galamsey-bishop-",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "Make 2027 a year of decisive action against galamsey — Bishop Liwangol",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Make 2027 a year of decisive action against galamsey — Bishop Liwangol Graphic Online",
+      "metrics": {},
+      "source": {
+        "name": "Graphic Online",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVsUnB4R2J2ZUpsVUNJbENqRVJwdkctYnoyMFRJaVZscnF4eVE4Yk1WTGtBZXFZODJfbUwyNkFKakFYUmlfemRwczdnREVlZ0FTOUotTHM3Uk1pTkFKeGE0cDdqX3B0dTRkTVc0emJtLWg3ZHp2cERsNm1FVkJOUGZlbzNwQ2FXYUtpWWNDZnlhemF0TGpZVmhmTmI3U3YxajFGSlVUNzNLekx6SDNTUEFVMFRPSndUZ0E?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVsUnB4R2J2ZUpsVUNJbENqRVJwdkctYnoyMFRJaVZscnF4eVE4Yk1WTGtBZXFZODJfbUwyNkFKakFYUmlfemRwczdnREVlZ0FTOUotTHM3Uk1pTkFKeGE0cDdqX3B0dTRkTVc0emJtLWg3ZHp2cERsNm1FVkJOUGZlbzNwQ2FXYUtpWWNDZnlhemF0TGpZVmhmTmI3U3YxajFGSlVUNzNLekx6SDNTUEFVMFRPSndUZ0E?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-zanetor-rawlings-condemns-pro-galamsey-politics-warns-agains",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Zanetor Rawlings Condemns Pro-Galamsey Politics, Warns Against Sacrificing Ghana’s Future for Electoral Gains",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Zanetor Rawlings Condemns Pro-Galamsey Politics, Warns Against Sacrificing Ghana’s Future for Electoral Gains Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTNIMWJURWtTRTluYXdLd2VDMFZYTTluZUpQUG9CYXV2b3NPSklJYUozTFhWT2s3NEtIMnVUMzNFZHdMejlBOXljRmJzLWcyMGllMkE0QndfNlZ4SWJDQ0s4UmRYcFZZd2Fkd1FWeF9KQUp3NzFlQ2tISWFrdHMxekJqazlUMEQ5bFByUkthbjlWUDRjUXJtZ9IBlwFBVV95cUxQamk1TXZmTEdLcDhyRXJsWlFHaS1HWGVNaU5iX25xZnNQR3ZJdS1GVDJ4LWVrMkdvT01UQVBxMWFadDNldVlhN1ctSkc2RS1hTVk2LUowb3gyWjFaYXZVVE9vUkNSckEyQnBpaTYwUU1mM2t5VElHN2pjZ2NZZ1lZbUw0YWoxaUVubE1vczJwTndmMjFmbXQw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTNIMWJURWtTRTluYXdLd2VDMFZYTTluZUpQUG9CYXV2b3NPSklJYUozTFhWT2s3NEtIMnVUMzNFZHdMejlBOXljRmJzLWcyMGllMkE0QndfNlZ4SWJDQ0s4UmRYcFZZd2Fkd1FWeF9KQUp3NzFlQ2tISWFrdHMxekJqazlUMEQ5bFByUkthbjlWUDRjUXJtZ9IBlwFBVV95cUxQamk1TXZmTEdLcDhyRXJsWlFHaS1HWGVNaU5iX25xZnNQR3ZJdS1GVDJ4LWVrMkdvT01UQVBxMWFadDNldVlhN1ctSkc2RS1hTVk2LUowb3gyWjFaYXZVVE9vUkNSckEyQnBpaTYwUU1mM2t5VElHN2pjZ2NZZ1lZbUw0YWoxaUVubE1vczJwTndmMjFmbXQw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-18-galamsey-fight-cannot-be-won-in-two-years-sukparu"
+    },
+    {
+      "id": "auto-2027-01-01-intensify-fight-against-galamsey-in-2027-bawumia-urges-gover",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Intensify fight against galamsey in 2027 - Bawumia urges government",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Intensify fight against galamsey in 2027 - Bawumia urges government Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnJNTWoyVWN1RjdOWTZmbXg1T2tuclcxRGdzamc0UVFmVllnRUQ5RjdraGt4dWo5TF94NUlyejNwZWhEWGJ4bHR1MERoc1Q5M2ZzeFlTVEZYbWEtU3ZaQkl6SjR6NnNwMUZ3SWtUMTJsb291YnF0ajRXb2IwLU9wZjE4WTFLczQ1cFR2VEo3YjZnVFVuaVh4MFN30gGYAUFVX3lxTE5FaGo4MjUteTNGT0ctMEtxTlByZ1VudFVRSFJKWG9oVmg2QXp3NXY2bXhfZjl1VlVLNzd3N1NaRDRPdmZqRDZjUmMxQm91NlljUDJOUHdFVnNZREtqaVZKQ05nYXZfQjgxNFh3WmI3SXRUYXBXbnNOZ3U0bGozcDdJTEcwd3hfX3pueHJtNHl0RWJ6M3RpZlFP?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnJNTWoyVWN1RjdOWTZmbXg1T2tuclcxRGdzamc0UVFmVllnRUQ5RjdraGt4dWo5TF94NUlyejNwZWhEWGJ4bHR1MERoc1Q5M2ZzeFlTVEZYbWEtU3ZaQkl6SjR6NnNwMUZ3SWtUMTJsb291YnF0ajRXb2IwLU9wZjE4WTFLczQ1cFR2VEo3YjZnVFVuaVh4MFN30gGYAUFVX3lxTE5FaGo4MjUteTNGT0ctMEtxTlByZ1VudFVRSFJKWG9oVmg2QXp3NXY2bXhfZjl1VlVLNzd3N1NaRDRPdmZqRDZjUmMxQm91NlljUDJOUHdFVnNZREtqaVZKQ05nYXZfQjgxNFh3WmI3SXRUYXBXbnNOZ3U0bGozcDdJTEcwd3hfX3pueHJtNHl0RWJ6M3RpZlFP?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-agyeman-rawlings-questions-electoral-arguments-over-galamsey",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "Agyeman-Rawlings questions electoral arguments over galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Agyeman-Rawlings questions electoral arguments over galamsey Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPekJiYTRqcTNMMmdNR2FncnVXY3pVMFpCTmltNEdRanNGMXp2emtTTUVZS3pEdVNKOEFxb2FsZS0xS2JEQmtyVEtvbkFWN1EteXYxNnJ6OXhPLVBERjNDdURJeHZ4TE90MkVyWUY3U0ZzQm9rLXpNUjZiVlA3X0ZjelhNeENrSVVHMlpKZlJxU2U0cTNVSy1B?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMilwFBVV95cUxPekJiYTRqcTNMMmdNR2FncnVXY3pVMFpCTmltNEdRanNGMXp2emtTTUVZS3pEdVNKOEFxb2FsZS0xS2JEQmtyVEtvbkFWN1EteXYxNnJ6OXhPLVBERjNDdURJeHZ4TE90MkVyWUY3U0ZzQm9rLXpNUjZiVlA3X0ZjelhNeENrSVVHMlpKZlJxU2U0cTNVSy1B?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-show-stronger-commitment-to-fight-galamsey-bawumia-s-new-yea",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "Show stronger commitment to fight galamsey - Bawumia's New Year Message to NDC administration",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Show stronger commitment to fight galamsey - Bawumia's New Year Message to NDC administration 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeFZBYWZEN0J5S1p4dG1sdGZhWGN6WkJ4VHdiX1A4QjBFWmhtUmdETVhBVkhEbHl1ZHo3WFQ4cHozYnh2dHlINGlQRmFSSEdMYzhodUhzYnk2TzhCY01jRzI4WWszQm1NdkNQbnVPeHVDUS1IY3FBRG43ajlxVkUzR2NBb2poS0U?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihwFBVV95cUxNeFZBYWZEN0J5S1p4dG1sdGZhWGN6WkJ4VHdiX1A4QjBFWmhtUmdETVhBVkhEbHl1ZHo3WFQ4cHozYnh2dHlINGlQRmFSSEdMYzhodUhzYnk2TzhCY01jRzI4WWszQm1NdkNQbnVPeHVDUS1IY3FBRG43ajlxVkUzR2NBb2poS0U?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-fr-upper-east"
+    },
+    {
+      "id": "auto-2027-01-01-sam-george-says-he-s-absolutely-not-happy-with-the-fight-aga",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "Sam George says he's 'absolutely not' happy with the fight against galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Sam George says he's 'absolutely not' happy with the fight against galamsey 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90T0Y3UlVkMnhqd3I0bHJEZExubWdnVWJNNGNKb2FKd3F1cUo5bTRrUmc4cFg5VUI2Y2NkejlkekZ4SUIzZjFLOWRnU1NSZU1DUzVPT2lwTlFHVGJvay14NC1VQzNNSUhFbDJPc0ppY3ctUVk3TnlaYVpSODZ5WEk?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMif0FVX3lxTE90T0Y3UlVkMnhqd3I0bHJEZExubWdnVWJNNGNKb2FKd3F1cUo5bTRrUmc4cFg5VUI2Y2NkejlkekZ4SUIzZjFLOWRnU1NSZU1DUzVPT2lwTlFHVGJvay14NC1VQzNNSUhFbDJPc0ppY3ctUVk3TnlaYVpSODZ5WEk?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-bawumia-urges-government-to-renew-commitment-to-fight-galams",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Bawumia urges government to renew commitment to fight galamsey in 2027",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Bawumia urges government to renew commitment to fight galamsey in 2027 GBC Ghana Online",
+      "metrics": {},
+      "source": {
+        "name": "GBC Ghana Online",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QWTBOdEN0cndOaGhXXzRVVnBURzgxZl9KZVJQX09UaWNJdlhIM3lVb3ZWV1R0WUxQdmFtM3BieWhYQ1dtakh3RVpOTk9fbGdPb3NHWXE0a1dQSkw5QVVNRHZMRzVab1lLS1lB?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMia0FVX3lxTE1QWTBOdEN0cndOaGhXXzRVVnBURzgxZl9KZVJQX09UaWNJdlhIM3lVb3ZWV1R0WUxQdmFtM3BieWhYQ1dtakh3RVpOTk9fbGdPb3NHWXE0a1dQSkw5QVVNRHZMRzVab1lLS1lB?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-galamsey-cocaine-crisis-bawumia-takes-aim-at-mahama-governme",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Galamsey, Cocaine Crisis: Bawumia takes aim at Mahama government in New Year message",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Galamsey, Cocaine Crisis: Bawumia takes aim at Mahama government in New Year message GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS0hxeVdvaDYxQ01SUmJFaURFX3NHQUpEY1JMbWEyRlBYcENnU2pwZjBlX2ltXzhySUl3ck8zbDk4bm9PV1pIUWxrSEQySFF0SWtQLXV1QUptRXR2SEpMTjRRQ1VEaE05c1FhSzJvVTBIVWVqVGNzdnZuNmpBclYteFBRSFNMeVdpbjF0cU5BSEE3d3hxalNZcWxONEc4S0I0ZUpGZl93R25YOUEzZ0Izd2dLMFBRaVVjbXZJMUdGR2RLTnRSVkZaUDZyRDZ5QTJpX21uOEwzTkM?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS0hxeVdvaDYxQ01SUmJFaURFX3NHQUpEY1JMbWEyRlBYcENnU2pwZjBlX2ltXzhySUl3ck8zbDk4bm9PV1pIUWxrSEQySFF0SWtQLXV1QUptRXR2SEpMTjRRQ1VEaE05c1FhSzJvVTBIVWVqVGNzdnZuNmpBclYteFBRSFNMeVdpbjF0cU5BSEE3d3hxalNZcWxONEc4S0I0ZUpGZl93R25YOUEzZ0Izd2dLMFBRaVVjbXZJMUdGR2RLTnRSVkZaUDZyRDZ5QTJpX21uOEwzTkM?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
+    },
+    {
+      "id": "auto-2027-01-01-zanetor-agyeman-rawlings-criticises-ndc-members-defending-ga",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "Zanetor Agyeman-Rawlings criticises NDC members defending galamsey for electoral gains",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Zanetor Agyeman-Rawlings criticises NDC members defending galamsey for electoral gains GBC Ghana Online",
+      "metrics": {},
+      "source": {
+        "name": "GBC Ghana Online",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iTG92TVNSWEc2UmtNalZ6Mjl5SjlvSl8xYXVST250c25LRDJHVm1Ma3JNM083QkRMUW4tTU1IcTdVbFZLVTFPZmpKMHlfY2xOaFVYbmI1N1drUTUzdWoyZFZHWW8zX1E?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iTG92TVNSWEc2UmtNalZ6Mjl5SjlvSl8xYXVST250c25LRDJHVm1Ma3JNM083QkRMUW4tTU1IcTdVbFZLVTFPZmpKMHlfY2xOaFVYbmI1N1drUTUzdWoyZFZHWW8zX1E?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-27-zanetor-agyeman-rawlings-pledges-inter-ministerial-coordinat"
+    },
+    {
+      "id": "auto-2027-01-01-arrest-cocaine-trafficking-and-galamsey-menace-bawumia-tells",
+      "date": "2027-01-01",
+      "category": "arrest",
+      "title": "Arrest cocaine trafficking and galamsey menace – Bawumia tells Mahama",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Arrest cocaine trafficking and galamsey menace – Bawumia tells Mahama MyNewsGh",
+      "metrics": {},
+      "source": {
+        "name": "MyNewsGh",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3hWVlFJZVg4cUhtbGlmTTBuVkdJVkpNVlc2TU9VRndlNFhXN3pwSmx4SUpDM1Fkd1BSNHZxQW9JZlJVX2tiSFBvUTB2M0pGUFhwc1pvTkhtTE85a29VS2NjTTh4X2RhNEFNaFVkVXowNUNfTjlFbzVHdmVlYWdtSXl3NUVFWmg1Zzg5SFlJbXY1dUtiV3lDY0pLWUFSeEdia2V5M2N0NUM?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3hWVlFJZVg4cUhtbGlmTTBuVkdJVkpNVlc2TU9VRndlNFhXN3pwSmx4SUpDM1Fkd1BSNHZxQW9JZlJVX2tiSFBvUTB2M0pGUFhwc1pvTkhtTE85a29VS2NjTTh4X2RhNEFNaFVkVXowNUNfTjlFbzVHdmVlYWdtSXl3NUVFWmg1Zzg5SFlJbXY1dUtiV3lDY0pLWUFSeEdia2V5M2N0NUM?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-12-31-galamsey-fight-arrest-the-big-boys-first-mahama-told"
+    },
+    {
+      "id": "auto-2027-01-01-bawumia-challenges-mahama-government-to-revive-anti-galamsey",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Bawumia challenges Mahama government to revive anti-galamsey campaign in 2027",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NPP flagbearer and party leader Dr Mahamudu Bawumia has challenged the Mahama administration to revive its campaign against illegal mining, accusing it of abandoning the strong position it took on galamsey while in opposition.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/bawumia-challenges-mahama-government-to-revive-anti-galamsey-campaign-in-2027/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/bawumia-challenges-mahama-government-to-revive-anti-galamsey-campaign-in-2027/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
+    },
+    {
+      "id": "auto-2027-01-01-using-knust-s-seap-programme-to-improve-green-ghana",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "Using KNUST’s SEaP programme to improve green Ghana",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "30.9% of Ghana’s land reserved for forestry is measured at approximately 7.02 million hectares. This forest size within the last 25years has reduced immensely due to human-induced environmental activities which include illegal mining, logging/timber, bushfires, urbanisation, etc. The government, led by the Ministry of Lands and Natural Resources in collaboration with the Forestry Commission, launched […]",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/using-knusts-seap-programme-to-improve-green-ghana/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/using-knusts-seap-programme-to-improve-green-ghana/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-kumasi-hospital-says-90-to-95-of-its-kidney-patients-in-2026",
+      "date": "2027-01-01",
+      "category": "water",
+      "title": "Kumasi hospital says 90% to 95% of its kidney patients in 2026 worked in galamsey",
+      "place": "Kumasi",
+      "region": "Ashanti",
+      "lat": 6.69,
+      "lon": -1.62,
+      "summary": "Asafo-Boakye Specialist Hospital had its highest number of kidney cases linked to illegal mining in 2026. Mercury is known to harm the kidneys.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/health/kumasi-hospital-kidney-patients-galamsey-2026"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/health/kumasi-hospital-kidney-patients-galamsey-2026",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-bawumia-urges-mahama-government-to-intensify-fight-against-g",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Bawumia urges Mahama government to intensify fight against galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "New Patriotic Party (NPP) flagbearer, Dr Mahamudu Bawumia, has called on the Mahama administration to step up efforts to combat illegal mining, accusing the government of failing to match the commitment it demonstrated while in opposition. He says the growing destruction of the country’s forests and water bodies requires urgent intervention and a firm approach […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/bawumia-urges-mahama-government-to-intensify-fight-against-galamsey/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/bawumia-urges-mahama-government-to-intensify-fight-against-galamsey/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-10-30-akufo-addo-government-fought-anti-galamsey-campaigners-not-i"
+    },
+    {
+      "id": "auto-2027-01-01-we-are-digging-our-own-graves-with-galamsey-rev-dr-agyemang-",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "‘We are digging our own graves with galamsey’ – Rev. Dr Agyemang Gyebi cautions",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Leader of the Redemption Assemblies of God, Rev. Dr Patrick Agyemang Gyebi, has called on Christians to take a leading role in the fight against illegal mining, warning that the destruction of Ghana’s environment threatens the country’s future. He says the scale of illegal mining, popularly known as galamsey, has become an existential threat, […]",
+      "metrics": {},
+      "source": {
+        "name": "Adom Online",
+        "url": "https://www.adomonline.com/we-are-digging-our-own-graves-with-galamsey-rev-dr-agyemang-gyebi-cautions/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/we-are-digging-our-own-graves-with-galamsey-rev-dr-agyemang-gyebi-cautions/",
       "via": "rss",
       "verified": false
     },
@@ -260,7 +572,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlF1RE5USEVBdUsweTNJV090OEdYYlhzazZsd1hrVWRWQjNrbHNsdmM3U2F0cTZnSFhkMUNRZlZkMTA3RkdWSFQta1VSOENHWkVsa21zN3VOaDBGZFhUWHpRbjFJMU90eHlUUGVfa19nYml3UFcxaTVNZE1FRThuOXJYYTE?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-12-31-galamsey-fight-arrest-the-big-boys-first-mahama-told"
     },
     {
       "id": "auto-2026-12-31-revealed-some-chiefs-and-politicians-are-secretly-involved-i",
@@ -553,6 +866,26 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XTE5ncVI5V0p1Y0NmRmd1aUZqeU1KVWh6WkJoY2VQM3JJU0NrNDMtcFRmZFBjV1U5VG9IV0hFS1pJOUhOU2cyVzhHMW12RUxLUHdkM183X3NNdVQteDB1eEk0eEHSAVxBVV95cUxNeUUwRm44WEt3d2pBWkhxYlZSMHgySW1La3NPcXpXdUwxX015aWQ2WGdTd3VrYVc5anE5VUZlaG9BT1E3TXNxN1FBWFpqbF9pU2RGRmw0MGJzcjJCYQ?oc=5",
       "via": "rss",
       "verified": false
+    },
+    {
+      "id": "auto-2026-12-30-live-news-central-fight-against-illegal-mining-30-12-2026",
+      "date": "2026-12-30",
+      "category": "forest",
+      "title": "LIVE: News Central; Fight Against Illegal Mining || 30-12-2026",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "LIVE: News Central; Fight Against Illegal Mining || 30-12-2026 Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcUNPLXlIRzY0SlExZVlHRjNJa0dKRzBYOHdBYld1TFVtQmEzLUlHUHRKT05zNkRBOVZ2Q1pmWHVtV1o5RkFvVWxEVXNSQy1LdEhLeTQ2ZElmUkstSE0w0gFcQVVfeXFMTUVKdVhPdzB0VlVMLVBfQlU1SW5SN3kxUEpfdmxtYzZ5d0NFX1BXaHNIdmtoa2NKazRFekZMWUl3ekRJWVFTczRMdlRmRU5HTmFheThsSC16M1V6R1Q?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcUNPLXlIRzY0SlExZVlHRjNJa0dKRzBYOHdBYld1TFVtQmEzLUlHUHRKT05zNkRBOVZ2Q1pmWHVtV1o5RkFvVWxEVXNSQy1LdEhLeTQ2ZElmUkstSE0w0gFcQVVfeXFMTUVKdVhPdzB0VlVMLVBfQlU1SW5SN3kxUEpfdmxtYzZ5d0NFX1BXaHNIdmtoa2NKazRFekZMWUl3ekRJWVFTczRMdlRmRU5HTmFheThsSC16M1V6R1Q?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-31-channel-one-tv-live-the-fight-against-galamsey-a-closer-look"
     },
     {
       "id": "auto-2026-12-29-two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-7",
@@ -3133,7 +3466,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTE5adENHMzFDallfbEdmaTFUWmV3Q2ZJM3Z2SkZpWTkyMDVZT0lYalhRbEtwQ2MtMWtWWDRBcDIzUGVxQlU3TVRXTmhlRi1FNU5FLUdKTkJVclBDUGVCRGMw0gFcQVVfeXFMTjVLN0JVTVZIalk5YlI4cDIwa3ZJMTl2a3VWYlZGNlB6TGkwZ3BMeFlGVDl2SmNQTlJLNmh0NHFfRWZMSWxQVlpfLUl1TElfWHBFVW1WZjZ5bkZaX3g?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-30-the-oda-mce-is-taxing-galamsey-aaron-asiedu-antwi"
+      "thread": "t-auto-2026-08-18-ghana-s-gold-industry-under-scrutiny-revenue-royalties-galam"
     },
     {
       "id": "auto-2026-12-22-npp-demand-accountability-over-galamsey-cocoa-arrears-goldbo",
@@ -6629,7 +6962,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tWWg0bTVGRk4xNkVqc0tMNUhZb0tQV1JiSE05Qi02eUx3eDBUZXhtYWJVV1QtTVNsVlNxb3hIX0xmWG9UdjZRZ1FxaVlheFE0NVVELU1IblY2NTBWRUHSAVxBVV95cUxPOGY5ZzZNcGhGS1UtZF9jOGVxU1VtR2RIUEEwLU5KalhhYmhnMHItbENZT1JlSE5kaUFxZ2k3V2VVWnluWGlUOE1WVV9xVjZWYjJEZ2NXUm5GWDRvRA?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-30-the-oda-mce-is-taxing-galamsey-aaron-asiedu-antwi"
+      "thread": "t-auto-2026-08-18-ghana-s-gold-industry-under-scrutiny-revenue-royalties-galam"
     },
     {
       "id": "auto-2026-12-10-when-wildlife-loses-its-habitat-human-health-is-also-at-risk",
@@ -29397,7 +29730,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRTBFaldRdlM3dDQ5UEdTbnZtZTMtc201LUIyZXg1YW9kSFF1UkcyaHhqaksyaFZuSXFINDQ2VFU3NTV5cGdRSlZlT0dDQnkyTS1NN2NXWWktRnlzN0FIN3Zldzhyai04SGJKZU1pbVEyaFV2Y3dOUFl0eGFaQmNrVmo1dUQtTkxmNk5RVGt4VHVNdXQweGczeVBiM2Jnb0JTMHlHTzRPaDRnMGJKbTVaMEh5MGt1UmI2NVlQbjZGQ0lpRWJxSXhPSUlLTTY1YXUxR3ZCbUJTZFpQV3g2UWQ4NzFKTQ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-30-the-oda-mce-is-taxing-galamsey-aaron-asiedu-antwi"
+      "thread": "t-auto-2026-08-18-ghana-s-gold-industry-under-scrutiny-revenue-royalties-galam"
     },
     {
       "id": "auto-2026-10-19-135-excavators-seized-in-galamsey-fight-ayilo-warning-headma",
@@ -30361,7 +30694,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiZEFVX3lxTE1STk9RdldTaVNHRjRyaUUxSlowei10LTN6YUhBNlBNRDBSRTU1OUZxZ1Z3ZGdXNnZiX0lJOFM1RWFrYmJ6MlhBcTBkU3kwa0RDXy0yZFNtRkRFUVZMZjhSeHNrT0rSAVxBVV95cUxQTkpCTUVKZk9sZ1hXSm1LeTV2bUVNY29fSy1NOU9RZDl3LTV4cU0xb0tUa2xodGtyREJTRGI1cmhnN2tMQjdwY1daamwzTzVGblhtSUNFdnNPd1dvdQ?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-30-the-oda-mce-is-taxing-galamsey-aaron-asiedu-antwi"
+      "thread": "t-auto-2026-08-18-ghana-s-gold-industry-under-scrutiny-revenue-royalties-galam"
     },
     {
       "id": "auto-2026-10-16-galamsey-rivers-that-fed-our-grandparents-now-run-the-colour",
@@ -30686,7 +31019,7 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi0AFBVV95cUxQanExTlA1VmFkMnB0ZEpRTEhCV0VaVDlNQkZRRDFkVHlKRzR3QndyYnc4a0szLVBOUk9jSzdBYTBlZUZGUnJLM0R2S1o4OXhzaWYtQnBfcnJNXzNZN3VheDF5NFlMWUZRYUVCUVE3S3BGNXBmOGpqdjFkNEFpNnJhT29NeXktQXpEeEZ2R1E4RlZFMGEtV0RSd2o2enM2aXRqZHhzakxRdnIyNEQzUXFHLWxtTHEyTG5EdnlEUG0ta0pIMm1sYlBPbnhKR2lKMkto?oc=5",
       "via": "rss",
       "verified": false,
-      "thread": "t-auto-2026-07-30-the-oda-mce-is-taxing-galamsey-aaron-asiedu-antwi"
+      "thread": "t-auto-2026-08-18-ghana-s-gold-industry-under-scrutiny-revenue-royalties-galam"
     },
     {
       "id": "auto-2026-10-16-galamsey-ghana-s-rivers-now-run-chocolate-and-milk-colour-sa",
@@ -31311,7 +31644,7 @@
       "via": "rss",
       "verified": false,
       "archivedAt": "2026-10-14T21:40:16.209Z",
-      "thread": "t-auto-2026-07-30-the-oda-mce-is-taxing-galamsey-aaron-asiedu-antwi"
+      "thread": "t-auto-2026-08-18-ghana-s-gold-industry-under-scrutiny-revenue-royalties-galam"
     },
     {
       "id": "auto-2026-10-14-is-galamsey-my-ministry-s-responsibility-sam-george-blasts-c",
