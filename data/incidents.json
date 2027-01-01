@@ -1,13 +1,71 @@
 {
-  "updated": "2026-12-31T23:35:48.135Z",
+  "updated": "2027-01-01T06:50:17.690Z",
   "counts": {
-    "total": 2686,
+    "total": 2690,
     "verified": 28,
-    "automated": 2658,
+    "automated": 2662,
     "earliest": "2024-07-01",
-    "latest": "2026-12-31"
+    "latest": "2027-01-01"
   },
   "incidents": [
+    {
+      "id": "auto-2027-01-01-zanetor-rebukes-ndc-members-defending-galamsey-for-votes",
+      "date": "2027-01-01",
+      "category": "forest",
+      "title": "Zanetor rebukes NDC members defending galamsey for votes",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Zanetor rebukes NDC members defending galamsey for votes Asaase Radio",
+      "metrics": {},
+      "source": {
+        "name": "Asaase Radio",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN01hY0NRZk4wMW44VEpqNnZfZVBTdjlUc1FDOS1vbU1GWHh0dWhqbWRoeUhXYlV1OHFUa0JWakc2bGxSQUxJYkJOOEVxN1BlR0dGcUpLVnFTLWUzVFNBWF9qTHY4S1lDekUyM3JvTElQblZOT3dyc2F0bjN1SGJGb1pFUkktN2NI?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN01hY0NRZk4wMW44VEpqNnZfZVBTdjlUc1FDOS1vbU1GWHh0dWhqbWRoeUhXYlV1OHFUa0JWakc2bGxSQUxJYkJOOEVxN1BlR0dGcUpLVnFTLWUzVFNBWF9qTHY4S1lDekUyM3JvTElQblZOT3dyc2F0bjN1SGJGb1pFUkktN2NI?oc=5",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-galamsey-don-t-destroy-ghana-for-electoral-victory-zanetor-w",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Galamsey: Don’t destroy Ghana for electoral victory – Zanetor warns NDC",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Minister for the Environment, Science, Technology and Innovation, Dr Zanetor Agyeman-Rawlings, has taken a strong swipe at members of the governing National Democratic Congress (NDC) who have suggested that tolerating illegal mining (galamsey) could improve the party’s chances at the polls. She said no political victory could justify the destruction of Ghana’s rivers, forests […]",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/galamsey-dont-destroy-ghana-for-electoral-victory-zanetor-warns-ndc/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/galamsey-dont-destroy-ghana-for-electoral-victory-zanetor-warns-ndc/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-17-bawku-will-bounce-back-president-mahama"
+    },
+    {
+      "id": "auto-2027-01-01-zanetor-asks-ndc-members-which-election-they-ll-win-if-ghana",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Zanetor asks NDC members which election they'll win if Ghana has no water to drink",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Environment Minister says it's a shame that party members argue openly for letting galamsey go on. \"We must leave something for the next generation to find.\"",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/politics/zanetor-ndc-galamsey-water-which-election"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/politics/zanetor-ndc-galamsey-water-which-election",
+      "via": "rss",
+      "verified": false
+    },
     {
       "id": "auto-2026-12-31-central-region-leads-ghana-in-water-efficiency-but-galamsey-",
       "date": "2026-12-31",
@@ -1573,6 +1631,28 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEtDdXVwcmVGcU9DWnptN19xSVBDa3hlX0dqLXQ1RFFWV0VscWFyWXROX0UtUHJaWEFZUlZ1cnVnZjE0WjBhWGVSVnlFZ0taWXEzMHkyaVhfa3BNNElMOHAxbnVDNzlXRzktSVczWnFJNWwtdkxnWVJUQlh1YlpoOExfa0ExSXVyWm9YWnVxNDVGclk?oc=5",
       "via": "rss",
       "verified": false
+    },
+    {
+      "id": "auto-2026-12-25-nscdc-arrests-23-suspects-over-illegal-mining-in-ondo",
+      "date": "2026-12-25",
+      "category": "arrest",
+      "title": "NSCDC arrests 23 suspects over illegal mining in Ondo",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "NSCDC arrests 23 suspects over illegal mining in Ondo Peoples Gazette Nigeria",
+      "metrics": {
+        "arrests": 23
+      },
+      "source": {
+        "name": "Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS0pxOUs0ak9pSmU5QXVKaXcxdXR2NDVnMS13WDdJLU5pSkU5amhVZlJ6SzNwMWZuX2V6MVVram85c3ZMaDZJVzRYYWRwSEFKdkRMeVdCREhoR2pabFM2NzRaNy16SldSREtSaXZHWUZRczNwSXVJdXpXZmx5MGxwODk2UQ?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMigwFBVV95cUxQS0pxOUs0ak9pSmU5QXVKaXcxdXR2NDVnMS13WDdJLU5pSkU5amhVZlJ6SzNwMWZuX2V6MVVram85c3ZMaDZJVzRYYWRwSEFKdkRMeVdCREhoR2pabFM2NzRaNy16SldSREtSaXZHWUZRczNwSXVJdXpXZmx5MGxwODk2UQ?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-18-nigerian-police-probe-deaths-of-37-suspected-illegal-miners-"
     },
     {
       "id": "auto-2026-12-24-galamsey-s-impact-deadly-mining-pits-dying-farms-in-okroase",
@@ -36848,7 +36928,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/nigerian-police-probe-deaths-of-37-suspected-illegal-miners-in-custody/",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-09-18-nigerian-police-probe-deaths-of-37-suspected-illegal-miners-"
     },
     {
       "id": "auto-2026-09-18-we-cannot-afford-to-normalise-this-sammi-awuku-sounds-alarm-",
