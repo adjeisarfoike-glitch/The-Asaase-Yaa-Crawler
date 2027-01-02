@@ -1,13 +1,33 @@
 {
-  "updated": "2027-01-01T19:54:40.916Z",
+  "updated": "2027-01-02T06:04:49.547Z",
   "counts": {
-    "total": 2707,
+    "total": 2709,
     "verified": 28,
-    "automated": 2679,
+    "automated": 2681,
     "earliest": "2024-07-01",
-    "latest": "2027-01-01"
+    "latest": "2027-01-02"
   },
   "incidents": [
+    {
+      "id": "auto-2027-01-02-bawumia-raises-alarm-over-economic-hardship-cocaine-traffick",
+      "date": "2027-01-02",
+      "category": "policy",
+      "title": "Bawumia raises alarm over economic hardship, cocaine trafficking and galamsey in New Year message",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Former Vice President and New Patriotic Party (NPP) Presidential Candidate, Dr. Mahamudu Bawumia, has raised concerns over the rising cost of living, youth unemployment, cocaine trafficking and illegal mining, accusing the Mahama government of failing to translate its touted economic stability into tangible improvements in the lives of Ghanaians.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/bawumia-raises-alarm-over-economic-hardship-cocaine-trafficking-and-galamsey-in-new-year-message/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/bawumia-raises-alarm-over-economic-hardship-cocaine-trafficking-and-galamsey-in-new-year-message/",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-arr-2025-04-18-samreboi"
+    },
     {
       "id": "auto-2027-01-01-zanetor-rebukes-ndc-members-defending-galamsey-for-votes",
       "date": "2027-01-01",
@@ -375,6 +395,25 @@
         "url": "https://www.adomonline.com/we-are-digging-our-own-graves-with-galamsey-rev-dr-agyemang-gyebi-cautions/"
       },
       "archiveUrl": "https://web.archive.org/web/2/https://www.adomonline.com/we-are-digging-our-own-graves-with-galamsey-rev-dr-agyemang-gyebi-cautions/",
+      "via": "rss",
+      "verified": false
+    },
+    {
+      "id": "auto-2027-01-01-drug-abuse-and-galamsey-threaten-ghana-s-future-ag-pastor-re",
+      "date": "2027-01-01",
+      "category": "policy",
+      "title": "Drug abuse and galamsey threaten Ghana’s future – AG pastor, Rev. Akolbugri",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "The Head Pastor of Revival Assemblies of God Church in Wa, Rev. Robert Kwasi Akolbugri, has called on the Government of Ghana to give urgent attention to drug abuse among the youth and illegal small-scale mining, popularly known as galamsey.",
+      "metrics": {},
+      "source": {
+        "name": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/drug-abuse-and-galamsey-threaten-ghanas-future-ag-pastor-rev-akolbugri/"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://www.myjoyonline.com/drug-abuse-and-galamsey-threaten-ghanas-future-ag-pastor-rev-akolbugri/",
       "via": "rss",
       "verified": false
     },
