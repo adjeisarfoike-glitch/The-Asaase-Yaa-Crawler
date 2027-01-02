@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-02T06:04:49.547Z",
+  "updated": "2027-01-02T13:43:04.475Z",
   "counts": {
-    "total": 2709,
+    "total": 2713,
     "verified": 28,
-    "automated": 2681,
+    "automated": 2685,
     "earliest": "2024-07-01",
     "latest": "2027-01-02"
   },
@@ -27,6 +27,86 @@
       "via": "rss",
       "verified": false,
       "thread": "t-arr-2025-04-18-samreboi"
+    },
+    {
+      "id": "auto-2027-01-02-playback-the-keypoints-2027-economic-outlook-dces-lead-galam",
+      "date": "2027-01-02",
+      "category": "forest",
+      "title": "PLAYBACK: The KeyPoints- 2027 economic outlook, DCEs lead Galamsey fight and utility tariffs",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "PLAYBACK: The KeyPoints- 2027 economic outlook, DCEs lead Galamsey fight and utility tariffs 3News",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3hQZXZBZHFfU3VlaG5HREtGTXJ4SkJNVVdlU21xX0xsZFFwSXhHVG9TVVRpVi16OVB5ZHI3VndRaUJadmxJWTlIMlh3RWtfYW5sOGN1clZoNHVLV1Fucmp4UlpXWUhrMVcxV1ZCLUdsY1k1Mjgzc2VkZjFHSnVNUDZTc3RTZw?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3hQZXZBZHFfU3VlaG5HREtGTXJ4SkJNVVdlU21xX0xsZFFwSXhHVG9TVVRpVi16OVB5ZHI3VndRaUJadmxJWTlIMlh3RWtfYW5sOGN1clZoNHVLV1Fucmp4UlpXWUhrMVcxV1ZCLUdsY1k1Mjgzc2VkZjFHSnVNUDZTc3RTZw?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-09-12-live-galamsey-cssps-challenges-and-vacancy-on-the-council-of"
+    },
+    {
+      "id": "auto-2027-01-02-live-the-key-points-economic-direction-for-ghana-in-2027-gal",
+      "date": "2027-01-02",
+      "category": "forest",
+      "title": "LIVE: The Key Points - Economic Direction for Ghana in 2027 & Galamsey Fight || 02-01-2027",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "LIVE: The Key Points - Economic Direction for Ghana in 2027 & Galamsey Fight || 02-01-2027 Modern Ghana",
+      "metrics": {},
+      "source": {
+        "name": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVeHFsYmZxdlhUNUhmalk1aE81M29sdkhnb3N0Y2trUlFsTVZVY2o5R2UzUFU5NnBkYUZZYzJKUkNkUmdoUTJtR3VBTXdaOS12R2hYU21Nc0V5VGxqbzkw0gFcQVVfeXFMUG5TUFpJQTlwUVJ3VHNHdkNwX09KNndzWWVoWE9MQ3pCaWNkUVJlMWxKNnREZXU5Z3BxOFkxUEdOSU1qRUwxd3AxVHZ3RGdOX2dPaDhaTFh1Q3pqUkU?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVeHFsYmZxdlhUNUhmalk1aE81M29sdkhnb3N0Y2trUlFsTVZVY2o5R2UzUFU5NnBkYUZZYzJKUkNkUmdoUTJtR3VBTXdaOS12R2hYU21Nc0V5VGxqbzkw0gFcQVVfeXFMUG5TUFpJQTlwUVJ3VHNHdkNwX09KNndzWWVoWE9MQ3pCaWNkUVJlMWxKNnREZXU5Z3BxOFkxUEdOSU1qRUwxd3AxVHZ3RGdOX2dPaDhaTFh1Q3pqUkU?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-28-live-the-key-points-bog-s-new-banknotes-gov-t-s-high-level-g"
+    },
+    {
+      "id": "auto-2027-01-02-bishop-samuel-owusu-calls-for-private-international-support-",
+      "date": "2027-01-02",
+      "category": "forest",
+      "title": "Bishop Samuel Owusu calls for private, international support to defeat galamsey",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Bishop Samuel Owusu calls for private, international support to defeat galamsey GhanaWeb",
+      "metrics": {},
+      "source": {
+        "name": "GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONGZnbGNpMkROdUo5TEtobVBzNk15ZXFRLXVZRlFfZXlIWFR5VzhiV3dzUWVCeGp1Zy1GaHNidjJKZTc1SHF1dlowcWpjVEhra2pGZTltVk9wa0ZmSHM5TVkzWkZXRzNWM1oyVVNtTVNoQk5VS2J3cGx2aU50cWZQcjFQdk82bkVfbFExOEFMMzZnNTF5clg1a2R0d3VsR2pUNDExMnlZOWNWaTlNNmxBOW92elFaVFdyZDRYSncwTENPX21jOE1ucU80dW04RXdsY0htMWM3N3BNVWxpbHVtWg?oc=5"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi4AFBVV95cUxONGZnbGNpMkROdUo5TEtobVBzNk15ZXFRLXVZRlFfZXlIWFR5VzhiV3dzUWVCeGp1Zy1GaHNidjJKZTc1SHF1dlowcWpjVEhra2pGZTltVk9wa0ZmSHM5TVkzWkZXRzNWM1oyVVNtTVNoQk5VS2J3cGx2aU50cWZQcjFQdk82bkVfbFExOEFMMzZnNTF5clg1a2R0d3VsR2pUNDExMnlZOWNWaTlNNmxBOW92elFaVFdyZDRYSncwTENPX21jOE1ucU80dW04RXdsY0htMWM3N3BNVWxpbHVtWg?oc=5",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-11-06-changing-gov-ts-won-t-end-galamsey-ndc-communicator-fires-ba"
+    },
+    {
+      "id": "auto-2027-01-02-kenneth-ashigbey-wants-journalists-or-civil-society-groups-o",
+      "date": "2027-01-02",
+      "category": "forest",
+      "title": "Kenneth Ashigbey wants journalists or civil society groups on district mining committees",
+      "place": null,
+      "region": "Unplaced",
+      "lat": null,
+      "lon": null,
+      "summary": "Dr Kenneth Ashigbey says observers without a vote could help the public see how local officials make decisions on illegal mining.",
+      "metrics": {},
+      "source": {
+        "name": "3News",
+        "url": "https://3news.com/news/ashigbey-district-mining-committees"
+      },
+      "archiveUrl": "https://web.archive.org/web/2/https://3news.com/news/ashigbey-district-mining-committees",
+      "via": "rss",
+      "verified": false,
+      "thread": "t-auto-2026-08-12-the-galamsey-fight-we-have-not-honoured-the-departed-8-kenne"
     },
     {
       "id": "auto-2027-01-01-zanetor-rebukes-ndc-members-defending-galamsey-for-votes",
@@ -11238,7 +11318,8 @@
       },
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BM0xtbVV5dXpZa3pGellaWl9jUUhES092ZlpveXFFMjU3SVBGTEt4OG1VNnpCN2k3WXJWU0dzcjhqY09aZ2t4ako3a3ZReXpuX0p6OGtlS25TTEtZR3BZ0gFcQVVfeXFMT20teHc0QW50MnUyOWdOV1E4bGRzc3dUUjc3c2pOYUZFUklUT1ZkMU02cGozd1R4WDlfMFM2Rl9PRGRLOU1EMVlpdTl6UXEydjE3MDItQmZfVGhmSS0?oc=5",
       "via": "rss",
-      "verified": false
+      "verified": false,
+      "thread": "t-auto-2026-11-28-live-the-key-points-bog-s-new-banknotes-gov-t-s-high-level-g"
     },
     {
       "id": "auto-2026-11-28-abraham-amaliba-calls-for-national-security-to-lead-galamsey",
@@ -19901,7 +19982,8 @@
       "archiveUrl": "https://web.archive.org/web/2/https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMWFMd24tdzVlbG1sV0wtdHNKemwtdVNLOHRVVFRTdjB0WE5iTXhEWW8wbEYtR05ZV0hyZEJZUVlzbHptZ0hEdVgwcVdDcWdzQi13SXJ4RV9TRUYxQlhHZ191Yk1MMk9xWUtINDMwRFloUGFfdnlPV2taY1lMSk1vc3huT1RiVzF0cEJYQXU1aTQta3VyUU1VZDViTjd5cmRBTy1vcl9XZ3J1b3QyTko2dEJkZ0JKZDJkTXM2Wl9EaGxVRzhfQWotaWZoY09RM1NzRUJZRlBTUQ?oc=5",
       "via": "rss",
       "verified": false,
-      "archivedAt": "2026-11-06T19:23:20.610Z"
+      "archivedAt": "2026-11-06T19:23:20.610Z",
+      "thread": "t-auto-2026-11-06-changing-gov-ts-won-t-end-galamsey-ndc-communicator-fires-ba"
     },
     {
       "id": "auto-2026-11-06-naimos-arrests-3-foreign-nationals-and-a-ghanaian-over-illeg",
